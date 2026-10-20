@@ -1,0 +1,13 @@
+# Playbook: what to do when you see a common Pokemon. Edit freely; see ou_builder/playbook.py for the format.
+# A bonus is added to the action's score (a full-health Pokemon is worth 1.0). Default 0.25.
+#
+# Only rules I am confident about are included. Add your own as you learn what works.
+
+# Tyranitar: bring in a Rock resist, or it can Dragon Dance and win by spamming attacks.
+# Skip this once it has shown a special attack, because then it is not the Dragon Dance set.
+vs tyranitar: switch to resist Rock unless foe has used crunch, pursuit, fireblast, icebeam, hiddenpowerfire, hiddenpowerice, hiddenpowergrass, thunderbolt, flamethrower   # +0.30
+
+# --- Conditions you can add to any rule (see HOW_TO_RUN.txt section 6). Examples, switched off:
+# vs tyranitar: switch to resist Rock if my hp above 60 and target hp above 50   # +0.30
+# vs * with role=sweepers: prefer switch if my hp below 35 and I can switch to role=physicalwalls with hp above 50
+# vs blissey: prefer attack if foe hp below 40 and foe bench hp below 30   # +0.20

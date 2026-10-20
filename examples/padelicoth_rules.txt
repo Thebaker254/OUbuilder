@@ -1,0 +1,40 @@
+# BotPadeliCOTH's rules, from the PadeliCOTH guide (examples/padelicoth_team.txt is the team it plays).
+# Same syntax as playbook.txt; these ADD to the shared playbook, only for BotPadeliCOTH.
+# Plan: sand + Spikes + Wish support, Jirachi Calm Mind + Substitute as the win condition.
+
+# --- Jirachi: Substitute plays around Dugtrio and status; Calm Mind behind it; Wish lets it re-Sub.
+vs * with jirachi: use substitute if my substitute down and my hp above 55   # +0.4
+vs * with jirachi: use calmmind if my substitute up and my spa below 2   # +0.5
+vs blissey with jirachi: use thunderbolt   # +0.2
+vs skarmory, forretress with jirachi: use thunderbolt   # +0.1
+vs gengar, dugtrio with jirachi: use substitute if my substitute down   # +0.4
+
+# --- Blissey: Wish to heal a hurt teammate, Thunder Wave to set up, Soft-Boiled to stay healthy.
+vs * with blissey: use wish if my hp above 70   # +0.5
+vs * with blissey: use softboiled if my hp below 55   # +0.5
+vs salamence, snorlax, tyranitar, metagross, machamp, heracross, aerodactyl, dugtrio with blissey: use thunderwave   # +0.3
+
+# --- Forretress: Spikes and Spin; Zap Cannon vs Gengar and Skarmory; Hidden Power Bug otherwise.
+vs * with forretress: use spikes if foe spikes below 3   # +0.4
+vs * with forretress: use rapidspin if my spikes above 0   # +0.4
+vs gengar, skarmory with forretress: use zapcannon   # +0.5
+vs gengar, skarmory with forretress: avoid spikes   # 0.2
+vs celebi, jirachi with forretress: use hiddenpowerbug   # +0.3
+
+# --- Tyranitar: lead. "Pursuit Tar helps" against Gengar/Starmie/Celebi; Brick Break Blissey; Flamethrower Skarmory.
+vs gengar, starmie, celebi with tyranitar: use pursuit   # +0.4
+vs blissey, tyranitar with tyranitar: use brickbreak   # +0.3
+vs skarmory, forretress, metagross with tyranitar: use flamethrower   # +0.5
+
+# --- Swampert: Protect scouts; Roar phazes boosters; Toxic stalls.
+vs * with swampert: use roar if foe has used dragondance, swordsdance, bulkup, curse   # +0.6
+vs * with swampert: use roar if foe has used calmmind, nastyplot   # +0.6
+vs blissey, snorlax with swampert: use toxic   # +0.2
+
+# --- Salamence: Intimidate pivot; Brick Break the Blissey/Tyranitar; Hidden Power Grass the Swampert/Suicune.
+vs blissey, tyranitar with salamence: use brickbreak   # +0.35
+vs swampert, suicune, milotic with salamence: use hiddenpowergrass   # +0.4
+vs skarmory, forretress, metagross with salamence: use flamethrower   # +0.4
+
+# --- Known bad matchups: Dugtrio lead, weather-clear, Suicune / Snorlax: avoid staying in with the wrong mon.
+vs dugtrio: switch to jirachi, blissey   # +0.3

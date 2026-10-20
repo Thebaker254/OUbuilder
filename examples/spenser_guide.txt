@@ -1,0 +1,181 @@
+Okay, I want a new bot, this one should only use this team.
+
+These three pokemon, i have found, are the most useful for exploiting the bots' gameplays.
+Using this team, I have been able to achieve a record of 20-1. 
+
+This bot should review all replays from the "fartgpt" player, since i think all of them use this team.
+
+General Gameplan;
+-Use Protect. It scouts unrevealed moves, heals, spends enemy PP, and gives Burn/Poison an extra turn of damage.
+-Switching around after inflicting status, and using protect whenever it is guaranteed to work in order to maximize burn/poison damage as well as our own leftovers healing(if our mon isn't being chipped by sand). Being able to lure the opponent into using a move that i can safely switch out into a pokemon with immunity, or so much bulk that i take very little damage is very useful, especially after laying spikes, or inflicting poison/burn.  ex, Bots using Blissey repeatedly click seismic toss unless facing a ghost, so switching into Gengar is safe vs Blissey almost 100% of the time. Gengar can pretty safely use Wisp here, or taunt to prevent the blissey from using softboiled(the blissey will likely only do this if it has 0 Ice Beam PP). Lanturn should assume that any Pokemon that has Earthquake usage will use Earthquake on it, so Lanturn should switch unless it knows it is faster and can KO with Ice Beam or Thunderbolt(Hydro Pump can miss and should only be used if it knows it can live after using it).
+
+-Keeping as many members of the team alive as possible is really important, the bot should be rewarded for this more than usual, it is very possible to 6-0 with this team(at least for me, a human player)
+
+Each Pokemon and their general logic:
+
+Lanturn Lead matchups,
+-Metagross: use Protect turn 1 vs Metagross, Salamence, Swampert. If they use Earthquake, switch to Skarmory and set at least one layer of Spikes.
+-Suicune: alternate between Thunderbolt/Protect unless the suicune has any calm mind stacks, in that case, spam thunderbolt. If it has calm mind stacks and uses rest, immediately switch to -Skarmory and use Roar.
+-Zapdos: Ice Beam, then if they used a super effective hidden power, switch to Blissey. If they used Toxic, Ice Beam again, then switch to Blissey. 
+-Tyranitar: Switch to Flygon.
+-Salamence: use Protect turn 1. If they use Earthquake or Rock Slide, switch to Skarmory and set at least one layer of Spikes.  Otherwise spam Ice Beam.
+-Swampert: use Protect turn 1 vs Metagross, Salamence, Swampert. If they use Earthquake, switch to Skarmory and set at least one layer of Spikes.
+-Blissey: Switch to Skarmory.
+-Snorlax: Switch to Skarmory.
+-Skarmory: Spam Thunderbolt. If they used a super effective hidden power, switch to Gengar. If they used Toxic, Thunderbolt again, then switch to Gengar. 
+-Registeel: Switch to Flygon.
+-Milotic: Spam Thunderbolt. Alternate between thunderbolt and protect unless they have revealed Recover.
+
+Gengar:
+-Taunt is for opposing Skarmory to prevent them from setting up spikes
+-Wil-o-wisp anything that hasn't been revealed to have Rest
+-Thunderbolt/Ice Punch should be avoided unless they can deal more than 50%HP to the opponent.
+-Switch to Skarmory or Flygon after inflicting Burn to physical attackers. Switch to Blissey or Lanturn after Burning Salamence so they can KO with Ice Beam.
+-When to switch this Gengar in;
+-- vs Snorlax if the Snorlax has no Status.
+-- vs anything that just used a fighting move.
+
+
+Gyarados:
+-Using Gyarados and maximizing Dragon Dance efficiency;
+ --If Gyarados is facing something that cannot easily KO Gyarados, like Milotic or Suicune or something, it should use Dragon Dance as many times as it can get away with before it needs to start attacking. To be more clear on that, it shouldnt Dragon Dance until it can only take 1 more hit, cause then it probably wont be able to KO whatever is in front of it, if it can use it twice, then 2HKO whatever is in front of it, while that opp is only dealing <20% HP damage to Gyarados, then Gyarados needs to save at least 40% of its HP so it can succesfully deal those 2 Hits to KO. At any time that Gyarados can 1 Hit KO something, it should check first if it can get away with another Dragon Dance before KO'ing, since this will set it up in a more favorable position than if it didn't greedily use Dragon Dance again. It should prefer to use Hidden Power over Double-Edge if both can KO, since Double-Edge costs a little bit of its HP.
+-Gyarados should always check if it can Dragon Dance.
+-Revenge Intimidate;
+--After one of our team members is KO'd by a physical attacker, Gyarados can be sent in to activate intimidate, then if Gyarados isn't faster and can't 1HKO or Setup Dragon Dance safely, it can switch out to Flygon or Skarmory.
+
+Blissey:
+-Softboiled if our HP is 57% or lower.
+-Ice Beam if we see Salamence or Flygon
+-Aromatherapy if any of our teammates are inflicted by any status. Do not use it to cure our own Blissey, since it has Natural Cure
+-If this blissey has Toxic successfully used on it. Switch after at most 2 turns.
+-Seismic Toss against anything that can't deal more than 40% damage to this Blissey
+
+Flygon:
+-Should switch out before leaving itself vulnerable to being KO'd. Flygon is really important for this team.
+-Protect should be used to heal in in between attacking our opponents. Especially if they are poisoned.
+-Earthquake is our best tool for removing Metagross and Registeel, but we should use Protect first and after every Earthquake. This both heals us and harshly punishes Metagross/Registeel using Explosion. Using Earthquake should also be used anytime it can KO something slower than our Flygon.
+Earthquake is also how we KO Tyranitar. Same thing, alternate between Earthquake and Protect UNLESS the Tyranitar has +1 to any of its stats(from dragon dance, baton pass, pinch berry, whatever).
+-Rock Slide, great for fighting Zapdos with as long as we have confirmed that the Zapdos does not have Hidden Power Ice. Our preference for fighting Zapdos, is using our Blissey, then Lanturn, then Flygon.
+-Toxic can be used on anything not immune to poison(snorlax included) and anything confirmed to have no Ice type moves or no remaining PP on those ice type moves.
+
+Skarmory:
+-#1 priority is setting spikes if there are none on the field. Multiple layers are not needed, but they are good to place if they are safe to do so. Prefer keeping skarmory alive and high HP over setting more than 1 layer.
+-When facing a rapid spin user, spam Drill Peck instead of setting spikes.
+-Drill peck should be lower than normal priority for this skarmory.
+-Protect is very useful for healing, should be used on alternating turns to heal as long as we are not letting anything stack boosts or Spikes.
+-Roar anything with any boosted stats.
+-Roar opposing Skarmory if our Drill Peck score is high(unless Drill Peck can 1HKO).
+
+
+Specific enemies:
+Protect to scout the sets.
+
+Blissey: Switch to Gengar, use Wil-o-wisp(if it has no status), then switch to Skarmory, Protect, then switch back to Gengar and taunt(as long as that Blissey stays out), loop for easy blissey KO.
+
+Metagross: Click protect if you have it and didnt use it successfully last turn, then switch to Skarmory or Flygon, then protect again, then, if Skarmory, alternate Spikes/Protect until they are at 3 layers, if they are, alternate Protect/Roar. If Flygon, alternate Protect/Earthquake.
+
+Suicune: Switch to Lanturn or Blissey
+Lanturn should alternate between Thunderbolt/Protect unless the suicune has any calm mind stacks, in that case, spam thunderbolt. If it has calm mind stacks and uses rest, immediately switch to Skarmory and use Roar.
+Blissey should spam seismic toss vs suicune, making sure to use softboiled if Blissey ever gets below 60% HP.
+
+Zapdos, Raikou, Jolteon: Switch to Blissey or Lanturn.
+If they are dealing a super effective hidden power on Lanturn, that means its grass, and we can safely switch to Blissey or Flygon, who can use Earthquake/Rock Slide to fight them.
+
+Tyranitar: Switch to Flygon
+
+Salamence: If it's Mixed (has Dragon Claw, Fire Blast, Flamethrower, Hidden Power(Could be Flying or Grass, try to figure that out) Brick Break could be either DD or Mixed, but usually means Mixed) Ice Beam it with Lanturn try to avoid putting our Skarmory, Flygon, Blissey in front of it. If its physical(Choice Band or Dragon Dance) Switch to Skarmory or Flygon.
+
+Swampert: Switch to Gyarados. If Gyarados is KO'd, try to Burn it with Wisp, or Toxic it with Flygon, then when it has status (and does not have the move refresh) switch around and use protect to KO it with status damage. Skarmory can also Roar it to deal damage with Spikes.
+
+Snorlax: Switch to Gengar and Burn it. If it has Shadow Ball, switch to Skarmory after it's been burned.
+
+Skarmory: If 2HKO available, go for it. Prefer Taunt if we have Gengar out and Skarmory isnt currently affected by Taunt.
+
+Registeel: Switch to Gengar or Flygon.
+
+Milotic: Switch to Lanturn, Gyarados or Blissey.
+
+Claydol: Protect on alternating turns. Switch to Gengar to prevent it from Rapid spinning away our Spikes layers.
+
+Gengar: Switch to Blissey, it should be able to KO with Ice Beam.
+
+Starmie: Switch to Blissey or Lanturn.
+
+Heracross: Switch to Gyarados and assume it knows Rock Slide.
+
+Celebi: Switch to Skarmory.
+
+Forretress: Switch to Gengar and keep it Taunted to prevent Spikes, Burn it, then spam thunderbolt.
+
+Claydol: Do not switch Gengar in, let it use Rapid Spin and we can spike again later. 
+Assume it has Earthquake, Rapid Spin, Ice Beam, Shadow Ball, Explosion until all of its moves are revealed. If it has 40% HP or less, Protect, then switch Gengar in.
+
+
+
+
+Additional notes:
+If any of our Pokemon are frozen or asleep, we should switch into Blissey and prioritize using Aromatherapy.
+
+If we plan to switch, and our opponent has no boosted stats, we should Protect if we didn't last turn.
+
+Avoid inflicting status on Pokemon that may have Guts
+
+If we see Registeel: Switch to Gengar or Flygon. Prioritize Taunt to avoid Thunder Wave if we are not already Paralyzed, then Burn it, then stay in until it switches out.
+
+We should avoid using Protect against Sleeping or Frozen opponents.
+
+We Should avoid using protect if we are frozen, asleep, burned, or poisoned.
+
+If we have switched/protected at least 3 turns in a row and our team has lost more total HP% than our enemies, we need to attack or status if they aren't statused already.
+
+
+
+
+
+=====================================================================
+VERSION 2 NOTES (added by Claude; the guide above is unchanged and is still what spenser_classic plays)
+=====================================================================
+Why: the guide-only Spenser lost all of his last 61 live games, nearly always 6-0, to the evolved Blissey / Claydol / Dugtrio / Milotic /
+Skarmory / Tyranitar stall team. Typical game (87986): the "Blissey loop" (Gengar Wisp / Taunt <-> Skarmory Protect) - that Blissey Ice
+Beamed Gengar and Soft-Boiled every time the 2-turn Taunt ran out, and one Blissey took Flygon, Gengar and Skarmory down with it.
+
+What Spenser does now (ou_builder/spenserbot.py):
+* He runs on the Claude bot's engine (claudebot.py): every switch is worked out with the damage calculator on the position in front of him -
+  our own Spikes on the way in, who survives coming in, sleep turns of a resting foe, the foe's real hitting power (calibrated from its
+  hits), "no progress against a healer -> bring the teammate that hits it twice as hard", and the fallback brain's "never" list.
+* Kept from this guide: Lanturn's turn-1 Protect vs Metagross / Salamence / Swampert, Lanturn leaving Earthquake users unless it is faster and
+  KOs, Hydro Pump only when Lanturn lives through the reply, Protect while the foe's poison / burn ticks; Gyarados' Dragon Dance rule (as many
+  Dances as it can afford while keeping the HP for the hits it needs); Flygon's Protect / Earthquake alternation (used if Flygon is played);
+  Skarmory vs a Rapid Spin user: Toxic then Drill Peck instead of Spikes.
+* Lanturn only claims the turn with a hit that matters (25%+); a 12% Hydro Pump into Blissey is left to the engine (which brings Gyarados).
+* A foe sleeping through its own Rest is a free turn: free Dragon Dance, free Spikes, or a harder hitter comes in for free.
+
+TEAM (Lanturn fixed; the rest picked in the offline simulator, 240 games per line vs offense / balance / stall, two seeds):
+  Lanturn @ Leftovers   (unchanged)          Zapdos @ Leftovers    Thunderbolt / Hidden Power Grass / Rest / Sleep Talk
+  Gyarados @ Leftovers  (unchanged)          Blissey @ Leftovers   (unchanged)
+  Tyranitar @ Leftovers Rock Slide / Earthquake / HP Bug / Pursuit   (v2.1: replaced by Flygon, see below)
+  Skarmory @ Leftovers  Spikes / Drill Peck / Protect / Toxic
+                                                   seed 11   seed 23
+  guide engine, guide team (spenser_classic)        0.294     0.290
+  new engine, guide team                            0.392       -
+  new engine, guide team + Toxic Skarmory           0.546       -
+  new engine, Lanturn/Zapdos/Gyarados/Blissey/
+              Flygon/Toxic Skarmory                 0.583     0.598   (best vs offense and stall, weak vs balance)
+  new engine, THIS TEAM                             0.610     0.617   (vs the stall team: 61 W / 13 L / 6 D and 59 W / 9 L / 12 D of 80)
+Toxic on Skarmory was the single biggest change against the stall team. Weak spot: offense (about 22 of 80 wins).
+The old team is kept as examples/spenser_team_classic.txt.
+
+VERSION 2.1 NOTES (two live losses, 17 Oct: vs skarmorius and vs BotSerral)
+* vs skarmorius: a Dragon Dance Tyranitar lead swept all six. Lanturn's "Protect first, then switch" handed it the first Dance; Skarmory came
+  in on +1 and laid Spikes into +2 Rock Slides; then Lanturn, Gyarados, Zapdos, Blissey and Tyranitar each died in one hit. Nothing on the
+  team resisted Rock or was immune to Earthquake. -> FLYGON IS BACK, in Tyranitar's slot: Earthquake / Toxic / Protect / Flamethrower
+  (Impish, 252 HP / 220 Def). Rock resist, Ground immune, and Flamethrower for Skarmory / Metagross / Forretress.
+* No scouting Protect before a switch against a foe that can boost (a boost move shown or in its likely set, or a lead Tyranitar / Snorlax /
+  Salamence / Gyarados / Suicune / Raikou / Jirachi / Celebi / Heracross that has shown fewer than two moves). The switch goes straight in.
+* vs BotSerral: Lanturn Protected into a Curse Snorlax, then Skarmory Protect / Toxic / Protect / Toxic while it Cursed - Toxic into its
+  Immunity twice. -> an ability the battle has shown now counts (Immunity: no Toxic; Limber: no Thunder Wave; Insomnia / Vital Spirit: no
+  sleep; Water Veil / Flash Fire: no Will-O-Wisp), and no Protect into a boosted foe that takes no poison / burn damage.
+Offline sim (240 games, same pool):        offense  balance  stall   score s11  score s23
+  v2 team (Tyranitar), these engine fixes   22/80    60/80   61/80     0.600      0.621
+  v2.1 team (Flygon instead of Tyranitar)   48/80    27/80   72/80     0.629      0.633
+Weak spot now: the beerlover balance team (Gengar / Starmie walk around without Tyranitar's Pursuit).

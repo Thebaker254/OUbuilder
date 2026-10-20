@@ -1,0 +1,29 @@
+# --- secrets / per-machine settings
+.env
+.env.*
+!.env.example
+data/ui_settings.json
+
+# --- Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- generated data, caches and outputs (rebuildable, often very large)
+data/cache/
+data/dex.json
+data/validated.json
+data/vr/
+data/elo/
+reports/
+runs/
+replays_pro/
+replays_pro_before_*/
+node_modules/
+
+# --- OS junk
+desktop.ini
+Thumbs.db
+.DS_Store

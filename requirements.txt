@@ -1,0 +1,3 @@
+# Stages 1-2 (stats, calc, core builder, analysis) use only the Python standard library.
+# Stage 3 gauntlet runner (local battles):
+poke-env

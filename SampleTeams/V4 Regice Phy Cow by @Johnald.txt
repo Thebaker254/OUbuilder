@@ -1,0 +1,57 @@
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Drill Peck
+- Protect
+
+Miltank (F) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 84 Def / 172 SpD
+Impish Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Heal Bell
+- Milk Drink
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 SpA / 4 SpD
+Calm Nature
+IVs: 0 Atk
+- Ice Beam
+- Thunderbolt
+- Rest
+- Psych Up
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day

@@ -1,0 +1,60 @@
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Spikes
+- Rapid Spin
+- Hidden Power Ghost
+- Counter
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 28 HP / 252 Def / 228 Spe
+Timid Nature
+IVs: 0 Atk
+- Seismic Toss
+- Toxic
+- Soft-Boiled
+- Wish
+
+Starmie @ Leftovers
+Ability: Natural Cure
+Level: 97
+EVs: 252 HP / 4 Def / 252 SpD
+Sassy Nature
+IVs: 0 Atk / 0 Spe
+- Surf
+- Nightmare
+- Rapid Spin
+- Recover
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 88 HP / 216 Atk / 204 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Brick Break
+- Refresh
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Protect
+- Roar
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 252 HP / 16 Atk / 240 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Knock Off
+- Hidden Power Bug
+- Rock Slide
+- Swords Dance

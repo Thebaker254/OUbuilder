@@ -1,0 +1,57 @@
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 104 SpA / 152 Spe
+Modest Nature
+- Substitute
+- Calm Mind
+- Hydro Pump
+- Toxic
+
+Charizard @ Lum Berry
+Ability: Blaze
+EVs: 252 Atk / 120 SpA / 136 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Brick Break
+- Dragon Dance
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Roar
+- Thunderbolt
+- Hidden Power Grass
+- Baton Pass
+
+Sceptile @ Leftovers
+Ability: Overgrow
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Leaf Blade
+- Leech Seed
+- Substitute
+- Hidden Power Ice
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 56 Atk / 108 Def / 96 SpD
+Relaxed Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 248 HP / 140 Atk / 32 SpA / 88 Spe
+Naughty Nature
+IVs: 30 Def / 30 SpA
+- Meteor Mash
+- Earthquake
+- Explosion
+- Hidden Power Grass

@@ -1,0 +1,53 @@
+# BotTigerSuit's rules, from the TigerSuit guide (examples/tigersuit_team.txt is the team it plays).
+# Same syntax as playbook.txt; these ADD to the shared playbook, only for BotTigerSuit.
+
+# --- Lead lines. Skarmory leads: "Spike t1, HP Fight t2 (unless DD, then Roar)".
+vs tyranitar with skarmory: use spikes if turn is 1   # +0.9
+vs tyranitar with skarmory: use hiddenpowerfighting if turn is 2   # +0.9
+vs tyranitar with skarmory: use roar if turn above 1 and foe has used dragondance, swordsdance, bulkup   # +1.2
+vs metagross with skarmory: use spikes if turn is 1   # +0.9
+vs metagross with skarmory: use roar if turn is 2   # +0.9
+vs suicune with skarmory: use spikes   # +0.8
+vs skarmory with skarmory: use taunt if turn is 1   # +0.9
+vs skarmory with skarmory: use spikes if turn is 2   # +0.9
+vs zapdos with skarmory: switch to registeel if turn is 1   # +1.0
+vs salamence with skarmory: switch to starmie if turn is 1   # +1.0
+# Skarmory stays in until it dies: damage on Tyranitar/Magneton is the point of it.
+vs magneton, tyranitar with skarmory: use hiddenpowerfighting   # +0.4
+# Taunt the Forretress teams so they can't Spin or set up their own Spikes.
+vs forretress with skarmory: use taunt   # +0.5
+vs forretress with skarmory: avoid roar   # 0.3
+
+# --- Zapdos: Registeel turn 1, then Seismic Toss.
+vs zapdos with registeel: use seismictoss   # +0.5
+vs zapdos: switch to registeel if foe does not know hiddenpowerice   # +0.3
+
+# --- Suicune: Spikes until Skarmory is dead, then Registeel (Roar when they set up).
+vs suicune: switch to registeel if I cannot switch to skarmory   # +0.5
+
+# --- Starmie: Recover when it is hurt and the foe can't punish; it revenge kills chipped Magneton / Tyranitar.
+vs magneton, tyranitar with starmie: prefer attack if foe hp below 70   # +0.4
+vs celebi with starmie: use surf   # +0.3
+vs * with starmie: use recover if my hp below 55   # +0.5
+
+# --- Swampert: Substitute in the face of walls, then Endeavor. Roar defcune.
+vs snorlax, suicune, swampert, metagross with swampert: use substitute if my substitute down and my hp above 60   # +0.5
+vs snorlax, suicune, swampert, metagross with swampert: use endeavor if my substitute up and my hp below 60   # +0.6
+vs suicune with swampert: use roar if foe has used calmmind, curse   # +0.6
+vs * with swampert: use endeavor if my hp below 40 and foe hp above 60   # +0.4
+
+# --- Registeel: Thunder Wave on the switch, Explode when Starmie spins, Toss the subs, Counter Dugtrio.
+vs gengar, blissey, snorlax, tyranitar, salamence, metagross with registeel: use thunderwave   # +0.3
+vs dugtrio with registeel: use counter   # +0.5
+vs * with registeel: use seismictoss if foe substitute up   # +0.6
+vs starmie with registeel: use explosion if foe knows rapidspin   # +0.5
+
+# --- Tyranitar: Substitute punishes Blissey switches (then Focus Punch). Crunch the Gengar. Thunder Milotic/Suicune.
+vs blissey with tyranitar: use substitute if my substitute down   # +0.6
+vs blissey with tyranitar: use focuspunch if my substitute up   # +0.8
+vs gengar with tyranitar: use crunch   # +0.5
+vs milotic, suicune with tyranitar: use thunder   # +0.4
+vs skarmory with tyranitar: use thunder   # +0.3
+
+# --- Aerodactyl: Hidden Power Bug stops Celebi stat pass; Rock Slide / Double-Edge otherwise.
+vs celebi with aerodactyl: use hiddenpowerbug   # +0.7

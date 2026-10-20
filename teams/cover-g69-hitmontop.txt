@@ -1,0 +1,56 @@
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 252 SpD / 4 Spe
+Calm Nature
+- Thunderbolt
+- Rest
+- Toxic
+- Light Screen
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 40 Def / 216 SpA
+Quiet Nature
+- Earthquake
+- Hydro Pump
+- Ice Beam
+- Curse
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Aromatherapy
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Ice Punch
+- Hidden Power Grass
+- Hypnosis
+
+Hitmontop @ Leftovers
+Ability: Intimidate
+EVs: 252 HP / 116 Atk / 136 Def / 4 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Brick Break
+- Hidden Power Ghost
+- Earthquake
+- Rapid Spin

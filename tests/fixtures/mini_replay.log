@@ -1,0 +1,90 @@
+|j|☆fartgpt
+
+|j|☆mishamaru
+|t:|1791924877
+|gametype|singles
+|player|p1|fartgpt|sage-gen2jp|1350
+|player|p2|mishamaru|265|1424
+|gen|3
+|tier|[Gen 3] OU
+|rated|
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|t:|1791924877
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Lanturn|Lanturn, M|401/401
+|switch|p2a: Zapdos|Zapdos|100/100
+|turn|1
+|c|☆mishamaru|glhf
+|inactive|Battle timer is ON: inactive players will automatically lose when time's up. (requested by mishamaru)
+|inactive|Time left: 150 sec this turn | 150 sec total | 60 sec grace
+|
+|t:|1791924897
+|switch|p2a: Swampert|Swampert, F|100/100
+|move|p1a: Lanturn|Surf|p2a: Swampert
+|-damage|p2a: Swampert|69/100
+|
+|-heal|p2a: Swampert|75/100|[from] item: Leftovers
+|upkeep
+|turn|2
+|inactive|Time left: 150 sec this turn | 150 sec total
+|
+|t:|1791924904
+|switch|p1a: 182Spe Standard|Skarmory, F|331/331
+|move|p2a: Swampert|Toxic|p1a: 182Spe Standard
+|-immune|p1a: 182Spe Standard
+|
+|-heal|p2a: Swampert|82/100|[from] item: Leftovers
+|upkeep
+|turn|3
+|inactive|Time left: 150 sec this turn | 150 sec total
+|
+|t:|1791924907
+|move|p1a: 182Spe Standard|Spikes|p2a: Swampert
+|-sidestart|p2: mishamaru|Spikes
+|move|p2a: Swampert|Surf|p1a: 182Spe Standard
+|-damage|p1a: 182Spe Standard|243/331
+|
+|-heal|p1a: 182Spe Standard|263/331|[from] item: Leftovers
+|-heal|p2a: Swampert|88/100|[from] item: Leftovers
+|upkeep
+|turn|4
+|inactive|Time left: 150 sec this turn | 150 sec total
+|
+|t:|1791924909
+|move|p1a: 182Spe Standard|Spikes|p2a: Swampert
+|-sidestart|p2: mishamaru|Spikes
+|move|p2a: Swampert|Surf|p1a: 182Spe Standard
+|-damage|p1a: 182Spe Standard|171/331
+|
+|-heal|p1a: 182Spe Standard|191/331|[from] item: Leftovers
+|-heal|p2a: Swampert|94/100|[from] item: Leftovers
+|upkeep
+|turn|5
+|inactive|Time left: 150 sec this turn | 150 sec total
+|
+|t:|1791924911
+|move|p1a: 182Spe Standard|Spikes|p2a: Swampert
+|-sidestart|p2: mishamaru|Spikes
+|move|p2a: Swampert|Surf|p1a: 182Spe Standard
+|-damage|p1a: 182Spe Standard|100/331
+|
+|-heal|p1a: 182Spe Standard|120/331|[from] item: Leftovers
+|-heal|p2a: Swampert|99/100|[from] item: Leftovers
+|upkeep
+|turn|6
+|faint|p2a: Swampert
+|win|fartgpt

@@ -1,0 +1,132 @@
+Bulky Dragon Dance (Tyranitar) @ Leftovers  
+Ability: Sand Stream  
+EVs: 184 HP / 140 Atk / 4 SpD / 180 Spe  
+Adamant Nature  
+- Dragon Dance  
+- Rock Slide  
+- Earthquake  
+- Hidden Power [Bug]  
+
+SuitTar (Tyranitar) @ Leftovers  
+Ability: Sand Stream  
+EVs: 248 HP / 252 SpA / 8 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Crunch  
+- Pursuit  
+- Fire Blast  
+- Ice Beam  
+
+BKCTar (Tyranitar) @ Leftovers  
+Ability: Sand Stream  
+EVs: 248 HP / 248 Atk / 12 Spe  
+Adamant Nature  
+IVs: 30 SpD / 30 Spe  
+- Rock Slide  
+- Earthquake  
+- Hidden Power [Bug]  
+- Focus Punch  
+
+karatetar (Tyranitar) (M) @ Black Belt  
+Ability: Sand Stream  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Adamant Nature  
+- Brick Break  
+- Double-Edge  
+- Focus Punch  
+- Rock Slide  
+
+Standard (Skarmory) @ Leftovers  
+Ability: Keen Eye  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+IVs: 0 Atk  
+- Spikes  
+- Roar  
+- Protect  
+- Toxic  
+
+thief (Skarmory)  
+Ability: Keen Eye  
+EVs: 252 HP / 24 Def / 216 SpD / 16 Spe  
+Careful Nature  
+- Spikes  
+- Thief  
+- Roar  
+- Drill Peck  
+
+Taunt Wisp (Gengar) @ Leftovers  
+Ability: Levitate  
+EVs: 168 HP / 164 SpD / 176 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Will-O-Wisp  
+- Taunt  
+- Thunderbolt  
+- Ice Punch  
+
+bulky (Gengar) @ Leftovers  
+Ability: Levitate  
+EVs: 248 HP / 52 Def / 112 SpD / 96 Spe  
+Timid Nature  
+- Fire Punch  
+- Giga Drain  
+- Will-O-Wisp  
+- Explosion  
+
+Dragon Dance (Salamence) @ Leftovers  
+Ability: Intimidate  
+EVs: 116 HP / 252 Atk / 140 Spe  
+Adamant Nature  
+IVs: 30 SpA / 30 SpD / 30 Spe  
+- Dragon Dance  
+- Hidden Power [Flying]  
+- Earthquake  
+- Rock Slide  
+
+Mixed (Salamence) @ Leftovers  
+Ability: Intimidate  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Dragon Claw  
+- Fire Blast  
+- Hidden Power [Grass]  
+- Brick Break  
+
+Bulky Physical Attacker (Metagross) @ Leftovers  
+Ability: Clear Body  
+EVs: 252 HP / 252 Atk / 4 Def  
+Adamant Nature  
+- Meteor Mash  
+- Earthquake  
+- Rock Slide  
+- Explosion  
+
+beats Tar (Snorlax) @ Leftovers  
+Ability: Immunity  
+EVs: 144 HP / 152 Atk / 196 Def / 16 SpD  
+Adamant Nature  
+- Body Slam  
+- Earthquake  
+- Shadow Ball  
+- Self-Destruct  
+
+subrest bold antilax (Suicune) @ Leftovers  
+Ability: Pressure  
+Shiny: Yes  
+EVs: 252 HP / 172 Def / 52 SpA / 32 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Rest  
+- Substitute  
+- Surf  
+
+Choice Band (Aerodactyl) @ Choice Band  
+Ability: Rock Head  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Rock Slide  
+- Earthquake  
+- Double-Edge  
+- Hidden Power [Bug]  

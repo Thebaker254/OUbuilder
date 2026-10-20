@@ -1,0 +1,55 @@
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 228 SpD / 32 Spe
+Calm Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Thunder Wave
+- Baton Pass
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 136 Def / 120 SpD
+Relaxed Nature
+- Curse
+- Earthquake
+- Ice Beam
+- Rest
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 64 HP / 176 Atk / 100 Def / 128 SpD / 40 Spe
+Adamant Nature
+- Return
+- Earthquake
+- Shadow Ball
+- Self-Destruct
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Rapid Spin
+- Earthquake
+- Explosion
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Taunt
+- Thunderbolt
+- Ice Punch
+
+Regirock @ Leftovers
+Ability: Clear Body
+EVs: 216 HP / 180 Atk / 112 SpD
+Adamant Nature
+- Counter
+- Explosion
+- Thunder Wave
+- Rock Slide

@@ -1,0 +1,57 @@
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 160 SpD / 96 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Taunt
+- Toxic
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 124 Def / 92 SpA / 44 SpD
+Relaxed Nature
+- Earthquake
+- Hydro Pump
+- Roar
+- Protect
+
+Gyarados @ Leftovers
+Ability: Intimidate
+EVs: 48 HP / 176 Atk / 36 Def / 248 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Dragon Dance
+- Substitute
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Thunderbolt
+- Hidden Power Ice
+- Baton Pass
+- Thunder Wave
+
+Hitmonlee @ Choice Band
+Ability: Limber
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Brick Break
+- Hidden Power Ghost
+- Rock Slide
+- Mach Punch
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Earthquake
+- Rapid Spin
+- Psychic
+- Explosion

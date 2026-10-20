@@ -1,0 +1,56 @@
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Shedinja @ choiceband
+Ability: wonderguard
+EVs: 252 Atk / 4 SpD / 252 Spe
+Lonely Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- shadowball
+- hiddenpowerfighting
+- silverwind
+- aerialace
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 36 HP / 216 Atk / 168 Def / 68 SpD / 20 Spe
+Adamant Nature
+- Curse
+- Earthquake
+- Double-Edge
+- Shadow Ball
+
+Kingdra (F) @ Leftovers
+Ability: Swift Swim
+EVs: 240 HP / 252 SpA / 16 Spe
+Modest Nature
+IVs: 0 Atk
+- Rain Dance
+- Surf
+- Ice Beam
+- Substitute
+
+Raikou @ Leftovers
+Ability: Pressure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Thunderbolt
+- Hidden Power Grass
+- Crunch
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 100 Atk / 112 Def / 32 SpA / 12 SpD
+Careful Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion

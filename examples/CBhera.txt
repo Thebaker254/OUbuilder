@@ -1,0 +1,8 @@
+El Buggo (Heracross) @ Choice Band  
+Ability: Guts  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Megahorn  
+- Focus Punch  
+- Rock Slide  
+- Brick Break  

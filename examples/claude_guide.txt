@@ -1,0 +1,79 @@
+CLAUDE BOT: FLOWCHART (the rules ou_builder/claudebot.py follows, in this order, every turn)
+Team (examples/claude_team.txt): Gengar (lead), Skarmory, Blissey, Tyranitar, Swampert, Zapdos.
+Plan: Gengar scouts and burns/taunts, Skarmory lays Spikes, Blissey cures and paralyses, Tyranitar/Swampert/Zapdos hit hard and Rest.
+
+EVERY TURN, TOP TO BOTTOM (first rule that fires wins)
+1. Foe passive for several turns and we are behind -> press: Toxic / Wisp / Thunder Wave the foe, or attack. Not when it would just get the
+   active Pokemon knocked out.
+2. A teammate is asleep or frozen and Blissey is on the bench (and gets in with 30%+ after our own Spikes) -> bring Blissey in (Natural Cure).
+   Our own Rest sleep on a Pokemon with Sleep Talk is slept through instead.
+3. The foe is asleep from its own Rest and cannot move this turn (Gen 3: asleep exactly 2 turns) -> FREE TURN: Spikes if they still pay,
+   else our best hit, else bring in the Pokemon that hits it hardest. Never a switch away from it, never a status move into it.
+   (A sleeping foe with an unknown counter counts as half a threat; frozen as a quarter; Sleep Talk shown = a full threat.)
+4. We already switched 3 turns in a row -> stop switching, use a move.
+5. Stalemate guard: foe HP has not dropped in 10 turns -> reset and let the normal brain pick.
+6. In danger (foe's best hit would KO us and we cannot KO first) -> switch to the best answer THAT SURVIVES COMING IN
+   (its HP - our own Spikes - the foe's best hit >= 15%). If nobody survives the switch, stay and hit.
+   Answer score = 0.5*our damage - foe damage to it - our Spikes on it + 0.1 if faster; -0.6 if it can be KO'd, -0.3 if under 40%, -0.5 if asleep.
+   Anything our own Spikes alone would KO is never an answer. Each repeat switch is less likely (x0.45 per switch in a row).
+7. The active Pokemon's own handler (below).
+8. Nothing from the handler: outclassed (our best hit < 10% while it takes 18%+ of us) -> the best surviving answer;
+   or a healthy (50%+ after Spikes), surviving answer scores 0.35 better than staying -> that answer.
+9. Otherwise the ordinary brain picks, under the "never" rules: no Roar/Whirlwind with nothing to drag in, no Spikes at 3 layers or with no foe
+   left, no status into a statused / Substitute / immune foe, no Will-O-Wisp on a special attacker, no Protect twice in a row or into a sleeper,
+   no switch-in our Spikes (or Spikes + the foe's best hit) would KO, no switch at all while the foe sleeps through its Rest (unless we do
+   nothing to it). If the brain still finds nothing, Claude hits with whatever does damage - never a random move.
+
+GENGAR: Taunt Skarmory/Forretress/Blissey/Celebi or any healer. Will-O-Wisp a physical attacker once (not Fire, not Guts, not already statused,
+  not if it can KO now). Then, if its best hit does under 25%, hand the foe to whoever hits it hardest (Taunt Blissey, then Tyranitar).
+SKARMORY (Spikes / Drill Peck / Protect / Toxic): (Roar boosts away / Roar into 2+ layers when a set carries Roar.) Spikes layer 1 if safe, layers 2-3 while above 55% and the foe's hit is small.
+  Once 3 layers are up, or under 40%, leave for the best answer. Toxic a walled foe (also the last foe). Protect to tick Leftovers/poison.
+  Drill Peck the last foe, a walled foe it hits for 20%+, or a foe it can finish.
+BLISSEY: Aromatherapy if a teammate has a status. Soft-Boiled under 55%. Thunder Wave the faster healthy attacker (not Ground/Electric).
+  Leave when badly poisoned for 2 turns (Natural Cure), or vs a Ghost (Seismic Toss does nothing).
+TYRANITAR: Leave when the foe just used a Fighting move. Pursuit only when it finishes the foe, or when the foe has a reason to run (a Ghost /
+  Psychic that cannot hurt Tyranitar) and the doubled Pursuit beats our best hit. A foe that is hitting Tyranitar hard gets the real attack.
+SWAMPERT, ZAPDOS: Rest under 45% if the foe cannot punish it. Otherwise ordinary brain.
+  Zapdos carries Hidden Power GRASS (IVs 30 Atk / 30 SpA), not Ice: 80-95% on any Swampert, super effective on Tyranitar, Claydol, Milotic.
+
+ALWAYS (round 2):
+* CALIBRATION: every hit the foe lands is compared with the calculator's guess. When a foe hits harder than its usage set (a special Swampert,
+  a Choice Band user), its Attack / Sp. Atk is scaled up for the rest of the battle (at most x1.6, so one crit cannot distort it). The flowchart,
+  the fallback brain and forced switches all use the corrected numbers. Physical / special is judged by the moves it has shown.
+* CURE RULE: Blissey only comes in to cure if it survives the hit coming in; our own 2-turn Rest sleep is never "cured".
+* WALL BREAKER: against a foe that heals (shown, seen healing 20%+, or a species that always carries recovery) when our best hit is under 20%:
+  the healthy teammate that hits it twice as hard (30%+) comes in. (Blissey vs Blissey -> Tyranitar.)
+* LOSING THE EXCHANGE: when the foe takes 30%+ a turn and twice what we deal, a +0.15 better healthy answer is enough to switch (else +0.35).
+* TOXICED BLISSEY: 3+ turns badly poisoned and under 50% -> out to anyone who survives coming in (Natural Cure).
+
+WHAT THE REPLAYS TAUGHT (runs/replays/claude, 16 games vs the evolved Blissey/Claydol/Dugtrio/Milotic/Skarmory/Tyranitar team: 12W 1L 3 ties)
+ * All 3 ties: our Skarmory (Spikes/Roar/Protect/Toxic: no attack) alone vs a Rest Claydol. 235 Roars failed (no foe left to drag in), then
+   Toxic/Spikes PP ran out and both sides Struggled to turn 200+. -> Drill Peck replaces Roar (in the simulator, replacing
+   Protect lost 0.39 -> 0.34 and replacing Toxic 0.23; replacing Roar kept 0.39); Roar with no bench is never chosen by any set.
+ * 174 turns the bot returned nothing and the agent played a RANDOM move (Toxic into a sleeping Claydol, Spikes at 3 layers). -> last resort.
+ * ~100 switches away from a foe sleeping through its Rest (the threat calc did not know it could not move), e.g. Skarmory <-> Tyranitar four
+   times in a row, Tyranitar eating its own side's Spikes each time. -> rule 3 and the sleep factor.
+ * Up 5-0 in 89239, the team crumbled to one Claydol: a 33% Gengar switched into Psychic, an 11% Swampert switched into Spikes and fainted on
+   entry. -> Spikes cost on entry, survivors only.
+ * The loss (89232): Gengar Taunted Blissey, then Wisped it (a special attacker) and traded 10% Thunderbolts for 22% Ice Beams (lost 66% HP);
+   Tyranitar clicked Pursuit (20%) into a Claydol that was Earthquaking it for 37% a turn. -> Gengar hands off, Pursuit rule.
+ Replay check (scripts/replay_probe.py re-runs the bot on every position of the 16 replays, 2155 decisions):
+   random moves 174 -> 0, Roar into nothing 235 -> 0, Pursuit into a non-fleeing foe 26 -> 0, switches away from a sleeper 102 -> 32.
+
+OFFLINE TEST LOG (simulator: full dex, foe sets visible to both sides, no PP / Struggle, so ties by PP never happen there; rough)
+ see HOW_TO_RUN.txt "CLAUDE BOT: LESSONS FROM ITS REPLAYS" for the numbers of this version.
+ Older: plain brain on this team: 11W 4D 5L | v1 6/7/7 | v2 4/3/13 | v3 9/1/10 (28-species mini dex)
+
+ROUND 2 (runs/replays/claude 89524-91212: 20 more games; the 13 played with the round-1 code went 9 W / 4 L / 0 ties, vs 12 W / 1 L / 3 ties in the first 16 games)
+ * Norman now plays the beerlover balance (Skarmory/Blissey/Tyranitar/Swampert/Gengar/Starmie) and the Trapless offense (Zapdos/Metagross/
+   Tyranitar/Swampert/Jirachi/Salamence) teams - exactly the two the simulator said we lose to. Three of the four losses were to Norman.
+ * 91193: a special Swampert (Hydro Pump / Ice Beam) took Skarmory 100% -> 25% in three turns while the calc expected ~15% a hit. -> calibration.
+   Nothing on the team hit Swampert hard. -> Zapdos HP Grass.
+ * 90392: an 85% Blissey was sent in to "cure" a resting Swampert, into a Tyranitar that had shown Focus Punch. -> cure rule. Before that, 23
+   turns of Blissey vs Blissey Seismic Toss with Tyranitar on the bench. -> wall breaker.
+ * 90841: a Toxiced Blissey Soft-Boiled at 10-30% five turns running and died to the poison. -> Toxiced Blissey rule.
+ Offline sim, 240 games (40 per pairing vs offense / balance / V5Tar stall, each played by greedy and stall), seed 11:
+   round-1 team (HP Ice)  W  89 L 143 D 8  score 0.388
+   HP Grass Zapdos        W 111 L 121 D 8  score 0.479   <- this version
+   Giga Drain Gengar      W 103 L 131 D 6  score 0.442
+ Repeat on a fresh seed (23): HP Ice 0.433 -> HP Grass 0.527. Giga Drain + HP Grass together: 0.479, no better, so Gengar keeps Ice Punch.

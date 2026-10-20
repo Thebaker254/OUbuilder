@@ -1,0 +1,1804 @@
+HOW TO RUN THE OU BUILDER + PRACTICE ARENA  (Windows)
+=====================================================
+EASIEST WAY: THE BROWSER PAGE (no typing commands)
+=====================================================
+1. Double-click START_UI.bat in the ou-builder folder.
+2. A black window opens and Firefox opens a tab (if it doesn't, copy the address shown in the
+   black window - http://127.0.0.1:8765/ - into Firefox). LEAVE THE BLACK WINDOW OPEN while you use the page.
+3. On the Start tab, follow the checklist: red items tell you what to fix. First time only:
+   download usage statistics + common sets, make teams (and do the one-time setup in the Help tab, step A4).
+4. Use "Start server" on the Start tab instead of typing the node command. Then use the other tabs:
+   Practice games, Overnight evolution (with "Stop after these games" and "Cull losers now"), Build a team, My teams, Results,
+   Playbook and learning, Tools. Everything printed appears in the black "Live output" panel at the bottom.
+5. When finished press Quit on the Start tab (or close the black window).
+If your Showdown folder is not D:\MY WORLD\pokemon-showdown, change it in step 2 on the Start tab.
+Everything below is the same functionality as typed commands, if you ever want them.
+
+=====================================================
+Folders (change them below if yours differ):
+  Bot/tools:  D:\MY WORLD\teambuilderbot\ou-builder
+  Showdown:   D:\MY WORLD\pokemon-showdown
+
+Every command is typed in a Command Prompt (Start, type cmd, Enter). Always type it as ONE line starting with
+"python" (typing only "arena" does nothing). Most commands run from the ou-builder folder.
+
+
+=====================================================
+0. QUICK START (the things you do most)
+=====================================================
+WINDOW 1 - the server. Leave it open the whole time:
+    cd /d "D:\MY WORLD\pokemon-showdown"
+    node pokemon-showdown start --no-security
+
+WINDOW 2 - the tools (run these two lines at the start of EVERY new window):
+    cd /d "D:\MY WORLD\teambuilderbot\ou-builder"
+    set PS_DIR=D:\MY WORLD\pokemon-showdown
+
+Then one of:
+    python -m ou_builder arena --games 20                   short practice run (all bots)
+    python -m ou_builder evolve --teams teams --hours 8     overnight team evolution
+    python -m ou_builder review-batch                       summary of everything played so far
+    python -m ou_builder build --set examples\lanturn.txt   new team around one Pokemon
+To stop: Ctrl+C in that window (evolve: see "STOP file" in section 3).
+After unzipping an update, choose "Replace". Your data\, teams\, runs\, reports\ folders are kept.
+
+
+=====================================================
+A. ONE-TIME SETUP (already done; redo only on a new computer)
+=====================================================
+ 1. Install Python (python.org, tick "Add Python to PATH"), Node.js, Git.
+ 2. Get Showdown:   cd /d "D:\MY WORLD"
+                    git clone https://github.com/smogon/pokemon-showdown.git
+                    cd pokemon-showdown
+                    npm install
+                    node build
+ 3. In ou-builder:  python -m pip install poke-env
+    (use "python -m pip", NOT plain "pip" - plain pip can fail with "Fatal error in launcher")
+ 4. Make the game-data file (needs PS_DIR set, see the quick start):
+                    node node\dump_dex.js data\dex.json
+ 5. Download usage stats and the common-sets library:
+                    python -m ou_builder fetch-stats
+                    python -m ou_builder fetch-sets
+ 6. Make a pool of teams to play with:
+                    python -m ou_builder make-teams --n 6 --include reports\lanturn\team.txt
+
+PS_DIR matters: settings last only for the window you typed them in, and without PS_DIR the tools cannot check teams
+with the real Showdown validator ("validation skipped").
+
+
+=====================================================
+1. FOLDERS AND FILES (what lives where)
+=====================================================
+  teams\                  the team pool the bots play (one .txt per team; a .anchor file next to a team names
+                          the Pokemon that mutations must not touch)
+  teams_retired\          teams the evolve loop retired (moved here, not deleted)
+  data\                   dex.json, stats, sets library. Put your own playbook.txt / compendium.txt /
+                          slop_team.txt / slop_rules.txt here to override the ones in examples\
+  examples\               playbook.txt (shared bot rules), slop_team.txt + slop_rules.txt (BotSlop),
+                          ADV_OU_TEAMBUILDING_COMPENDIUM.txt (roles), advWCweek1_urls.txt (replay links)
+  reports\<name>\         output of "build": team.txt and report.md
+  runs\games.jsonl        one line per game per bot (team, bot, result)
+  runs\replays\<bot>\     every game as an .html replay
+  runs\evolve\            round-001.md, round-002.md ... and state.json (round number). Create a file named STOP
+                          here to stop the evolve loop after the current round.
+  runs\lineage.json       where every mutant / cover / counter team came from, and what changed
+  runs\bad_teams.txt      teams the server rejected
+  runs\batch_review.md    written by review-batch
+  runs\playbook\          written by playbook-mine (patterns.md, playbook-draft.txt)
+  replays_pro\            downloaded tournament replays (fetch-replays)
+
+
+=====================================================
+2. PRACTICE ARENA (bots, and you, on a local ladder)
+=====================================================
+Window 1 = server, Window 2 = tools (quick start above). Then:
+
+    python -m ou_builder arena --games 20
+    python -m ou_builder arena --games 6                     good short test
+    python -m ou_builder arena --games 200 --agents greedy,tft
+    python -m ou_builder arena --mode league --games 3       bots only, round robin
+    python -m ou_builder arena --no-validate --games 20      skip the (slow, first-time) team check
+
+Options: --teams teams  --mode ladder|league  --games N (per bot)  --agents a,b,c  --batch 2 (games before a bot
+changes team)  --out runs  --seed N  --focus FILE|auto  --mutants 4  --no-validate
+The arena prints a line every minute ("[3 min] still running. Games finished: ... Battles in progress: N"). If those
+keep coming it is alive. The server window prints nothing during normal play. Stop any time with Ctrl+C.
+If a game ever gets stuck: click the server window, press Ctrl+C, start it again.
+
+BOTS KEEP IN STEP: a bot is never more than 3 games ahead of the slowest bot, so a bot that spends a long time
+playing you does not leave the others without opponents. If every other bot is finished, the last one stops.
+
+PLAY YOURSELF on the same ladder:
+    Open http://localhost:8000 in a browser, choose any name, click Teambuilder, make or import a Gen 3 OU team,
+    pick Gen 3 OU as the format, press Battle! Bots match against you sometimes. Replays of bot-vs-you games are
+    saved by the bots.
+
+AFTER A BATCH:
+    python -m ou_builder review-batch
+  Writes runs\batch_review.md: win rate per team and per bot, what knocks your Pokemon out, moves wasted into
+  immunities. Win rates only say which teams / bots are better RELATIVE to each other. Use WIN/LOSS counts rather than
+  the server's Elo table: Elo depends on the order games were played in.
+
+MORE TEAMS FOR THE POOL:
+    python -m ou_builder make-teams --n 6 --include reports\lanturn\team.txt
+        one team per popular Pokemon (plus yours) into teams\. Delete the folder to start fresh: rmdir /s /q teams
+        --skip a,b (species not to use as anchors)   --out teams
+    python -m ou_builder make-teams --cover-library
+        for every Pokemon in the sets library that no team uses yet, builds 2 different teams (cover-<pokemon>-1/-2),
+        keeping the most common team members out so they are not the same shell. Takes a few minutes; safe to rerun.
+        --per-species 3 for more.
+    python -m ou_builder counter-meta
+        builds a team aimed at the teams on your local ladder (teams\ plus humans' teams from replays), saved as
+        teams\counter_<mon>.txt.   --alpha 0-1  --human-weight 3  --candidates N
+
+MUTATE ONE TEAM (one change at a time):
+    python -m ou_builder arena --games 200 --focus teams\myteam.txt --mutants 4
+        (or --focus auto = the team with the best win rate so far, needs 8+ decided games)
+    python -m ou_builder mutate --team teams\myteam.txt --n 4          (standalone)
+  Each mutant differs from its parent by ONE change (swap a member, a different library set, or one move). The first
+  Pokemon (the anchor) is never touched. Run the arena again, then review-batch shows each mutant next to its parent.
+  Small game counts are noisy: do not trust a mutant that is only a few games ahead.
+
+
+=====================================================
+SHOWDOWN LADDER HOUSEKEEPING (browser page)
+  Start tab, step 2: "Show only Gen 3 OU on the server's ladder list" edits config\formats.ts in the Showdown folder so the format list
+  (and the ladder page) only has Gen 3 OU. The original is saved as formats.ts.original-backup; "Put the full format list back"
+  restores it. Stop and start the server afterwards. Results tab: "Showdown ladder: Gen 3 OU" shows the ladder (Elo, W/L/T) read from
+  config\ladders\gen3ou.tsv with a Refresh button and an "only the bots" filter. "Reset the bots' ladder data" deletes the rows of
+  every player whose name starts with Bot (they start again at the default rating); "Reset the whole ladder" deletes everyone.
+  Resetting stops the server first (it keeps the ladder in memory) and starts it again. If a server is running that this page did not
+  start (another window, or a node program left over from a closed window), the page finds it by its port, tells you which process it is,
+  and after you confirm stops it, resets the ladder and starts a fresh server from the page.
+
+3a. LIVE EVOLUTION (the default style since the "learn from every loss" update)
+  Instead of one big 500-game round, selection happens while the games are played:
+    * EVERY LOSS a bot takes is analysed (ou_builder\lossanalysis.py). The bot records each decision with how threatened it was, so
+      the analysis can say things like "stayed in 8 times while a KO was expected" or "3 Explosions into a healthy foe" or "recovered
+      into 50%+ hits 4 times". The bot then spawns a CHILD VARIANT adjusted for that (more/less switching, Explosion, recovery,
+      setup, stalling) plus one random tweak. The reason is printed in the log: "[loss] greedy: ... -> new variant ev3x4".
+      The parent keeps playing. Fixed-team bots (slop, tigersuit), (noland and spenser DO spawn children), the author bots, lookahead and rare do not spawn children.
+    * EVERY WINDOW (default 30 games; was 10), separately for each bot and each team:
+        - RETIRED if it lost X or more of those games (X = "Retire at this many losses", default 18 of 30; set it before you start).
+          Built-in bots are never retired (they are the yardsticks); the pool never goes below 12 teams.
+        - dominant (10-0 in a 10-game window; at most 6 losses in 30): CLONED first (an exact copy, so the good version is kept), then mutated.
+        - otherwise a team gets a one-change mutant; the mutation prefers changing the Pokemon that keeps fainting first in its losses.
+    * New teams only appear while the pool has fewer than "Teams after each round" (target) teams; new bot variants only while there
+      are fewer than "Evolving bot variants" of them. When the bot population is full, a loss can still make a child if a variant
+      with a record below 50% (and a window of games) can be retired to make room.
+    * Every bot takes the LEAST-PLAYED team after each game, so new mutants and clones get games immediately.
+    * Every N games (default 300, 0 = never) a few cover teams and teams from your team dump are added, while there is room.
+    * New bots join the running session (log in as BotEv3x4 etc.); culled ones leave and log out.
+  Buttons on the Overnight evolution tab:
+    Stop after these games   the games in progress finish (up to 15 min), nobody starts a new one, the run ends and writes
+                             runs\evolve\live-001.md. (Works for the older "Rounds" style too: it ends the round, culls what
+                             the games so far allow, and stops.)
+    Cull losers now          retires every team and bot variant whose record so far is below 50% (at least 10 games). If a
+                             session is running it does it live; if not, it changes the files directly. Uses the "What to evolve"
+                             choice: teams, bots or both.
+  LEARNED PLAYBOOK (live style, on by default; --no-learn turns it off): after every game the run counts, for each foe Pokemon and
+  each health band of yours (high over 60%, mid 30-60%, low under 30%), which kind of action (switch / attack / boost / recover /
+  status / hazard / phaze / protect) won more than the OTHER choices in that same spot. A kind with a clear edge (at least 40 games
+  on each side and about two standard errors) gets a small score bonus (at most 0.20) for every bot, live, and the table keeps
+  growing across restarts (runs\evolve\learned_playbook.json). runs\evolve\learned_playbook.txt lists the findings as playbook
+  lines for you to read; copy the ones you agree with into examples\playbook.txt. Only the live evolve run uses it, plain arena runs do not.
+  FOE MODEL (same switch, --no-learn turns it off): the bots predict the foe's next play by scoring its options themselves. Now that
+  guess is nudged toward what opponents really do: from the saved replays (runs\replays, plus your replays_pro folder at half weight)
+  it counts, per Pokemon and health band (high over 70%, mid 35-70%, low), how often it switches, attacks, boosts, recovers, uses
+  status, hazards, phazing or Protect. Thin data is smoothed toward the overall habits, and the nudge never exceeds 70% of the
+  weight, so the bots' own damage reasoning keeps a say. Each replay is read once; the first scan of a large folder runs in the
+  background. Saved in runs\foe_model.json; runs\foe_model.txt lists each Pokemon's habits so you can read them.
+  POSITION VALUE (same switch): the Lookahead bot looks a few turns ahead and then has to judge the board it ends on, using weights I
+  set by hand. Now a logistic regression is fitted on the real games in the saved replays (runs\replays and replays_pro): at the
+  start of each turn the board is reduced to ten difference numbers (Pokemon left, total HP, active HP, status, sleep, boosts,
+  Spikes, ...) and the winner is the label. It is tested on games it did not train on and is switched ON only if it clearly beats a
+  plain "Pokemon and HP left" baseline and its weights make sense; then it is blended 50/50 with the hand-set score. Needs about
+  150 games of data before the first fit, then refits every 500 games. runs\value_model.txt shows the weights, the held-out accuracy
+  and whether it is on. Only bots that search use it (Lookahead). Needs numpy (installed with poke-env).
+  LEAD VARIANTS: about a quarter of the team mutations (and most of those where the team's most-often-first-to-faint Pokemon is its lead)
+  only change who is in slot 1: same six Pokemon and sets, another one leading. Gen 3 has no team preview and the bots pick their own
+  switches, so the lead is the only thing the order decides. They show in the log as "new lead order" and in runs\lineage.json as op
+  "lead". Each lead is tried once per team. Games between two orders of the same six count as mirrors and are not scored.
+  STARTING TABLE FROM STRONG PLAYERS: when a live run starts it also reads every replay in replays_pro (once, in the background) and adds
+  the choices made in them, with who won, to the learned playbook, so it starts from strong players' results instead of from nothing.
+  The bots' own replays are NOT added this way (they are counted live already).
+  SPARRING PARTNERS: Noland, Slop and TigerSuit never change style, so results against them are comparable between teams and bots (the
+  raw win rate also contains who a team happened to meet). Each game now records the opponent's bot; the review-batch summary and
+  runs\benchmark.md show, per team and per bot, the win rate against each partner and a Benchmark score = the average of those win
+  rates (each partner counts equally; ties half). In live evolution a team or bot that would be retired for losing but scores 50% or
+  more against the partners (with at least 12 games against them) is KEPT and the log says so: "[kept] ... its losses came from who it
+  faced". Matchmaking is still the ladder's, so the partner games a team gets are not guaranteed to be equal.
+  The older style is still there: choose "Rounds (older style)" (command line: --style rounds). Command line for live style:
+    python -m ou_builder evolve --style live --window 30 --cull-losses 18 --bot-pop 12 --hours 8
+  Note: culling in live style uses the last 10 games of that team/bot only, so it ignores the "games before retiring" boxes (those
+  belong to the Rounds style). An even (50%) team loses 18+ of 30 about 18% of the time, a 60% team only 2%, while a 40% team is caught 58% of the time and a 30% team 92% (the old 7 of 10 caught a 40% team only 38%). Raise X to be gentler. With 30-game windows a team is mutated a third as often as with 10.
+
+3. RUNNING OVERNIGHT: EVOLVE THE TEAM POOL
+=====================================================
+Before bed (Windows): turn off sleep (Settings > System > Power > Screen and sleep > "Never" when plugged in), keep the
+server window open, keep the computer plugged in, and make sure only ONE evolve window is running.
+
+    Window 1:  cd /d "D:\MY WORLD\pokemon-showdown"
+               node pokemon-showdown start --no-security
+    Window 2:  cd /d "D:\MY WORLD\teambuilderbot\ou-builder"
+               set PS_DIR=D:\MY WORLD\pokemon-showdown
+               python -m ou_builder evolve --teams teams --hours 8
+
+WHAT ONE ROUND DOES
+  1. Plays about 500 games with all the bots. Nobody waits for anybody: the round ends when HALF of the bots that have
+     a game quota have played theirs. The slow lookahead bot has no quota; it plays until the round ends and may end up
+     with fewer games than the others (--finish-fraction 0.5). If you start the arena command instead, it waits for all.
+  2. Ranks every team by win rate over ALL games so far (draws count half; small samples are pulled toward 50%).
+  3. Retires the bottom half of the teams that have played at least 100 games (--min-team-games 100). Younger teams are
+     never retired, so every new team gets a fair trial. Retired teams are MOVED to teams_retired, not erased
+     (--hard-delete erases them). Teams the server rejects are retired at once.
+     If the pool already has the target number of teams (100), NO new teams are made this round (steps 4-6 are skipped).
+  4. Adds 5 COVER teams: each built around a random Pokemon that no team in the pool uses any more.
+     Named cover-gN-<pokemon>.            (--cover-teams 5)
+     Then adds 5 teams PICKED FROM THE TEAM DUMP (examples\teamdump.txt, about 120 human-made gen3ou teams from ABR, mayo, mielke, zinc, M Dragon, Spreek and Johnald; put your
+     own file at data\teamdump.txt to use that instead). It prefers teams with the most Pokemon the pool lacks,
+     skips teams already in the pool or used in an earlier round, and skips ones the server says are illegal.
+     Named dump-gN-<team name>.           (--dump-teams 5, --team-dump FILE)
+  5. Makes ONE one-change MUTANT of each survivor, in random order, until the pool is about 90 teams.
+     Named <parent>-gN-<k>. Each one says why: which jobs from the role compendium it fills or gives up, the threat
+     coverage change, whether the win condition changes, and what kind of team it was judged as.
+  6. Adds 10 COUNTER-META teams built to beat what is in the pool now (and any games you played).
+     Named counter-gN-<pokemon>.          (--counter-teams 10)
+  7. EVOLVES THE BOTS (unless --what teams). See the next section.
+  8. Next round. The pool is back to about 100 teams (--target 100).
+
+EVOLVING THE BOTS TOO     (--what both | teams | bots, default both)
+  both   teams and bots are ranked from the same games. A bot meets random teams and a team is piloted by random bots,
+         so each averages out the other, but results are noisier than evolving one thing at a time.
+  teams  the original behaviour (only the team pool changes).
+  bots   the team pool is frozen; only the bots change. Use this to tune the bots against a pool you like.
+  How: a population of 6 bot VARIANTS (--bot-pop 6) is made from the ordinary bots by nudging their personality numbers
+  (attack / status / switch / Explosion bias, mix-ups, prediction, recovery threshold, noise). They play beside the other
+  bots as BotEv3x2 (made in round 3, number 2). Variants with at least 100 games (--min-bot-games 100) that are in the
+  bottom half are retired and replaced by children of the best ones (a nudged copy, or a blend of two parents). The
+  population is saved in runs\evolved_bots.json (retired ones too) and each round summary has a "Bot evolution" table
+  with every variant's win rate and exactly what changed. A variant you like can be added to brain.py as a real bot.
+  Honest limits: 100 games gives about +-5% noise, so only large gaps mean anything; look at the trend over many rounds.
+
+THINGS TO KNOW
+  * Each round writes runs\evolve\round-001.md, round-002.md ... (best and worst teams, every new team and what
+    changed in it). runs\lineage.json records the family tree.
+  * A round that did not manage most of its games (for example the server crashed) retires nothing; the tool stops
+    so you can look. Running the command again continues the round numbering.
+  * To stop politely: create an empty file named STOP in runs\evolve. It finishes the round it is in, then stops.
+    Delete the file before the next run. Ctrl+C also works but may cut a round short.
+  * Mutations judge a team by its kind: offense, balance or stall, read from the file name (spikes-offense-...,
+    spikes-stall-...) or worked out from its roles. Offense is not punished for thin defence (it weighs breakers,
+    setup sweepers and Spikes heavily and walls lightly); stall is the other way round.
+  * Options:  --teams teams  --out runs  --agents a,b,c  --round-games 500  --target 100  --cover-teams 5
+              --dump-teams 5  --team-dump FILE  --counter-teams 10  --keep 0.5  --what both  --bot-pop 6
+              --min-team-games 100  --min-bot-games 100  --finish-fraction 0.5  --rounds N  --hours H  --seed N  --no-validate  --hard-delete
+  * Honest limits: about 10 games per team per round is a small sample, so ranks are noisy. Selection still pushes the
+    pool in the right direction over many rounds, but one lucky team is not proof. Replays pile up in runs\replays
+    (about 50 KB each); delete old ones in the morning if disk space matters. "Wins" mean wins for THESE bots.
+
+REPEAT ROUNDS CRASHING WITH "Someone is already using the name BotGreedy"
+  Fixed: the bots now log out at the end of each round, and if the server still holds the names the arena retries
+  as BotGreedy2, BotGreedy3 ... If a round ever plays zero games, close everything, restart the server window
+  (Ctrl+C, then the same start command) and run evolve again.
+
+
+=====================================================
+4. BUILD A TEAM AROUND ONE POKEMON
+=====================================================
+ 1. Save the anchor set as a text file in Showdown format, e.g. examples\lanturn.txt
+ 2. python -m ou_builder build --set examples\lanturn.txt
+ 3. Open reports\lanturn\team.txt (paste into Showdown's Teambuilder -> Import)
+    and reports\lanturn\report.md (reasoning, threat matrix, role table, warnings).
+Options: --out DIR  --threats N  --lead auto|anchor|<Pokemon>
+
+WHO LEADS (slot 1): the Pokemon you ask for is NOT automatically the lead. The builder scores each of the six against
+the most-used threats (plus Spikes/Taunt/trapper bonuses, minus Rest/Wish/Explosion) and leads with the best opener.
+The report's Notes say which one it picked.
+    python -m ou_builder build --set examples\lanturn.txt --lead anchor      force the anchor to lead
+    python -m ou_builder build --set examples\lanturn.txt --lead Skarmory    force any Pokemon on the team
+
+NICKNAMES AND SHINY: teams never have nicknames or shiny Pokemon. New teams are written clean, and the arena cleans
+every file in the teams folder when it starts. To clean a folder right now:
+    python -m ou_builder clean-teams --teams teams            (nicknames and Shiny)
+    python -m ou_builder strip-nicknames --teams teams        (nicknames only)
+
+ROLE CHECKS (from the ADV OU Teambuilding Compendium): examples\ADV_OU_TEAMBUILDING_COMPENDIUM.txt is read
+automatically. Reports show a "Roles" table and a "Role gap" warning if, say, nothing on the team absorbs Will-O-Wisp /
+Thunder Wave / Toxic. To use a newer list, save it as data\compendium.txt.
+    python -m ou_builder roles                                 all roles
+    python -m ou_builder roles --species Registeel             every job a Pokemon is listed for
+    python -m ou_builder roles --role "rock resists"           OU and non-OU Pokemon for a job
+    python -m ou_builder role-gaps --team teams\x.txt          missing roles + ranked candidates to fill them
+    python -m ou_builder role-gaps --team teams\x.txt --role "special walls"
+  Candidates are ranked by how much they raise the team's coverage of the top threats. Pokemon the data has no set
+  for are listed as "No set data" (add sets with fetch-sets / another pokepaste).
+
+OTHER TEAM TOOLS
+    python -m ou_builder analyze --team teams\x.txt            weaknesses / threat check
+    python -m ou_builder validate --team teams\x.txt           is it legal in gen3ou?
+    python -m ou_builder friends-foes --team teams\x.txt       teammates / checks / counters-to-counters
+    python -m ou_builder gauntlet --team teams\x.txt --games N  older tool: plays a team against fixed teams in a gauntlet\ folder with poke-env's basic player (never tested live; the arena is the better test)
+    python -m ou_builder review-replay --file replay.html --me YourName   (--save-opponent path.txt)
+    python -m ou_builder local-stats                           Smogon-style usage tables from your local games
+        (reads runs\replays, plus .html replays you drop in runs\replays\manual\; writes runs\stats\)
+    python -m ou_builder inspect-stats --species Tyranitar     raw usage entry (diagnostics)
+    python -m ou_builder fetch-stats / fetch-sets [--url pokepast.es link]   refresh stats / sets
+
+
+=====================================================
+5. THE BOTS
+=====================================================
+All bots read the shared playbook (examples\playbook.txt, or data\playbook.txt if you made one) and guess what the
+opponent will do one turn ahead.
+
+  greedy     plays the top-scored move (small random jitter, 4% variety)
+  mixup      20% of the time plays the second-best option
+  aggro      attacks, rarely switches, uses Explosion a lot
+  stall      status, recovery, switching
+  tft        tit for tat: plays the obvious high-value line while the opponent does; changes approach after the
+             opponent does something unexpected
+  rare       always plays the team with the FEWEST games so far (counts everything in runs\games.jsonl), so new
+             mutants / cover / counter teams get tested first; moves to the next least-played team after each game
+  setup      patient boosting / status / hazard player; trades hits and switches less
+  slop       plays ONE fixed team from the Slop guide (examples\slop_team.txt) in every game; the team is never swapped
+             and is not part of the evolving pool. Its decisions follow the guide, written as playbook rules in
+             examples\slop_rules.txt: Dragon Dance Tyranitar on turn 1 (not into Metagross, fighters or Salamence), then
+             attack; Endeavor with Swampert; Brick Break on Salamence; Calm Mind into Blissey; Thunder Wave with
+             Registeel; Celebi/Raikou as the Swampert switch-ins. Edit that file to change how it plays. Its record
+             appears as the team "slop" in review-batch: a fixed yardstick (if evolved teams beat Slop more and more,
+             they are really improving). It only encodes what the guide says outright.
+  tigersuit  plays ONE fixed team (examples\tigersuit_team.txt): Skarmory-lead spikes offense. Rules in examples\tigersuit_rules.txt
+             come from the guide's lead lines (Spikes t1 then Hidden Power Fighting into Tyranitar, Registeel into Zapdos,
+             Starmie into Salamence, Taunt into Skarmory, Spikes until dead then Registeel into Suicune) and its
+             per-Pokemon notes (Substitute then Endeavor Swampert, Counter Dugtrio, Explosion a spinning Starmie, ...).
+  lookahead  EXPERIMENTAL but now in the default line-up. It has NO game quota (it is slow): the others never wait for
+             it, and the round ends when half of the quota bots are done, wherever lookahead has got to. Simulates the next turn for every pair of plays across the
+             whole team, looks further ahead as Pokemon faint, protects the likely win condition. In the offline
+             simulator it did NOT beat the one-ply bots (33-48%, not significantly different from 50%).
+  legacy     the original one-ply brain, only for bench-brain comparisons.
+
+NOLAND (BotNoland) - the cartridge AI
+  Named after the Battle Factory's Frontier Brain. He picks moves the way the Pokemon Emerald trainer AI does at its
+  strongest level (the Frontier Brain flag set: CHECK_BAD_MOVE, TRY_TO_FAINT, CHECK_VIABILITY). Every move starts at 100;
+  each script adds or subtracts points (immune/useless moves lose 8-12, a move that can KO gets +4, a move that does no
+  damage gets -1, plus many small situation rules, some of them rolled with the cartridge's own odds). Highest score wins.
+  The cartridge breaks ties at random; Noland breaks them with this project's own logic (damage, prediction, playbook),
+  so the same position gives the same move. He has no favourite Pokemon, plays random teams from the pool, never
+  mutates or spawns children, and wears the "noland-gen3" avatar (set automatically).
+  Like the cartridge AI he does not plan ahead and does not switch on his own: he only replaces a fainted Pokemon.
+  If asleep he uses the normal brain (the cartridge AI does not handle that well either).
+  HOW CLOSE TO THE REAL THING: the move filter (CHECK_BAD_MOVE) and the viability tweaks were written from the game's
+  decompiled scripts, but not every rare move is covered (handlers not covered change nothing, e.g. Counter, Protect,
+  Dragon Dance, Calm Mind, Encore). TRY_TO_FAINT could not be read in full, so it follows the commonly documented
+  behaviour (KO +4, priority KO while slower +2 more, Explosion nothing, non-damaging -1). Treat him as "very close",
+  not frame-perfect. Use his results as a benchmark: how your evolved bots and teams do against a human-made-style AI.
+
+AUTHOR BOTS (one bot per team dump)
+  abr, made0fmoss, mayo, mcmeghan, mielke, miscauthors, zinc, johnald, samples, mdragon, spreek (Showdown names BotABR, Botmade0fmoss,
+  BotMayo, BotMcMeghan, BotMielke, BotMiscAuthors, BotZinc, BotJohnald, BotSamples, BotMDragon, BotSpreek).
+  Each plays ONLY teams from its own dump file. They do not use the evolving pool, so those teams can never be culled away from
+  them: the bot rotates through its own list, always taking the least-played one that nobody else is using. A team also belongs to
+  anyone credited in its title with "by NAME" / "by @NAME" (so "Monoblissey skarmmag by ABR" in the Samples dump is also an ABR team,
+  and "... by M Dragon" is also an MDragon team); a team found in two dump files belongs to both. The teams are read from
+  data\teamdump.txt (else examples\teamdump.txt) plus the SampleTeams folder, so run build-dump (below) after changing a dump file.
+  Play style: abr uses the Stall bot's weights; the other ten use ordinary default weights (edit them in brain.py, _AUTHOR_BASE).
+  Avatars: abr blue, made0fmoss pryce-gen2, mayo idol, mcmeghan bruno-gen3, mielke koga-gen3, miscauthors bill-gen3, zinc bea,
+  johnald bugcatcher-gen3rs, mdragon pokemaniac-gen3rs, spreek hiker-gen3, samples alternates acetrainer-gen3rs and acetrainerf-gen3rs (switches after every game)
+  once (random) and keeps it. They never mutate and never spawn children. Their wins and losses show in the per-bot table, so you can
+  see whose style of team does best. padelicoth was removed.
+
+Default line-up for arena and evolve: greedy, mixup, aggro, stall, tft, rare, setup, slop, tigersuit, noland, lookahead and the 11 author bots below (22 bots). To leave one out,
+list the others: --agents greedy,mixup,aggro,stall,tft
+READING THE RESULTS: after ~2,600 games each, Stall won 53%, Aggro 46% (a real gap, about 5 standard errors); Tft was
+exactly even. Compare W/L, not Elo, and treat bots with only a few hundred games (rare, setup, slop) as unproven.
+
+Slop: Slop's Registeel now carries Counter instead of Toxic (swap it back in examples\slop_team.txt if you prefer). Slop also switches to Registeel on turn 1 into lead
+Suicune / Milotic / Starmie. Rules can now pull in a switch the scorer would not have considered, and "switch to" rules
+also steer which Pokemon comes in after a faint. NOTE: if you saved edits in the browser, your copy in data\ overrides
+the new example file; use "Undo changes" or delete data\playbook.txt / data\slop_rules.txt to get the new rules.
+
+PER-MOVE LOGIC (ou_builder\movelogic.py; every bot uses it, the playbook can still add to it):
+  Protect/Detect   blocks a known Explosion, Wish + Protect, lets poison/burn/sand work, scouts an unknown set early; never
+                   twice in a row (it fails half the time); not worth it against a sleeper or while we are poisoned ourselves
+  Counter          answers the foe's KNOWN physical attacks AND every Hidden Power (Gen 3); weighs how likely each is (stronger and
+  Mirror Coat      already-used moves more likely), only if we survive the hit, returns 2x what we took; nothing vs Ghost (Counter) /
+                   Dark (Mirror Coat); Mirror Coat does not answer Hidden Power; worth less if they might switch or have a Substitute
+  Explosion /      expected value of what it removes (the foe's HP and how threatening it is, boosts, Substitute, a switch into a
+  Self-Destruct    seen resist/Ghost, Protect) minus what we lose (HP x bulk, more costly when behind on Pokemon, cheap when the
+                   Pokemon is dying anyway); discounted when a faster foe KOs us before it goes off; never with our last Pokemon
+                   (a double KO loses), into Damp, or into a Ghost; big bonus for taking their last Pokemon
+  Thief / Covet    only when WE hold nothing; bonus for what it steals. Knock Off bonus for their item. Trick only with a Choice item.
+  Taunt / Roar /   Taunt wants a utility foe (Spikes, recovery, status, setup before it starts); Roar/Whirlwind wants boosts or
+  Haze / Substitute our Spikes down and not a sleeping foe; Haze wants +2 or more on their side; Substitute needs a hit it survives
+  Items            a Salac/Liechi/Petaya... berry about to trigger (alive, hit leaves us at 25% or less) favours staying and attacking
+                   and discourages switching out; Lum/Chesto... on the foe makes the status move it cures worth much less.
+                   Items are read live from the battle (a used-up or stolen item counts as gone).
+
+Special moves: Focus Punch is a prediction move (only clicked when the opponent is not going to hit the bot).
+Reversal/Flail use real HP-based power; Endure is only used as part of a Reversal/Flail plan and never in sand.
+Endeavor is understood: it drops the foe to the user's HP (fails if the foe is already lower; Ghosts are immune).
+
+OFFLINE COMPARISON (no server):
+    python -m ou_builder bench-brain --teams teams --a lookahead --b greedy --games 40
+  --a/--b take a bot name, optionally name:depth or name:depth:predict; "legacy" and "random" also work. Uses
+  your teams folder, or random teams if there are fewer than 2. The simulator is a weak proxy for real games.
+
+
+=====================================================
+6. THE PLAYBOOK (rules the bots follow) AND LEARNING IT FROM REPLAYS
+=====================================================
+One rule per line, in examples\playbook.txt or data\playbook.txt (data\ wins):
+    vs tyranitar: switch to resist Rock unless foe has used crunch, pursuit, fireblast, icebeam   # +0.30
+    vs zapdos with skarmory: switch to blissey                                                   # +0.30
+    vs * with tyranitar: use dragondance while my atk below 1                                    # +0.55
+    vs role=spikers: switch to role=phazers
+  Format:  vs <foe, ...> [with <my Pokemon, ...>]: <action> [if <condition> and <condition> ...] [unless foe has used <moves>] [# +bonus]
+  Foes / mine can be species, role=<id> (python -m ou_builder roles shows roles; the id is the short name in lower
+  case without spaces), or * for anything.
+  Actions: switch to resist <Type> | switch to <Pokemon, ...> | use <moves> | avoid <moves> | stay in |
+           prefer switch|attack|boost|recover|status|hazard|phaze|protect
+  The bonus is added to that play's score (a full healthy Pokemon is worth 1.0); default 0.25. Lines starting with #
+  are comments. BotSlop reads examples\slop_rules.txt ON TOP of this file.
+
+  CONDITIONS (after "if" or "while"; join several with "and"; all must be true; N is a percent such as 50 or 50%):
+    my hp above|below N                       our active Pokemon's HP
+    foe hp above|below N                      the foe's active Pokemon's HP
+    my atk|def|spa|spd|spe below N            our stat stage (below 1 = until it is at +1)
+    foe can switch to <X, ...> [with hp above|below N]    a foe Pokemon matching X has ALREADY BEEN SEEN this game, is alive
+    foe cannot switch to <X, ...>             and is on their bench. Unrevealed Pokemon are never guessed at.
+                                              ("foe cannot switch to *" = nothing seen on their bench yet)
+    I can switch to <X, ...> [with hp above|below N]      the same for OUR bench (false while we are trapped)
+    I cannot switch to <X, ...>
+    foe bench hp above N                      at least one seen foe bench Pokemon is above N
+    foe bench hp below N                      every seen foe bench Pokemon is below N (true if none are seen)
+    turn is|above|below N                     turn number (turn is 1 = the lead turn)
+    my|foe spikes above|below N               Spikes layers on that side
+    weather is sand|rain|sun|hail|none
+    my|foe substitute up|down
+    foe knows|does not know|has used <moves>  moves the foe has shown (or is known to carry)
+    I survive <moves|*>                       the foe's known moves, on a max roll, all leave us alive (unknown move = no)
+    target hp above|below N                   only for "switch to ..." rules: HP of the Pokemon we would bring in
+  X is a species or role=<id>. Examples:
+    vs tyranitar: switch to resist Rock if my hp above 60 and target hp above 50                   # +0.30
+    vs skarmory with salamence: use dragondance if my hp above 70 and foe cannot switch to role=physicalwalls
+    vs blissey: prefer attack if foe hp below 40 and foe bench hp below 30                           # +0.20
+    vs * with role=sweepers: prefer switch if my hp below 35 and I can switch to role=physicalwalls with hp above 50
+  A rule with an "if" that needs battle details never fires in places that cannot supply them, so a mistake in a
+  condition makes the rule do nothing rather than the wrong thing. The playbook editor in the browser page lists any
+  line it cannot read.
+
+LEARN RULES FROM REPLAYS (what strong players do):
+  1. Get the replays into a folder. If you only have links (one per line in a .txt file), download them:
+       python -m ou_builder fetch-replays --urls examples\advWCweek1_urls.txt --out replays_pro
+     (about a minute; saves each as .json, skips ones it already has, lists any it could not get, so you can re-run
+     after adding links. A replay saved as .html from your browser also works. --delay seconds between downloads.)
+  2. python -m ou_builder playbook-mine --replays replays_pro
+  3. Open runs\playbook\patterns.md. For every turn of every game, from BOTH players' side, it counts whether the
+     Pokemon switched, attacked (chip) or boosted, plus recover/status/hazard/phaze/protect: the overall mix, the mix by
+     Pokemon (out, and when you face it), common switch-ins, matchup tables, and the same by compendium ROLE (so
+     patterns that transfer across a role show up). A Pokemon with several roles is counted under each.
+  3b. It also records, for every decision, both sides' HP and which Pokemon had been revealed on each bench at that
+     moment. patterns.md shows the mix by foe HP and by foe bench state, and the draft gets a section "HP and bench
+     rules": rules like "vs tyranitar: prefer switch if my hp below 35" or "... prefer attack if foe can switch to
+     blissey", written only when players clearly chose differently under that condition than otherwise (at least 15
+     decisions each way and a 20-point gap).
+  4. runs\playbook\playbook-draft.txt has DRAFT rules in playbook format. Read them, delete the wrong ones, copy the
+     good ones into data\playbook.txt. (--append copies them all automatically; review the file afterwards.)
+     Role rules are broader than species rules: some actions depend on one Pokemon's typing or damage.
+  Thresholds: --min-foe 10 (decisions before a "facing X" rule)  --min-pair 5  --min-share 0.35
+
+
+=====================================================
+7. TROUBLESHOOTING
+=====================================================
+ "pip ... Fatal error in launcher"      -> use:  python -m pip install ...
+ "python is not recognized"             -> reinstall Python with "Add to PATH"; open a NEW window
+ Validation says "skipped"              -> you forgot:  set PS_DIR=D:\MY WORLD\pokemon-showdown
+ "dex.json not found"                   -> redo step A4 (after unzipping an update choose "Replace"; do not delete data\)
+ Team rejected / "IVs are for Hidden Power X" -> fixed automatically in newer versions; re-run make-teams
+ "Someone is already using the name Bot..." / a round plays 0 games
+                                        -> the server still has the bots from an earlier run or round. Make sure only
+                                           one evolve/arena window is open, restart the server window (Ctrl+C, same start
+                                           command), then run again. Newer versions retry with BotName2, BotName3 by themselves.
+ "You tried to send /choose ... but it failed because you were not in that room"
+                                        -> harmless; a bot clicked after its game had already ended.
+ Bots look frozen, warnings count down to "auto-tie on turn 1000"
+                                        -> a stalled game. Ctrl+C both windows, restart the server, and send me the
+                                           newest file in runs\replays\
+ Games reaching turn 1000 (draws)       -> usually a Struggle/Leftovers stalemate. The bots offer a tie after ~120 turns
+                                           with no faints; review-batch counts draws separately instead of as losses.
+ Stuck at "Checking team ..."           -> it is asking Showdown to check each team (slow the first time, remembered
+                                           after). Wait, or add  --no-validate
+ Evolve seems stuck after "mutants 44/44" -> next it scans saved replays and builds the counter-meta teams; this can take
+                                           several minutes. A "building 10 counter-meta teams ..." line appears when
+                                           the scan is done.
+ "Team was rejected" in the arena window -> that team is dropped automatically (runs\bad_teams.txt) and the bot
+                                           continues with another team.
+ Connection refused / bots cannot connect -> the server window (Window 1) is not running
+ Self-test of the code:   python -m unittest discover -s tests
+
+
+=====================================================
+8. NOT BUILT YET
+=====================================================
+  - The automatic review-and-tweak loop toward ~1600 Elo (changing 1-2 Pokemon per batch, tracking Elo, swapping
+    the anchor set every 20-30 games).
+  - A tool that writes a plain-text decision flowchart ("if they lead X, do Y") for a team that has been tested a lot.
+  - Slop guide ideas beyond its explicit lines (sequencing, Taunt-Gengar plans).
+  - Real ladder play on the official server (the bots only use your local server).
+  - A per-bot win rate by team type (offense / balance / stall) in review-batch.
+
+Ending an evolve run: a time limit or game limit lets games in progress finish for up to 90 seconds; bots that are only
+waiting in the queue are dropped after ~8 seconds, and no new bots are started once the end has begun. Only the
+"Stop after these games" button gives games up to 15 minutes. While waiting, the heartbeat names the bots still playing.
+
+What an "Ev" bot varies: it starts as a copy of one ordinary bot (greedy, mixup, aggro, stall, tft, setup) and changes
+nine numbers - mixup, attack_bias, status_bias, switch_bias, boom_bias, recover_below, noise, explore, predict - plus
+tit_for_tat on/off, plus an optional favourite Pokemon (it then only picks teams that carry it; its play style is
+unchanged). Live evolution keeps at least a third of the bot variants on a favourite, each a different Pokemon.
+The evolve log lists every bot's differences when a session starts.
+
+Random variation: bots sometimes play the runner-up move on purpose (mixup) or sample among the top moves (explore). Both
+now only happen when the alternative scores within 80% of the best (was 40%/50%), and the ranges an Ev bot can evolve to
+are capped at mixup 0.25 / explore 0.10. A loss with several such plays gets the tag "random-plays" and the child bot
+gets less mixup/explore.
+
+Mirror matches: a bot picking a team now avoids any team another bot is playing at that moment, so two bots rarely meet on
+the same team. Each game record also stores "opp_team" and "mirror"; mirror games are left out of every team win rate
+(they count for the bots). Older entries in games.jsonl have no such flag and are counted as before.
+
+Rebuilding the team dump from your own folders:
+  python -m ou_builder build-dump --dumps TeamDumps --out data\teamdump.txt --samples SampleTeams
+  TeamDumps\ holds one .txt per author (=== [gen3ou] Team name === headers). The command cleans every team (nicknames, Shiny
+  flags), merges repeats across all files (a team in two files belongs to both authors), tags every title with the file it came
+  from ({src: mayo}), removes a leading folder name from titles, reads the file called Samples whatever format its headers claim
+  (two of its teams say gen9), writes the combined dump to --out and one
+  SampleTeams\<team title>.txt per team. A data\teamdump.txt you made earlier is used before examples\teamdump.txt, so
+  overwrite it (or delete it) to use the new list. Teams already brought in by earlier rounds are remembered in
+  runs\dump_used.json, so only new ones are offered.
+
+Team dump picking: each team taken from the dump is drawn by author first. An author is chosen at random (every author equally
+likely, so ABR's 2 teams come up as often as Johnald's 48), then one of that author's unused teams (preferring the one with the
+most Pokemon the pool lacks). The author is the dump file the team came from (the {src: ...} tag build-dump writes); for an older dump without the
+tag it is the "by @name" at the end of the title. Authors with no unused teams drop out of the draw.
+
+SampleTeams as an author: a folder named SampleTeams (put it in data\SampleTeams, or SampleTeams next to START_UI.bat) with one
+team per .txt is read together with the dump and counts as one more author called "Samples" in the author draw, so it is
+picked as often as ABR or Johnald. Files that are not complete 6-Pokemon teams are ignored, and a sample whose six Pokemon and
+moves already appear in the dump is left out so nothing is counted twice. The team's title is its file name.
+
+Avatars: Noland and the author bots wear the avatars listed above (Samples switches between its two after every game). The
+evolved bots (ev3x1 ...) get no avatar at first: one that is still alive after 50 games (not culled) picks a random one and keeps
+it for good, even after OUBuilder is restarted (runs\avatars.json). Every other bot, the first time it logs in, picks a random trainer avatar (/avatar <id>, e.g. erika-gen2), checks that the server
+confirmed it, and remembers it in runs\avatars.json; every later login sends the same /avatar again. Different bots get different
+avatars while there are enough to go round. The list of ids is read from your Showdown folder (the OFFICIAL_AVATARS lists in
+server\chat-plugins\avatars.ts - the ids your server accepts - or a sprites\trainers folder of .png files); if neither is found a
+short built-in list is used. An id the server refuses is skipped and another is tried. To give a bot a different avatar, delete its
+line in runs\avatars.json (or the whole file to re-pick for everyone).
+
+Avatar speed: your server confirms /avatar with a private message holding the trainer picture; the bot now recognises that, so a
+pick takes about a second, all bots are set at once at start-up, and a bot that joins mid-run gets its avatar in the background.
+(Before, the confirmation was missed and each bot waited out 4 failed tries - about 16 seconds each - and nothing was remembered.)
+
+
+Tempo play (movelogic.py): lasting effects are worth more the earlier they start.
+  - Spikes: the first layer is the most valuable, and every foe Pokemon still to come adds to it, so a Spikes user lays them
+    first (turn 1 against a full team) instead of attacking until it is knocked out. 2nd and 3rd layers are worth less. A sure
+    knockout still comes first, a known Rapid Spin user on the foe's side lowers the value a little.
+  - Rapid Spin: it is a physical attack, so before this change it was scored as plain damage and never as hazard removal. It now
+    gets a bonus for every layer on our side (and for Leech Seed), and is not used into a Ghost.
+  - Poison, paralysis, burn, Leech Seed: scaled by how many foe Pokemon are left, how healthy the target is and how early it is.
+  - Sleep: scored high (a sleeping foe loses most of its turns), scaled by the move's accuracy and lowered against Rest / Sleep
+    Talk users. SLEEP CLAUSE: if any foe Pokemon on the bench is already asleep, no sleep move is offered (a bench Pokemon that
+    has Rest is assumed to have used Rest and does not count). Also not offered into Insomnia / Vital Spirit, a Substitute or a
+    foe that already has a status.
+  - Setting up (Swords Dance, Dragon Dance, Calm Mind, Bulk Up, Curse, Agility, Amnesia): used when the foe cannot punish the turn,
+    the Pokemon has an attack the boost improves, and the foe has Pokemon left to sweep. Stops at +2 (up to +4 if the foe
+    barely scratches it). A sure knockout still comes first. Not used into a known Roar / Whirlwind / Haze / Encore.
+  - Baton Pass (it was never used before): boosted +1 or more = pass, the more the better; not boosted and a setup move is a
+    safe click = set up FIRST (passing scores near zero); not boosted and no safe setup = a "dry pass" only to get out of a bad
+    spot. After a pass, the Pokemon that gets the most from the boosts is chosen (an attacker for +Atk / +SpA, a fast one for +Spe).
+  - Switching: a boosted foe (+2 or more) that we cannot knock out makes us leave, and a Pokemon with Roar / Whirlwind / Haze is
+    preferred; a faster Pokemon that cannot knock the foe out is no longer treated as safe (it hits first and is then knocked
+    out); and a Pokemon now switches to a clearly better matchup even when it is not in danger. A boosted foe is also hit
+    harder (a bonus on attacks) to stop it before it sweeps.
+  These apply to every bot except Noland (his moves come from the cartridge AI) and the lookahead bot (its search has its
+  own move values; it benefits from the sleep clause and the position value only).
+
+Pro play (pro_usage.txt, pro_usage.json, in the evolve folder): in the background, once per replay in replays_pro, it counts
+how strong players use the tempo moves (how often, on which turn of a Pokemon's stay, how many foes were still to come, how
+boosted the user already was) and which Pokemon lead and win. Forfeits count as results; games lost to inactivity are dropped.
+Read pro_usage.txt to check the rules above against real play. The lead win rates also bias lead-order mutations: leads that win
+more in strong play are tried more often (weight 0.5x to 1.5x, shrunk toward 1.0 for leads with few games).
+
+
+Loop breakers (fix to the tempo play above): a Spikes user facing a Rapid Spin user could lay a layer, have it spun away, and lay it
+again for the rest of the game (and the spinner spun every turn). Now: if the layer we just laid is already gone, Spikes score
+drops to 15%; a foe in front of us that carries Rapid Spin lowers it to 60%; a spinner facing a foe that lays Spikes counts the
+spin at 60%, and 30% if it spun last turn too; and after turn 60 / 120 hazard play is worth half / a fifth.
+
+Action mix (mixgov.py, action_mix.txt in the evolve folder): strong players' turns in the sample replays were about 47% attacks,
+27% voluntary switches, 8% status, 6% hazards, 5% setup, 3% Protect. The move scores look for the single best play and an attack
+is always available, so a bot can drift toward attacking almost every turn. When a bot has made 6+ choices in a battle and its
+attack share is more than 10 points above the target, plays that already score within 0.30 of its best attack get a small lift
+(at most +0.12, never a bad play, never past a clear best play, tagged [mix] in the trace). The target is the share measured
+from replays_pro once 30+ replays are read (pro_usage.txt, first lines), else attack 50% / switch 22%. action_mix.txt lists what
+each bot actually chose this run next to the strong-player numbers - look there first to see whether a bot is over-attacking.
+To turn the nudge off set mixgov.ENABLED = False.
+What feeds the moves and what does not: the playbook, learned playbook and patterns add bonuses (the learned one is capped at
++/-0.20); the foe model only changes what a bot EXPECTS the foe to do; the position value is used only by the lookahead bot;
+pro_usage.txt is a report plus the lead weights and the mix target above - it does not choose moves by itself.
+
+
+Noland can spawn variants: he is now in botevo.BASES (the list of bots the evolved variants are made from, edit it in
+ou_builder\botevo.py) and a mutable bot, so he spawns children (ev3x1 ...) like greedy or stall do: after a loss, as a clone when
+dominant, and as one of the starting variants. His moves still come from the cartridge AI, so most of the usual numbers only
+break ties for him. A new number, cart_mix (0.3 to 1.0, only mutated for Noland variants), is the share of turns the cartridge
+AI picks the move; on the other turns the ordinary brain does. 1.0 = pure Noland, lower = a hybrid. Noland himself never changes
+(the original stays as the baseline); a variant wears no avatar until it survives 50 games, like the other evolved bots.
+
+Sparring partners: the fixed opponents (Noland, Slop, TigerSuit) are NOT forced on anyone. The arena pairs bots as before; the
+benchmark just tallies how every team and bot did in the games where they happened to meet one of these three (the average of
+the win rate against each partner), and that score can save a team or bot from being retired. To change who the partners are:
+the SPARRING line at the top of ou_builder\benchmark.py, or the "Sparring partners" box on the control page's Evolve section, or
+`evolve --sparring a,b,c` (bot names, at least 2). A partner should be a bot that never changes its style (an author bot, Noland,
+Slop, TigerSuit, legacy...), not an evolving one.
+
+Winning big (margin.py): a win that leaves more Pokemon alive scores higher than a narrow one, and a close loss scores higher than
+a blowout. Game score = 0.5 x (win 1 / loss 0 / draw 0.5) + 0.5 x (win: 0.6 + 0.4 x (our Pokemon left - 1)/5; loss: 0.4 x (1 -
+(foe's Pokemon left - 1)/5)). A 6-0 win scores 1.0, a 1-0 win 0.8, a loss to a foe with 1 left 0.2, a 0-6 loss 0.0, so a win always
+beats a loss. Where it acts:
+  - The learned playbook learns from this score, so it favours plays that show up in big wins.
+  - A bot with 8+ wins in a window that left on average 2 or fewer Pokemon (and was not dominant) spawns a mutated child
+    ("[narrow]" in the evolve output): more variants get tried for bots that keep squeaking by.
+  - margin.txt (evolve folder) lists the average Pokemon left in wins per bot and per team, and the summary line shows the overall number.
+  Retiring a bot or team and calling one dominant (cloning) still use plain wins and losses, because those bars are calibrated
+  against luck. To change the strength set WEIGHT in margin.py (0 = plain win/loss as before, 1 = all margin), or NARROW_ALIVE.
+
+Winning big, scale in full (margin.py, WIN_TABLE / LOSS_TABLE, edit to reshape): Pokemon left after a win 1 / 2 / 3 / 4 / 5 / 6 score
+0.80 / 0.84 / 0.88 / 0.92 / 0.96 / 1.00 (each extra Pokemon adds 0.04 - a 5-0 beats a 4-0 beats a 3-0, the bots are rewarded for
+every step toward 6-0, not only for reaching it). A loss scores 0.20 / 0.16 / 0.12 / 0.08 / 0.04 / 0.00 for the foe finishing with
+1 / 2 / 3 / 4 / 5 / 6 left. margin.txt now also shows how the wins finished this run (share of wins ending with 1, 2 ... 6 left), so you
+can watch the distribution move right overnight.
+
+BotSpenser (new): examples\spenser_team.txt + examples\spenser_guide.txt, logic in ou_builder\spenser.py
+  Spenser always plays your Lanturn / Gengar / Gyarados / Blissey / Flygon / Skarmory team and follows your guide turn by turn.
+  Showdown name BotSpenser (the usual "Bot" + name), avatar spenser-gen3 (it must exist on your server, otherwise the avatar list
+  falls back like for any unknown avatar). He is in the default --agents list and in the control page's bot list.
+  What is in the logic (each rule is commented in spenser.py with the guide sentence it comes from):
+   - Lanturn lead table (Protect turn 1 vs Metagross/Salamence/Swampert, Earthquake -> Skarmory + Spikes, Suicune Thunderbolt/Protect
+     and Calm Mind + Rest -> Skarmory + Roar, Zapdos/Raikou/Skarmory Hidden Power / Toxic rules, Milotic, Tyranitar/Registeel -> Flygon,
+     Blissey/Snorlax -> Skarmory), and "switch unless faster and KOs" against anything that may Earthquake.
+   - The six per-Pokemon rule sets (Gengar Taunt/Wisp/50% rule/switch-in rule, Gyarados Dragon Dance HP reserve and Hidden Power over
+     Double-Edge and revenge Intimidate, Blissey Soft-Boiled 57% / Aromatherapy / Toxic 2-turn limit / Seismic Toss unless hit for 40%+,
+     Flygon switch-out / Protect-Earthquake cycles / Rock Slide / Toxic, Skarmory Spikes first / Protect healing / Roar boosts).
+   - "Specific enemies": a table of who to send in against each species (Blissey loop, Metagross cycle, Swampert -> Gyarados, ...).
+   - After a faint he sends Gyarados for Intimidate when a physical attacker did it, otherwise the first choice of the table.
+   - Where the guide says nothing: first what fartgpt did in the same spot (spenser_book.txt in the evolve folder, built in the background
+     from replays in runs\replays\manual, runs\replays, replays_fartgpt, replays_pro, replays - only games where a player named fartgpt
+     is found; put his replays in any of those folders), then the ordinary brain.
+   - Loop guards: never 3 switches in a row, and 10 turns against the same foe without it losing HP hands one turn to the fallback.
+  Evolve: Spenser is one of the BASES; his clones and mutations ALWAYS keep the same team, the same guide and the same rule file
+  (botevo.make_persona), and wear no avatar until they survive 50 games. What mutates is the fallback brain's numbers plus "follow"
+  (0.85 to 1.0 = share of turns that obey the guide; mutating it lets evolution learn whether the guide is ever worth skipping).
+  Pokemon kept alive: Spenser's games use a margin weight of 0.8 (persona.margin_weight in brain.py; other bots 0.5), so a 6-0 counts for
+  much more than a narrow win in what the learned playbook learns from his games.
+
+Noland now runs the game's real trainer AI (Emerald Basic + Strong + Expert, every move):
+  Source: pret/pokeemerald (the Pokemon Emerald disassembly), data/battle_ai_scripts.s - the AI scripts - plus src/data/battle_moves.h
+  (the effect id of every move) and the type chart from src/battle_main.c. The Frontier Brain / Battle Factory flag set runs exactly
+  these three scripts: AI_CheckBadMove (Basic), AI_TryToFaint (Strong), AI_CheckViability (Expert). Every move starts at 100, each
+  script adds its score changes (never below 0), the highest total is played.
+  How it is built:
+   - scripts\build_emerald_ai.py PATH_TO_POKEEMERALD_CHECKOUT compiles those files into ou_builder\emerald_ai.json (already done, and
+     shipped, so you do not need the checkout; re-run only to rebuild).
+   - ou_builder\emerald_ai.py is the interpreter: all 75 script commands the file uses are implemented as battle_ai_script_commands.c
+     implements them (the dice, the 85-100% damage roll, the type-effectiveness numbers 160/80/40/20/10/0, the ability guessing, ...),
+     and it turns this project's battle state into the game's (HP %, stat stages, status, types, speed order, weather, Spikes layers,
+     the foe's revealed moves and last move, the user's own moves and item).
+   - ou_builder\cartridge.py uses it for Noland; the older hand-written rules are kept only as a fallback if emerald_ai.json is missing.
+   - examples\noland_move_rules.txt lists all 355 moves: its effect, and the lowest..highest score change each of Basic / Strong / Expert
+     gave it over 260 test positions. Regenerate with `python scripts\emerald_move_report.py`. 315 moves get at least one rule; the other
+     40 (Assist, Block, ...) really have none in the game's scripts.
+  Worked example, Leer: Basic -10 if the target's Defense is already at -6 or its ability is Clear Body / White Smoke; Strong nothing;
+  Expert: 80.5% (206/256) chance of -2 when your HP is under 70% or the target's Defense is at -3 or lower, then -2 more when its HP is
+  under 71%. tests\test_emerald_ai.py checks exactly this.
+  Cartridge quirks that are kept on purpose (they are how the real AI behaves): Hidden Power counts as a Normal-type power-1 move; a
+  neutral STAB hit reads as 60 in the effectiveness check; with no weather, get_weather keeps its previous result; the "dual-type
+  immunity glitch" (e.g. Thunderbolt into Flygon, whose Ground typing is listed before its Dragon typing in the chart, reads as not
+  immune); the opponent's ability is guessed (coin flip between its two, per question), as on the cartridge.
+  What it cannot see (so the scripts treat it as absent): Reflect/Light Screen/Safeguard/Mist, confusion, Leech Seed, Taunt, Encore,
+  Disable, Yawn, Perish Song, the foe's held item, gender (treated as genderless, so it never spends Attract).
+  NOT included: the game's switching and item-use AI (battle_ai_switch_items.c: when a trainer swaps out for a perish song, only bad
+  moves, a boosted foe...). Noland still never switches voluntarily. I can add it if you want it.
+  Ties: the game picks at random among equal top scores; Noland breaks them with this project's own logic as before.
+  Source credit: pret/pokeemerald (https://github.com/pret/pokeemerald).
+
+Spenser, added notes (spenser.py; each rule has a test in tests\test_spenser.py, class Notes):
+  - A frozen Pokemon (active or on the bench): switch into Blissey (if she is healthy and not frozen herself) and use Aromatherapy first.
+  - Any planned voluntary switch: if the foe has no boosted stats and we did not use Protect last turn, Protect first, then switch.
+    (Not when the foe is asleep/frozen, and not when our Pokemon cannot move. This also applies to the frozen-teammate switch.)
+  - No Will-O-Wisp / Toxic / other status move into a Pokemon that may have Guts (Machamp line, Hariyama line, Heracross, Ursaring, Swellow
+    line, or any species whose dex ability list has Guts). Also enforced for the fartgpt book and the ordinary-brain fallback.
+  - Registeel: switch to Gengar (or Flygon). Gengar: Taunt first (stops Thunder Wave) unless already paralyzed, then Will-O-Wisp, then
+    stay and attack until it leaves. A paralyzed Gengar goes to Flygon instead.
+  - No Protect (or Detect) against a sleeping or frozen foe, anywhere in his logic or the fallback layers.
+
+Endless Struggle games / tie offers (fix): a game where both sides ran out of PP (Struggle vs Struggle with Leftovers) went 370+ turns because
+the two bots offered ties at different turns - each counted "15 turns since MY last offer", so the offers drifted apart and Showdown
+(which ends the game only when both sides ask) never saw two. Now the offers are keyed to the battle's turn number, which both bots share:
+they offer on turns where turn % 4 is 0 or 1 (two turns in a row each time). A bot that has only Struggle left for 3 turns offers as soon as
+Showdown allows it (turn 100); otherwise it is 120+ turns with no faint in the last 60 turns, as before. (agents.stalemate; tests in test_agents.py)
+If a game still never ends, check the room's log for "is offering a tie" from BOTH names on the same turn: if you see that and nothing
+happens, Showdown's rules for your server differ and the offer needs another form (tell me what the log says).
+
+=== No endless Spenser-vs-Noland rematches ===
+After BotSpenser and BotNoland play each other, BotSpenser (the later name alphabetically) holds back from the ladder
+until BotNoland is in a new game, so Noland gets matched with someone else first. Only one of the two ever waits, so
+they cannot wait on each other. If Noland is still in the queue after 150 seconds (nobody else to play) or the round
+ends, Spenser queues anyway, so a lone pair can still play. Settings: NO_REMATCH and REMATCH_WAIT in arena.py.
+Not tested against a live server; it assumes the bot usernames are exactly BotSpenser and BotNoland.
+
+=== Roar / Whirlwind score ===
+In the ordinary brain (movelogic.score_phaze) the score now rises with the number of Spikes layers on the foe's side
+(+0.12 each, up to 3) and with the number of foe Pokemon not yet revealed (alive bench minus the ones seen). An unrevealed foe is worth only
++0.01 on its own (scouting alone must not beat an attack) but +0.03 more per layer up, since each unknown drag-in
+takes the spikes damage.
+The old strip-the-boosts, sleeping-foe, substitute and "foe would KO me" reductions still apply afterwards.
+Spenser's guide rules and Noland's cartridge AI are unchanged. Weights are guesses, not tuned against real games.
+
+=== Team pool: copy limit and half-pool cull ===
+1. (Corrected) A genetic line - an original team and everything derived from it, recognised by the shared root name
+   before "-g..." - holds at most 2 teams at once: the original and the single variant being tried. While both are in
+   the pool, no further mutant, lead-order variant or clone is made from either of them. Once the variant (or the
+   original) is retired, e.g. by the half-pool cull or a losing window, the line can try a new variant. Other lines are
+   unaffected. (liveevo.MAX_LINE)
+2. The Cull button (running or offline) now retires the WORST HALF of the whole team pool by win rate, not just teams
+   under 50%. Teams below the minimum games (a window / 10) have no win rate yet and are never cut, so if fewer than
+   half the pool is rated, only the rated ones go (possibly including ones above 50%). The pool never drops under its
+   minimum size. Bot variants keep the old rule: record below 50% with enough games.
+
+=== Spenser: guide update (examples/spenser_guide.txt replaced by your new version) ===
+New or changed rules now in Spenser's logic:
+ - Gyarados "always check Dragon Dance": already first in its handler; unchanged.
+ - Skarmory vs a Rapid Spin user: Drill Peck instead of Spikes. Rapid Spin user = Rapid Spin revealed, or Claydol/Starmie/
+   Forretress/Donphan/Hitmontop/Blastoise/Tentacruel (my assumption for the species; edit RAPID_SPINNERS in spenser.py).
+ - Skarmory vs Skarmory: Roar if Drill Peck's average damage is at least 20% of its HP ("score is high" - my reading, threshold
+   is a guess); Drill Peck instead if it can 1HKO. (Drill Peck is resisted by Steel, so this rarely fires.)
+ - Raikou and Jolteon share the Zapdos plan (Blissey, then Lanturn; Flygon vs a grass Hidden Power).
+ - Registeel: Gengar or Flygon (was already so).
+ - Claydol: Gengar is NOT switched in any more; only when Claydol is at 40% HP or less: Protect first, then Gengar.
+ - A frozen OR asleep teammate (or active mon) sends in Blissey, who uses Aromatherapy first.
+ - No Protect/Detect while we are frozen, asleep, burned or poisoned.
+ - After 3+ turns in a row of only switching/protecting, if our team has lost more total HP than theirs: status the foe if it
+   has none (Will-O-Wisp on physical, Toxic, Thunder Wave - never on possible Guts), otherwise use the strongest attack.
+   Turns are counted from Spenser's own decisions (a forced switch after a faint is not counted).
+
+=== Universal rules for every bot (rules.py) ===
+The parts of Spenser's guide that are not about his team now apply to the ordinary bots (greedy, mixup, aggro, stall, tft, setup,
+slop, tigersuit, the author bots, evolved variants, Rare):
+  - no Protect/Detect while frozen, asleep, burned or poisoned, or against a sleeping/frozen foe
+  - no status move on a foe that already has a status, may have Guts, or has a Substitute
+  - a frozen/sleeping teammate: use Aromatherapy/Heal Bell, or switch to a teammate that has it
+  - after 3 turns in a row of only switching/Protecting while our team has lost more HP than theirs: attack or status
+  - no Spikes against a Rapid Spin user (shown, or Claydol/Starmie/Forretress/Donphan/Hitmontop/Blastoise/Tentacruel)
+These are score nudges on top of what the bot already worked out (a ban is -5, a "do this first" is +5), so a bot with no other
+option still plays something. Each decision obeys them with probability `rules` (default 0.85; Persona.rules), which is one of
+the numbers live evolution mutates - so the ladder will show whether more or less of it helps. NOT applied to: Noland (his
+behaviour is the cartridge's), Spenser and coach bots' own scripts (they have the same rules built in; their fallback to the
+ordinary brain does use the layer), and BotLookahead (search brain). Unverified: nobody has measured yet whether it helps; the
+tests only check that each rule nudges the right way.
+
+=== The coach: a bot for any team (coach.py, coachbot.py) ===
+    python -m ou_builder coach path\to\team.txt --name Foo [--nick Foo] [--avatar id] [--foes 40]
+(run it from the project folder like the other commands; it needs data\dex.json and the usage stats like `analyze` does.)
+It writes three files into examples\coach\ :
+    foo_team.txt     the team the bot will always play
+    foo.json         the plan the bot reads (edit it to change what the bot does)
+    foo_guide.txt    the same plan as readable text, in the style of Spenser's guide
+and from the next start BotFoo exists: it shows up in the UI's agent list and works in --agents (it is not in the default
+line-up; tick it, or add it to `--agents ...`). It never rotates teams, and its evolved variants keep the team and the plan.
+How the plan is made (no replays): each Pokemon gets jobs from its moves (spiker, phazer, cleric, status spreader, recovery,
+setup, protect, taunter ...); then for the 40 most-used Pokemon in the usage stats the damage calculator works out what each of your
+Pokemon takes from the foe's usual attacks, what it deals back and who is faster, and lists the best switch-ins ("vs Zapdos:
+Blissey > Lanturn") and who can stay in.
+How the bot plays it, each turn: (1) after 3 passive turns while behind, attack/status; (2) frozen/sleeping teammate -> bring the
+cleric and cure; (3) if the active Pokemon is not one of the plan's answers to this foe, or would be knocked out and is slower,
+switch to the best healthy answer (Protect first when the foe is unboosted); (4) jobs: Roar boosts, recover under ~57%, Spikes
+(not vs a spinner), Taunt setup/hazards/healers, one status (Will-O-Wisp on physical attackers, Toxic, Thunder Wave on faster
+foes; never Guts), set up when the foe cannot punish it, Protect while status damage ticks, otherwise the strongest attack.
+Anything it has no rule for goes to the ordinary brain (with the universal rules).
+Honest limits: it is generic - it will not find tricks like luring Seismic Toss into Gengar, and it does not learn from its own
+games yet (the plan is fixed until you edit the JSON or run `coach` again). Expect it to be weaker than a hand-written guide;
+the interesting test is whether it beats the ordinary bots on the same team. Written and tested only against the small test
+dex here, never in a live game.
+
+=== Partial teams: the builder finishes them (complete.py) ===
+    python -m ou_builder coach partial.txt --name Foo          (a team with fewer than 6 Pokemon is completed automatically)
+    python -m ou_builder complete partial.txt [--out full.txt]  (just finish the team, no bot)
+    options: --size 6 (team size), --no-complete (on `coach`: do not add anything)
+Give 1-5 Pokemon as a normal Showdown export. Your Pokemon are LOCKED: their sets are copied exactly, they are never swapped out,
+and they keep their order, so the first one is your lead. The builder fills the empty slots with its usual scoring: coverage of the
+most-used Pokemon, answers to the first Pokemon's usual checks, how often species are used together with ANY of yours, shared
+weaknesses, and the hard requirements (a Rapid Spin user when Spikes are common, a Rock resist, an answer to a trapper). Added
+Pokemon get the usual usage-stats set for the species (or the closest set in data\gen3ou_sets.txt if you fetched it), so look at
+them and edit the finished team file if you want different moves. The first Pokemon is the one the weakness/check scoring is built
+around; the others are treated as candidates' partners, not as anchors. It prints which Pokemon it added, notes about anything it
+could not satisfy, and the Showdown validation result (skipped unless PS_DIR is set). `coach` then builds the plan and bot from the
+completed team and writes the completed team to examples\coach\<name>_team.txt.
+Unverified: only run against the small test dex and stats here. With the real stats the choices will differ; the quality of the
+completed team is the builder's usual quality, not a hand-tuned team.
+
+=== Games against people count more (humans.py) ===
+A "human" is any opponent whose Showdown name does not start with "Bot". In live evolution, a game against a human now counts
+`--human-weight` times (default 3; the UI's Evolve panel has the box "Games against people count this many times"; 1 = off) in:
+  - the learned playbook (a human game adds N games' worth of evidence for every spot it visited), and
+  - the foe model (the human's OWN decisions in the saved replay count N times; the bot's decisions in that replay count once).
+It does NOT change the win/loss records, so one human game does not cull or clone a bot or team faster. Not weighted: the value
+model and loss analysis (a loss to you is analysed like any other loss). games.jsonl now has a "human" flag on each game.
+Limits: it only works while a live evolve session is running (plain `arena` learns nothing); a human whose name starts with "bot"
+is treated as a bot; a game against you is still a handful among thousands of bot games, so play a fair number to move things.
+Replays you drop into replays_pro keep their own half weight (they are not multiplied).
+
+=== BotGary: always plays the best team in the pool ===
+Agent name `gary` (Showdown name BotGary, avatar blue-gen3two). It is in the default line-up (tick it in the UI, or add `gary` to --agents).
+It plays whichever team in the pool has the best win rate in runs\games.jsonl, and re-picks after EVERY game, so it moves to a new
+team when another overtakes the leader.
+ - Only ESTABLISHED teams (at least 30 games) are candidates; the best win rate among them wins, ties to the team with more games.
+   If no team is established yet he plays a random team from the pool (no fallback to teams with fewer games).
+ - Gary's own games COUNT toward the team's win rate (as asked): he is there to pit the strongest teams against a steady opponent and
+   pull the leaders' win rates toward what a fixed bot can do with them, so a team that only wins because the mutated bots pilot
+   it well comes down. Mirror matches (same team on both sides) are still left out of every team's rate. Teams that left the pool
+   (culled) are never chosen.
+ - Gary plays like the ordinary brain (greedy-style numbers + the universal rules). It is not cloned or mutated by live evolution
+   (so there is only ever one Gary), and its team is never touched. Its results are on the ladder like any bot's.
+ - Gary and the team's other players share the team: BotGary can face the same team in a mirror, which is left out of win rates.
+Unverified live: tested with fake logs only; the avatar id blue-gen3two is taken from your link (Showdown must know the id).
+
+=== Fix: "live evolution step failed (ValueError: too many values to unpack ...)" ===
+Cause (my bug, from the human-weight change): at every 500th game the live step re-scanned replays for the value model and still
+unpacked the replay-folder list as (folder, weight) pairs, but the first folder now has a third item. The error struck before the game
+counter went up, so the SAME game number hit it again on every later game. While it lasted, each game still updated the win records,
+the learned playbook and the benchmark, but the bot/team steps after it did not run: no culls, clones, mutants or new bot variants,
+and the cover/dump refreshes stopped. If your overnight session showed that message, everything evolved after it first appeared was
+skipped; restart the session with this version. The scan triggers are now also wrapped so a replay-scan problem can only print
+"replay scan skipped" and can never stop the step; a regression test crosses games 200/400/500/1000 to cover it.
+(The "You tried to send ... but you were not in that room" popups in the log are harmless: a bot sent one last order as a game
+ended, usually a Struggle stalemate that finished in a tie.)
+
+
+=== Evolve runs: presets only play Ev bots; Ev bots get avatar + name at birth ===
+* Presets (Gary, Spenser, Noland, the author bots...) no longer meet each other while evolving. Showdown does the pairing, so
+  the arena lets only ONE preset search the ladder at a time (the others wait their turn); it frees the slot the moment that
+  preset is in a game. With an Ev bot also searching, the ladder pairs the two. Ev bots and people are not gated, and
+  non-evolve arena runs are unchanged. The Spenser/Noland no-rematch wait still applies.
+  Caveat: if no Ev bot is searching at that moment, a lone preset can still be paired with a person, or wait.
+* A new Ev bot picks its avatar the moment it is born (no more 50-game wait) and names itself Ev + the FIRST WORD of the
+  avatar id: blue-gen3two -> EvBlue (Showdown name BotEvBlue). Avatars and EvNames are unique among live bots while
+  there are enough; if they run out, a number is added (EvBlue2). Both are stored in runs/evolved_bots.json.
+* The internal name (ev30x1) is unchanged, so logs and history read the same.
+* Ev bots already alive without an avatar keep their old Showdown name (so their ladder Elo stays) and still earn an
+  avatar after 50 games as before.
+
+
+=== Newborn Ev bots stick to one team ===
+* A new Ev bot (born from now on) picks ONE pool team at birth and plays it for every game. It prefers a team that no other
+  sticky bot has, and a team carrying its favourite Pokemon if it has one. The pick is saved in runs/evolved_bots.json
+  ("sticky": true, "team": <name>), so it survives restarts.
+* If that team is culled from the pool, the bot picks the least-played team instead and sticks to that.
+* Ev bots that already exist are unchanged: they keep taking the least-played team after every game.
+* Scripted-bot variants (Spenser's) keep their own team as before.
+
+
+=== Spenser: hit Metagross and Salamence instead of switching around ===
+* Against Metagross and Salamence, a switch the guide would make becomes an attack when:
+  - the Pokemon out has a SUPER EFFECTIVE damaging move (Ice Beam / Ice Punch on Salamence, Earthquake on Metagross ...):
+    it clicks the strongest one. Exception: if the foe would knock us out first (we are hurt, and we cannot outspeed-KO it),
+    the guide's switch (e.g. Earthquake -> Skarmory) still happens - that is the "one switch to get the right Pokemon in".
+  - we already switched once against this foe: from then on it hits with its best damaging move, unless it is about to be
+    knocked out. Explosion / Selfdestruct are never clicked by this rule.
+* Protect on turn 1 and the Protect/Spikes/Roar cycles are untouched (only switches are replaced).
+* The count of switches per foe is kept in the battle's Spenser state (sw_vs) and resets when a new foe comes out.
+* Changed tests: a healthy Lanturn now clicks Ice Beam on an Earthquake-ing Salamence (the old Skarmory switch needs it hurt),
+  and Gengar clicks Ice Punch on a burned Salamence.
+
+
+=== ROGUELIKE: python -m ou_builder rogue ===
+Build a team with a shop, then watch the OUBuilder bot play it against an enemy team on your local Showdown server (Gen 3 rules,
+level 100). Both sides are played by the same bot brain (--persona, default greedy).
+
+ONE-TIME SETUP
+ 1. The roguelike plays on the format "gen3customgame" (no legality checks, so any move can go on any Pokemon). If you trimmed
+    your server's format list, that format is gone. Add it back with:
+        python -m ou_builder rogue-setup --ps-dir "D:\MY WORLD\pokemon-showdown"
+    then restart the Showdown server. (Run it once; it does nothing if the format is already there.)
+    `trim-formats` now keeps Custom Game too.
+ 2. Moves need PP. Either re-run the dump (it now writes PP):  node node\dump_dex.js data\dex.json
+    or, if poke-env is installed, nothing: the PP is read from poke-env's Gen 3 data.
+ 3. Start the Showdown server, then:   python -m ou_builder rogue      (opens http://127.0.0.1:8766)
+    Options: --port, --save runs\rogue\run.json (the run is saved after every action), --persona, --format, --seed.
+
+HOW A RUN GOES
+ * Pick 1 of 3 random Pokemon costing $1-2 (it is paid out of your $3). You also get 1 random item and 2 random moves.
+ * Drag moves/items from the inventory onto a Pokemon; drag them off a Pokemon back to the inventory. A Pokemon has 4 move slots
+   (and always keeps at least 1). Giving a 5th move makes it forget one: a damaging move replaces the WEAKEST damaging move, a
+   non-damaging move replaces a RANDOM non-damaging move (if there is none of that kind, the weakest attack goes).
+ * Items stack, but Showdown lets a Pokemon hold only one: the first (starred) item is the one held in battle. Click another
+   carried item to make it the held one.
+ * Sell box: drop a Pokemon, move or item on it for $2 each (a sold Pokemon returns its moves/items to the inventory). You cannot
+   sell your last Pokemon or a Pokemon's last move.
+ * The Battle! button starts the fight. Above it: the wave number, the area, and the enemy team's total cost.
+ * Enemy team value = floor((battles so far + 1) x 1.2), built from the next area. If nothing in the area is that cheap
+   (Desert and Ocean have no $1 Pokemon) it takes the cheapest one there is. Every 40th battle is a boss battle: the enemy
+   team gets one "Special" Pokemon from the sheet; specials appear nowhere else.
+ * Enemy Pokemon start like yours (one random move of their primary type), then get extra moves as the run goes on
+   (+1 move every 2 battles up to 4 moves, and one item from battle 5). These numbers are in rogue_game.py.
+ * After each battle you get $4 (also after a loss), the shop is restocked from the area you just fought in, and the next area is
+   drawn (never the same one twice in a row).
+ * Shop: 3 Pokemon (price near your team's average; if the area has too few at that price, the closest ones), 3 moves, 3 items.
+   Pokemon cost the sheet price, items $6, moves $2 (40 PP) to $10 (5 PP).
+ * Move odds follow PP: weight 1 for a 5 PP move up to 70 for a 40 PP move (smooth in between), both for the starting move
+   (only moves of the Pokemon's primary type) and for the shop.
+ * You have 3 lives; each lost battle costs one. The run ends at 0.
+ * Items: about 135 battle items from Gen 3-5 (berries, Leftovers, Life Orb, type boosters, plates, gems, herbs, Rocky Helmet ...).
+   No Choice items, no mail, nothing that only helps one species. They are listed in ou_builder\rogue_data.py.
+
+THE REPLAY
+ After the bot finishes the battle, the log is played back in the page, line by line. There is Pause/Play and speed 0.5x-4x, and no
+ way to skip ahead. The result (and your money) only count once you press Continue after the last line.
+ This is a small viewer of my own that reads Showdown's battle log (HP bars, status, a text feed); it is not Showdown's own replay
+ page. It looks up the Pokemon pictures from play.pokemonshowdown.com, so they show only with an internet connection.
+
+THE POKEMON SHEET
+ ou_builder\rogue_pokemon.csv is your sheet. Left out: BAN rows (Wynaut, Wobbuffet, Mr. Mime), Unknown, M-Blaziken, and Abra (no area).
+ "Special" = boss only. "Starter" is ignored. Areas: Grass, Forest, Mountain, Cave, Lake, Ocean, Town, Desert.
+
+NOT TESTED HERE (no Showdown server in my sandbox): the real battles. The rules, shop, saving, the web page (drag and drop, replay,
+speed buttons, no skip) are tested with a made-up battle. If a battle fails the run does not count it and the page tells you why.
+
+
+=== ROGUELIKE FROM THE CONTROL PAGE (no commands) ===
+Open the normal OU Builder page (START_UI.bat) and use the new "Roguelike" tab:
+  1. "Install the battle format on the server" - once. If you started the server from the Start tab it restarts by itself.
+  2. Check that every line in the table says Ready (game data file, move PP, battle format, server running).
+     "Start the Showdown server" is there too.
+  3. "Start the roguelike" - starts it and opens its page. "Open the roguelike" / "Stop the roguelike" appear while it runs.
+     Its messages show in the Live output box (pick "Roguelike" in its menu).
+Your Showdown folder comes from the Start tab's setting. The old command-line way (rogue-setup, rogue) still works.
+
+
+=== BotPalmer ===
+Palmer = Noland's battle logic (the Emerald Battle Factory AI, same settings) + Gary's team choice (always the pool team with the best
+win rate so far; established teams of 30+ games, or a random one if none; re-checked after every game). Showdown name BotPalmer,
+avatar "palmer". It is in the default bot list of the arena / evolve and in the page's tick boxes. It is never mutated, and its games
+count toward the teams' stats like everyone else's. Like Gary, it only needs "palmer" to exist as a trainer avatar on your server.
+
+
+==============================================================================
+BotOfficerJohnny  (Breloom / Arcanine spikes offense)
+==============================================================================
+A new bot, "officerjohnny" (Showdown name BotOfficerJohnny, avatar officer-gen2). It is already in the default agent lists
+(OU Builder page and the command line), so nothing new to type.
+
+TEAMS: it cycles through every .txt file in  examples\officerjohnny\  - one team per game, in file-name order, then around again.
+Three are included: 1_flygon (the team from the forum post), 2_charizard and 3_dugtrio (the two sixth-slot alternatives the
+author said he tried). To add your own, drop more exported teams into that folder; to use only the real one, delete the others.
+IMPORTANT: the forum post had no export, so these are rebuilt from the write-up (Arcanine Thief / Extreme Speed / Flamethrower /
+HP Ice, Breloom Sub / Spore / Focus Punch / Mach Punch, Registeel Toss / TWave / Explosion / HP Grass, Tyranitar Pursuit / Ice Beam /
+Thunderbolt / HP Grass, Flygon DD / EQ / Rock Slide / Fire Blast, Forretress Spikes / Spin / Explosion / HP Fire). EVs and natures are
+my guesses. Replacing them with the real export is worth doing.
+
+HOW IT PLAYS (ou_builder\johnny.py, the top of that file lists each rule and whether it came from the replays or the write-up):
+ Arcanine  Thief on turn 1; Extreme Speed to finish / against Dugtrio; HP Ice on Salamence-type foes; leaves for Breloom/Registeel/
+           Tyranitar when Water, Ground or Rock moves have been shown.
+ Breloom   Substitute, then Spore, then Focus Punch behind the Substitute; Mach Punch to finish and against Dugtrio / Tyranitar.
+ Registeel Thunder Wave, Seismic Toss, Explosion when low, when the foe is paralysed, or when the foe has boosted.
+ Tyranitar Pursuit on foes that want out (Gengar etc), Ice Beam / Thunderbolt / HP Grass by matchup.
+ Flygon    Dragon Dance when nothing threatens it, then Earthquake; leaves for Ice moves.
+ Forretress Spikes while the foe has bench left, Rapid Spin when our side has Spikes, Explosion when low.
+ After a faint it brings in the plan's pick for what is out (a table of foe -> best switch-ins). Anything not covered falls to the
+ ordinary brain (not Spenser's replay book).
+The bot is never mutated, and it plays its own teams, not the pool.
+
+
+==============================================================================
+Long-term plan layer  (ou_builder\plan.py)
+==============================================================================
+The ordinary bots used to judge each turn from the two Pokemon out. Now, on every turn, they also re-read the WHOLE position and
+nudge their choice toward a plan. Nothing to switch on: it applies to every bot that uses the normal brain (greedy, mixup, aggro,
+stall, tft, rare, setup, gary, evolved bots...). It does NOT apply to Noland/Palmer (cartridge AI), Spenser/OfficerJohnny (written
+guides), or the lookahead bot, except where those fall back to the ordinary brain.
+
+What it works out each turn (from scratch, so it follows the game):
+ * KEY POKEMON - ours that are fast and hit hard enough to outspeed and knock out much of what we have SEEN of the foe's team (and a modest guess for
+   what we have not seen). Jolteon / Aerodactyl / Gengar / Starmie / Moltres types. Also the ONLY Pokemon that can answer a foe that wrecks the team.
+ * THREATS - the foes we have seen that beat a key Pokemon.
+ * PHASE - "scout" (2+ foes still hidden), "weaken" (team known, a threat to a key mon is healthy), "sweep" (nothing healthy beats a key mon).
+Nudges it applies:
+ * a key Pokemon does not Explode, does not stay in to be knocked out (a cheaper Pokemon takes the hit), and is not switched into a hit that would kill it;
+ * nobody trades itself away (Explosion) while 2+ foes are unseen, unless it removes a threat to a key Pokemon;
+ * non-key Pokemon prefer attacks and status on the threats, and are preferred as switch-ins against them;
+ * when the way is clear, the key Pokemon is brought in where it outspeeds and knocks out; after a faint, the replacement is chosen the same way.
+Stalling teams (most of the team recovers/protects/spreads status) use only about a third of the sweeper idea. The "only answer" idea still applies.
+The strength is a number per bot, "plan" (0 = off, 1 = normal, up to 1.5). It evolves like the other numbers (evolved bots can drift to need more or less of it).
+You can see what it decided: moves it influenced have "[plan: ...]" in their reason in the game logs.
+
+What this is NOT: it is still a heuristic on the revealed information (a foe's unseen sets are guessed from what the bot already guessed).
+It has not been measured in live games; the first thing to look at is whether bots keep more Pokemon alive late in games.
+
+
+------------------------------------------------------------------------------
+OfficerJohnny fix (after 9-141 on the ladder)
+------------------------------------------------------------------------------
+Cause I found by reading the logic: the "leave when the foe has a Water/Ground/Rock/Ice/Flying move" rules looked at the foe's GUESSED
+set (the usual moves for that species), not at moves it had actually used, so Arcanine, Breloom, Flygon and Tyranitar bounced out almost
+every turn and gave away free hits. Now:
+ * pivots only trigger on moves the foe has REALLY used (and that hit for 30%+);
+ * after one voluntary switch there are two turns with no other voluntary switch (unless a shown move would knock us out);
+ * Breloom only Substitutes on a turn it can afford (the foe's shown moves do under 35%, HP above 60%, not twice in a row), otherwise it Spores.
+This is a diagnosis from reading code and a few new tests, not from watching the games: if it is still losing, send me a few of its replays
+(or the game log) and I will fix what actually happens.
+
+
+------------------------------------------------------------------------------
+OfficerJohnny: fixes from 10 real replays
+------------------------------------------------------------------------------
+What the replays showed (all 10 are older versions of the bot), and what changed:
+ 1. Switch loops. It switched almost every turn (Arcanine <-> Breloom, into Rock Slide, Earthquake, Surf...). Fixed earlier: pivots only on
+    moves actually used, and a cooldown after a voluntary switch.
+ 2. The loop cap handed the turn to the ordinary brain, which clicked Focus Punch with no Substitute (Breloom died to Suicune twice that way).
+    Now the rules stay in charge when the cap hits, and the fallback can never click Focus Punch without a Substitute / sleeping foe.
+ 3. Breloom was sent into Suicune / Milotic (Ice Beam is 4x). Suicune and Milotic now go to Registeel then Forretress (both resist Water AND Ice).
+    Breloom is not sent into Ice / Fire / Flying / Poison / Psychic users at all.
+ 4. Breloom clicked Spore into Sleep Clause for 14 turns (and into Protect). It now checks whether a foe is already asleep, and uses the Protect turn to
+    Substitute.
+ 5. Pokemon under 25% HP were switched in just to eat a hit (Arcanine at 13/321). Not any more (Registeel / Forretress excepted: they can still Explode).
+    It also will not switch into a foe's already-shown move that would take the incoming Pokemon out.
+ 6. Forretress kept Spiking while a faster Suicune was about to take it out. With a Spikes layer up it now Explodes when outsped and in range.
+ 7. A crash risk: with no memory object the Thief bookkeeping failed. Fixed.
+
+
+=====================================================================
+GENERAL AI FIXES, SPENSER'S GENGAR RULE, SPENSER LEARNING FROM HIS GAMES
+=====================================================================
+
+1. Things that are simply true of the game now apply to EVERY bot (ou_builder/rules.py "facts"; not a style choice, so not random)
+   - Sleep Clause: no sleep move (Spore, Sleep Powder, Hypnosis, Lovely Kiss, Sing, Grass Whistle, Yawn) while any foe we have seen is asleep.
+   - Focus Punch: heavily marked down unless we have a Substitute up or the foe is asleep/frozen.
+   - Rest in Gen 3 is exactly two turns asleep. The bot remembers the turn it used Rest. On the turn it wakes up (it still shows "slp") it
+     is treated as awake, so it attacks instead of failing with Sleep Talk. Sleep Talk is still used on the two sleeping turns.
+     Sleep from a foe has a random length, so that is left alone.
+
+2. Switching again is no longer a hard stop. Every voluntary switch in a row makes the next one less likely, and it resets when something else is done.
+   - Ordinary brain: the switch's score drops by 0.12 x (switches in a row)^2 (so 0, -0.12, -0.48, -1.08 ...).
+   - Spenser and OfficerJohnny scripts: chance of switching again = 0.45 ^ (switches in a row): 100%, 45%, 20%, 9% ...
+     (SWITCH_DECAY in spenser.py). When it is held back the script plays its own non-switch rules.
+
+3. Spenser: Gengar no longer comes in on Metagross unless Earthquake has been shown, or was used last turn. It is removed from his
+   possible switch-ins in that spot, so it holds for his script, the replay book, the ordinary brain and after-a-faint choices.
+
+4. Spenser learns from his own games (spenser_learned.json / spenser_learned.txt in the run folder)
+   - After every non-mirror game Spenser plays, each choice he made (move or switch, per "my Pokemon vs their Pokemon") gets a win or a loss,
+     counted ONCE per game.
+   - Once a choice has 5 tries and wins 25% or less, and another legal choice in the same spot has 3+ tries and wins 45%+, he plays the better
+     one most of the time (up to 75%; he still follows the guide the rest, so he keeps testing it).
+   - spenser_learned.txt lists what he now avoids ("AVOIDS gengar vs metagross switch:...").
+   - It keeps growing across runs (the json is re-read at the start).
+
+5. action_mix.txt (and spenser_learned.txt) are now rewritten every 25 games AND at a clean end.
+   Before this change they were only written at a clean end, so stopping the run with the Stop button left them out of date.
+   (The other big learned files - foe_model, learned_playbook, value model - are still saved only at a clean end.)
+
+Per-Pokemon guidance notes: the playbook already does this as SCORES, not hard rules. See examples/playbook.txt and the top of
+ou_builder/playbook.py. "vs <their Pokemon> with <my Pokemon>: <action> if <conditions>   # +0.3" adds to the action's score; it never forces anything.
+
+NOT VERIFIED (no Showdown server or poke-env here): none of this was played against a real server. The tests cover the logic only.
+
+
+=====================================================================
+OVERNIGHT PAGE: NEW DEFAULTS, NO AUTHOR BOTS, TEMPORARY "GUEST" BOT
+=====================================================================
+- The Overnight evolution form now starts with the settings you use: Live style, judge every 30 games, retire at 18 losses, people count 3x,
+  cover/dump every 300 games, "Do not analyse bot losses" ticked, 60 teams, 0 cover / 0 dump / 0 counter-meta teams, keep 0.5,
+  Teams and bots, 12 variants, 60 games before a team or bot can be retired. (500 games, 8 hours, no round limit were already the defaults.)
+- The bots that play one author's teams (abr, made0fmoss, mayo, mcmeghan, mielke, miscauthors, zinc, johnald, samples, mdragon, spreek) are gone
+  from the page and from the default --agents list. (They still exist if you type them in --agents on the command line.)
+- Temporary bot: under the Bots list there is a "guest" box listing your teams. Pick one or more (hold Ctrl) and the run gets a bot called
+  BotGuest that plays only those teams, in order, for that run. The teams are copied to data\guest\ when you press Start (replacing the last
+  guest's). Pick nothing and there is no guest bot. The same box works for Practice games.
+NOT VERIFIED: the page was not opened in a browser here; the tests check the page text and the server side.
+
+
+=====================================================================
+TOO MANY REPLAYS: LEARN IN BATCHES, THEN DELETE THE OLD ONES
+=====================================================================
+What was wrong: every bot game saves a replay file, and every learning step (foe model, position-value model, Spenser's book) listed and checked
+ALL of them again and again (every 200 / 500 games). With 100,000+ files that is slow, and the files fill the disk.
+
+What happens now (ou_builder/replaystore.py), during a live evolution run:
+  - At the start of a run, and then every 2000 games, one background "replay cycle" runs:
+      1. each model reads the replays it has not read yet (they remember which ones they read);
+      2. every replay beyond the newest 3000 that ALL models have already read is deleted (plus the models forget it, so their files stay small).
+  - Kept always: the newest 3000 (so you can still watch recent games), the newest 200 of every named bot (spenser, noland, ...),
+    anything in runs\replays\manual (the replays you put there yourself), and everything outside runs\replays (replays_pro ...).
+  - A replay that some model has not read yet is NEVER deleted.
+  - The models now learn from replays every 2000 games instead of every 200 / 500, so their tables are a little less fresh during a run.
+  - Spenser's own learning (spenser_learned.json) does not use replay files at all; it learns from each game as it ends.
+
+Settings (Overnight evolution page): "Learn from replays, then delete old ones, every ... games" (2000; 0 = never) and
+"Newest replays to keep on disk" (3000; 0 = keep all). On the command line: --replay-every and --keep-replays.
+
+Clean up what you already have (do this once, with no run going):
+  - Overnight evolution page -> "Free disk space (old replays)", or
+  - python -m ou_builder trim-replays --keep 3000
+  The first time, the models read every replay they have not read yet before anything is deleted, which can take a long time for ~120,000 files
+  (the foe model already read most of them, so it should be quicker than a full read). Nothing is deleted that some model has not read. It prints how
+  many replays it deleted and how many MB were freed. Run it again any time.
+
+Things that still read every replay left on disk: the end-of-run reports in arena.py ("what knocks out our mons most") and the team-meta / local-stats
+commands. They now only see the kept replays, so they are fast but cover recent games only.
+
+NOT VERIFIED: not run on a real 100,000-replay folder here (only small test folders). Deleting is permanent (no recycle bin); the Free disk space
+button asks first.
+
+
+=====================================================================
+HUMAN GAMES COUNT FAR MORE (DEFAULT 50x), AND THEIR REPLAYS ARE NEVER DELETED
+=====================================================================
+- "Games against people ... count this many times" now defaults to 50 (was 3; allowed up to 1000). A "person" is any player whose name does
+  not start with "Bot". It now applies to:
+    * the learned playbook: your games against the bots count 50x (live), and the strong-player replays in replays_pro count 50x too;
+    * the foe model (what opponents tend to do): your decisions in games against the bots count 50x, and replays_pro counts 50x
+      (it used to count them at half a bot game);
+    * counter-meta team building: a human's team counts 50 pool teams.
+  It does NOT change win/loss records, so a bot is not culled or cloned faster because of one human game.
+- Heavier does not mean "more certain": the learned playbook only trusts a pattern after enough REAL games (the count is kept separately), so a
+  single game of yours cannot create a rule on its own; it just outweighs the bot games when the averages are compared.
+- Already-learned data is fixed once, automatically: the first time a run starts with a higher weight, the replays_pro replays (learned playbook and
+  foe model) are counted again for the difference. Your own old games against the bots that were already read stay at the weight they had (3x).
+  Bot-versus-bot data that was already learned is not removed, it just matters less next to the new heavy human data.
+- NOT changed: the position-value model (value_model) still treats every replay equally.
+- Replay clean-up (previous section) now NEVER deletes a game that has a human player in it, however old (it reads the player names at the top
+  of each replay to tell; if it cannot tell, it keeps the file). The first clean-up therefore reads the start of every old replay once.
+  The report line says how many games against people were kept.
+
+NOT VERIFIED: the replay file layout from a real Showdown server (player names near the top of the file) is assumed from the replay samples
+used in the tests; if a file does not show them, it is kept, never deleted.
+
+
+=====================================================================
+OFFICERJOHNNY: ONE TEAM (THE ABR ARCANINE / BRELOOM / SPIKES TEAM)
+=====================================================================
+OfficerJohnny now plays only examples\officerjohnny\1_abr_arcanine_breloom_spikes.txt (Arcanine, Breloom, Registeel, Tyranitar, Flygon,
+Forretress, exactly as you sent it; Arcanine has no item in that file). The three old Flygon / Charizard / Dugtrio teams are deleted.
+To give him more teams later, drop more .txt files in that folder; he plays them in file-name order.
+
+WHERE THE HUMAN-GAME WEIGHT IS: Overnight evolution page, in the second row of boxes, "Games against people (and strong-player replays) count
+this many times" (default 50). On the command line: evolve --human-weight 50 (and counter-meta --human-weight).
+
+
+=====================================================================
+SERRAL AND "PRO_BIAS": BOTS THAT FOLLOW WHAT STRONG PLAYERS DO
+=====================================================================
+New bot: serral (BotSerral, avatar gentleman-gen2). It is Gary (plays the pool team with the best win rate so far, same brain and settings) plus
+pro_bias 1.0, so comparing Serral with Gary shows what following the pros is worth. It is in the default bot lists, and evolved variants are also
+made from it.
+
+pro_bias is a new setting of every ordinary bot (0 = off, which is what all the older bots have; Serral has 1.0). It is evolvable like the other
+numbers (0 to 1.5): variants of any bot mutate it up or down, and the ones that win keep it. It is not used by Noland / Palmer (cartridge) or
+Spenser / OfficerJohnny (scripts).
+
+What it does (ou_builder/mixgov.py "pro_nudge", data from ou_builder/promix.py):
+  - promix learns, for every Pokemon and health band, what strong PEOPLE chose to do (switch / attack / boost / recover / status / hazard ...):
+    from replays_pro and from the human side of your own games. Bot-versus-bot games are not used. Files: runs\pro_mix.json and runs\pro_mix.txt
+    (the table, to read).
+  - each turn the bot compares that with what it has done so far this game. Kinds of play the pros pick more than the bot has (say, switching or
+    Spikes) get a score lift; kinds it overuses (usually attacking) get a cut. Size: up to 0.45 x pro_bias.
+  - it still has to make sense: a play is lifted only if its OWN score is already positive and not far below the best attack, so a switch only
+    happens when the bot's own scoring found a better matchup (never a switch just to switch), and a bad play is never lifted. Nothing changes when
+    an attack knocks the foe out, when the pros' numbers for that Pokemon rest on fewer than 30 decisions, or when there is no pro data yet.
+  - a bot with pro_bias also considers a few more switches than before: it is threatened a little, the incoming Pokemon takes clearly less
+    damage and hits at least as well, and has at least half its health.
+When it is built: at the start of a live run (background), again every 2000 games, and when you press "Find patterns" on the replays page (that
+button now also updates the pro mix). Until runs\pro_mix.json exists pro_bias does nothing.
+
+Check it worked: action_mix.txt should show Serral switching / using status and hazards more than Gary; the [pro +0.xx] tag shows in a
+decision's reason when it changed the order.
+
+NOT VERIFIED: the strength constants (PRO_GAIN 1.0, PRO_MAX 0.45) are a first guess; it has not been played against a real server, so whether
+Serral wins more or less than Gary is unknown. Watch the benchmark table.
+
+
+=====================================================================
+SPENSER: PROTECT TURN AFTER TURN, AND FLYGON INTO SWAMPERT (from the Spenser vs Gary replay)
+=====================================================================
+What happened in that replay:
+  - Turns 38-45: Lanturn clicked Protect eight turns in a row against Swampert (half of them failed: "[still]") while sandstorm and Earthquake wore it
+    down. His own guide had nothing to say there (Gyarados, Flygon and Skarmory were gone), so the fallback layers decided, and fartgpt's book
+    (which mostly says "Protect" for Lanturn vs Swampert, from his turn-1 Protects) kept answering Protect with no memory that he had just used it.
+  - Turn 36: Gyarados (36%) went out to Flygon against a Swampert that had already shown Ice Beam (4x on Flygon): Flygon fainted at once. The guide's
+    "Gyarados cannot win here: Flygon or Skarmory" rule picked Flygon because it was the only one left.
+Fixes:
+  - No Protect / Detect right after a Protect / Detect, in every fallback layer (the book and the ordinary brain). All bots also mark a second
+    Protect in a row down (rules.py, -0.7), since it fails about half the time.
+  - Flygon is taken off Spenser's list of switch-ins against a foe that may carry Ice Beam unless the guide's own plan for that foe brings Flygon
+    (it does against Blissey, Tyranitar ...; it does not against Swampert), or the foe is confirmed to have no Ice move (four moves shown, none Ice).
+    This holds for his script and for the fallback layers. After a faint it only applies while another Pokemon is left to come in.
+NOT VERIFIED: tests use small hand-built positions, not the real server.
+
+
+=====================================================================
+WHY DOES ONE BOT PLAY FEWER GAMES?  (python -m ou_builder pace)
+=====================================================================
+Noland and Palmer share the same brain and settings, so a gap in games is almost always WAITING, not longer games.
+Run:   python -m ou_builder pace --hours 6
+It prints, per bot: games, share, games/hour, average turns, median and 90th-percentile seconds between finished games, win%, and
+the share of games against evolved bots. It is also rewritten into runs\pace.txt every 25 games of an evolution run.
+Read it: same 'turns' but a longer 'gap med' = the bot is waiting (for an opponent, for its turn to search, after a rejected team).
+More 'turns' and a proportionally longer gap = its games really are longer.
+
+
+=====================================================================
+NORMAN, NEW BOT NAMES, SLOP AND TIGERSUIT REMOVED
+=====================================================================
+* BotSlop and BotTigerSuit are gone (bots, team files, rule files, the two rule editors on the Playbook page).
+* BotNORMAN (avatar norman-gen3) is the neutral bot: every style number at its neutral value (no extra attack, status, switch or
+  Explosion lean, no pro_bias, no favourite Pokemon) and it always plays the established pool team (30+ games) whose win rate is
+  closest to 50%. Until a team is established it plays a random pool team. He is the default (and only) sparring partner now;
+  the benchmark box on the Overnight page says "blank = norman", and you can still type a comma list.
+* Norman is also a possible parent: newborn bots can grow from him like from greedy, stall, etc. (a child of Norman plays one
+  sticky pool team, it does not copy his 50% rule).
+* Newborn bots are now named after the bot they grew from plus a hex number: greedy00, greedy01 ... greedy0f, greedy10 ...
+  They log in as BotGreedy00, and their replay files, game log, results and saved bot entries all use that name (no more ev3x2).
+  A child of greedy00 is still a "greedy" bot, so it takes the next free greedy number. Retired numbers are never reused.
+  Each newborn still gets its own avatar at birth.
+* Old saved bots called ev3x2 keep working and still count as evolved bots.
+* Noland still plays a random team from the shared pool (nothing special-cased).
+
+
+=====================================================================
+NO TIE OFFERS WHILE ANY POKEMON HAS PP
+=====================================================================
+A bot now never sends /offertie while any of its own Pokemon that is still alive has a move with PP left (Struggle does not count).
+The old stalemate rules (120+ turns with no faint, or the Struggle lock) still decide WHEN to offer, but only once every living
+Pokemon of that bot is out of PP. Fainted Pokemon's leftover PP is ignored; a move whose PP the game does not report counts as
+"has PP", so a missing number never causes an early tie. Stall teams will therefore play on until PP actually runs out.
+Note: only OUR side is checked (a bot cannot see all of the foe's PP), and a tie still needs BOTH sides to offer, so two of our bots
+only tie once both are out of PP; a human opponent is never auto-accepted.
+
+
+=====================================================================
+ENDLESS STALL GAMES: BOTS NOW SWITCH OUT OF STRUGGLE AND OUT OF A DEAD-END MIRROR
+=====================================================================
+Seen in the BotNoland00 vs BotEvJuan replay: a Blissey mirror, no Pokemon ever fainted, both bots used up every PP of Blissey and then
+Struggled for ~30 turns (bleeding recoil, healing it back with Leftovers) while five healthy Pokemon sat on the bench. Three fixes, for every bot:
+1. Only Struggle left on the active Pokemon -> the bot switches to a bench Pokemon that still has a move with PP (the best matchup of those).
+   If nobody on the bench has PP either, it Struggles as before.
+2. Stall breaker (brain.stall_break): once 24 turns pass with no faint on either side, a bot may switch to a healthy Pokemon (50%+ HP, not
+   asleep) that hurts the foe clearly more than the active one and survives the foe's best hit. The chance starts at 20% a turn and rises to
+   80% over the next 30 quiet turns. Never on the turn right after another switch, so the "less and less likely to switch again" logic stays.
+   It also runs before Noland's cartridge logic and before Spenser / Johnny's scripts.
+3. Tie offers: the bot never offers a tie while a living Pokemon still has a move with PP; a Pokemon whose moves are not visible counts as
+   having PP. The "quiet turns" clock now keeps running while PP remains, so a tie can only come after real exhaustion.
+Unverified: all of this is tested on small fixtures only, not on a live Showdown ladder.
+
+
+=====================================================================
+EMERALD AI AND AROMATHERAPY / HEAL BELL (Noland, Palmer)
+=====================================================================
+The game's Expert script for Heal Bell / Aromatherapy is: score -5 unless the TARGET (the player's Pokemon) or someone in the target's party has a
+major status. It looks at the player's side, not at the AI's own team (a quirk of the original script), so a Noland-style bot only
+"wants" Aromatherapy when the OPPONENT has a status somewhere in its party, and then it is only neutral (0), never a bonus. Its own sleeping or
+frozen teammates do not make the cartridge AI pick it. (Noland's own logic still breaks ties between equal cartridge scores, and the other bots
+use their normal rules for cures.)
+Fix: our copy of the interpreter skipped the "status in party" check, so only a statused ACTIVE foe lifted the -5. It now also looks at the foe
+Pokemon we have seen on their bench. Foe Pokemon we have never seen are unknown to us, so they cannot count.
+
+
+=====================================================================
+NORMAN NOW PARENTS, NOLAND NO LONGER DOES
+=====================================================================
+* Bug: Norman was in the parent list but excluded from having children (he was lumped in with the team-rule bots Gary / Palmer). He is a parent now,
+  like greedy, stall, etc. His children (norman00, norman01 ...) play ONE fixed pool team; they do not copy his 50% rule.
+* Noland is off the parent list (botevo.BASES) and a bot whose family is not on the list has no children, so noland01..noland09 stop reproducing and
+  go away as they lose. They stay in the population until the normal culling retires them (or use the Cull button). Re-add him with --ev-bases.
+
+
+=====================================================================
+THE CLAUDE BOT (team + flowchart)
+=====================================================================
+* Persona "claude" (nick Claude, avatar scientist-gen3) plays examples/claude_team.txt (Gengar, Skarmory, Blissey, Tyranitar, Swampert, Zapdos)
+  and follows ou_builder/claudebot.py, written up in examples/claude_guide.txt. Added to the default agent lists (CLI --agents and the web UI).
+* HOW I TESTED IT: the live arena could NOT run here (no network, no Showdown, no poke-env). I used the offline simulator, 20 games per version
+  against 5 opponent teams (v5tar, Houdini, Spenser, ABR, Balance), reading the turn logs. Version results: 6W/7D/7L, 4W/3D/13L, then 9W/1D/10L.
+  The plain brain on the same team got 11W/4D/5L, so the flowchart does NOT beat the ordinary brain yet. The sim has only 28 species, shows both
+  sides' full sets, and lacks Substitute/Encore etc., so treat the numbers as rough. Real-arena behaviour is unverified.
+* Known weak spots: Houdini's offense, and a Snorlax lead. To compare it for real, run it in the arena next to greedy and read its replays.
+
+
+=====================================================================
+CLAUDE BOT: LESSONS FROM ITS REPLAYS (runs/replays/claude)
+=====================================================================
+What the 16 replays showed (all vs the evolved Blissey / Claydol / Dugtrio / Milotic / Skarmory / Tyranitar team): 12 wins, 1 loss, 3 ties.
+* All 3 ties were the same game: our Skarmory (Spikes / Roar / Protect / Toxic, no attack) left alone against a Rest Claydol. It Roared a foe
+  that had nothing to drag in (235 of its 323 Roars failed), burned its Toxic / Spikes PP, then both sides Struggled until turn 200+.
+* 174 turns the Claude bot returned "no decision", and the agent played a RANDOM move (Toxic into a sleeping Claydol, Spikes at 3 layers).
+* ~100 switches away from a foe that was asleep from its own Rest (the threat calc did not know it could not move). In 89239 we were up
+  5-0 and lost five Pokemon to a lone Claydol: Skarmory <-> Tyranitar switching while it slept (Tyranitar eating our own side's Spikes each
+  time), a 33% Gengar switched into Psychic, an 11% Swampert switched into Spikes and fainted on the way in.
+* The loss (89232): Gengar Taunted Blissey, then stayed to Wisp it (a special attacker) and trade 10% Thunderbolts for 22% Ice Beams;
+  Tyranitar clicked Pursuit (20%) into a Claydol that was Earthquaking it for 37% a turn instead of using Hidden Power Bug.
+
+What changed (ou_builder/claudebot.py, examples/claude_guide.txt has the full flowchart):
+* Team: Skarmory is now Spikes / Drill Peck / Protect / Toxic (Drill Peck replaces Roar). In the offline sim this kept the same score as the
+  Roar set (0.392); replacing Protect instead scored 0.338 and replacing Toxic 0.231, so those two stay.
+* Sleep turns: Gen 3 Rest sleeps exactly 2 turns. The bot remembers the foe's Rest and treats those turns as free: Spikes if they still pay,
+  else the best hit, else the hardest hitter comes in. No switching away from a sleeper, no status move into it. A sleeper with an unknown
+  counter counts as half a threat.
+* Switch-ins: our own Spikes are counted on the way in (answers, forced switches, the fallback brain, the stall breaker). Nothing that
+  Spikes, or Spikes + the foe's best hit, would KO is sent in. "About to be knocked out" only switches to a Pokemon that survives coming in;
+  otherwise it stays and hits (the sim showed one Swampert walking through the team while Tyranitar and Blissey swapped in and out).
+* The fallback brain plays under "never" rules (claudebot.sanitize): no Roar with nothing to drag in, no Spikes at 3 layers, no status into a
+  statused / immune foe, no Wisp on special attackers, no Protect twice. If it still finds nothing, claudebot.last_resort hits with
+  whatever does damage. The Claude bot no longer plays random moves.
+* Gengar hands the foe over once its Taunt / Wisp job is done and its hits do under 25% (Taunt Blissey, then Tyranitar).
+* Tyranitar uses Pursuit only when it finishes the foe, or the foe has a reason to run (Ghost / Psychic that cannot hurt it).
+* "Behind after passive turns -> press" no longer fires when the active Pokemon is about to be knocked out.
+* An outclassed Pokemon (hits for under 10%, takes 18%+) leaves for a surviving answer; a healthy, surviving answer that is clearly better
+  (+0.35) is also taken.
+
+HOW IT WAS CHECKED (still not on the live server; the arena could not run here):
+* NEW TOOL scripts/replay_probe.py: rebuilds every position of a saved replay and runs the bot's real decision code on it, printing
+  what it would play now vs what was played, and which rule chose it. It reproduced ~70% of the old bot's choices exactly (1542 of 2194); the rest
+  comes from random rules and approximations (PP, Taunt, trapping). Examples:
+      python scripts\replay_probe.py --replay "runs\replays\claude\BotClaude - battle-gen3ou-89232.html"
+      python scripts\replay_probe.py --replay "runs\replays\claude\BotClaude - battle-gen3ou-89239.html" --turns 90-110 --diff
+  Over all 16 replays (2155 decisions): random moves 174 -> 0, Roar into nothing 235 -> 0, Pursuit into a foe that was not leaving 26 -> 0,
+  switches away from a sleeping foe 102 -> 31.
+* Offline sim (ou_builder/sim.py, full dex, 40 games per pairing vs teams\ V5Tar stall, beerlover balance, Trapless offense, each played by
+  greedy and by stall = 240 games; no PP in the sim, so PP ties cannot happen there):
+      old code + old team   W 70  L 161 D  9   score 0.310
+      new code + old team   W 88  L 140 D 12   score 0.392
+      new code + new team   W 88  L 140 D 12   score 0.392   (vs V5Tar: 57 W / 12 L / 11 D; vs offense 19 W; vs balance 12 W)
+  The sim says the Claude team is still weak against offense and the beerlover balance team (it rarely meets those live, where every
+  opponent so far played the V5Tar-style stall team).
+* tests/test_claudebot.py: 13 tests, including one scenario per replay lesson above.
+To confirm for real: run the arena, then read the new runs\replays\claude games, or point replay_probe at them.
+
+
+=====================================================================
+CLAUDE BOT ROUND 2: 20 MORE REPLAYS, CALIBRATION, HP GRASS ZAPDOS
+=====================================================================
+Live results since round 1: the 13 games played with the round-1 code (90260 on) went 9 W / 4 L / 0 ties (the 16 games before it: 12 W / 1 L / 3 ties).
+Norman now plays the beerlover balance and the Trapless offense teams (the two the simulator flagged); 3 of the 4 losses were to him.
+
+What the losses showed, and what changed (details in examples/claude_guide.txt and the claudebot.py docstring):
+* 91193: a SPECIAL Swampert (Hydro Pump / Ice Beam) took Skarmory 100% -> 25% in three turns; the calc used the physical usage set and expected
+  ~15% a hit, so Skarmory kept "Protecting to tick Leftovers". -> Calibration: each foe hit is compared with the calc's guess; a foe that hits
+  harder gets its Attack / Sp. Atk scaled (max x1.6) for the rest of the battle, for the flowchart, the fallback brain and forced switches.
+  Physical / special is judged from the moves the foe has shown (Gengar had Wisped that special Swampert twice).
+* Nothing on the team hurt Swampert (Thunderbolt immune, HP Ice ~22%). -> Zapdos now runs Hidden Power GRASS (IVs 30 Atk / 30 SpA), 80-95% on
+  any Swampert and super effective on Tyranitar / Claydol / Milotic too.
+* 90392: an 85% Blissey was sent in to "cure" a Swampert that was only resting, into a Tyranitar that had shown Focus Punch (dead on entry).
+  -> The cure rule needs a Blissey that survives coming in, and skips our own 2-turn Rest sleep.
+  Before that: 23 turns of Blissey vs Blissey Seismic Toss while Tyranitar sat on the bench. -> Wall breaker: vs a foe that heals, when our best
+  hit is under 20%, the healthy teammate that hits it twice as hard (30%+) comes in.
+* 90841: a Toxiced Blissey Soft-Boiled at 10-30% five turns running and died to the poison. -> 3+ turns badly poisoned and under 50%: out.
+* Losing the exchange badly (it takes 30%+ a turn and twice what we deal): a smaller edge (+0.15 instead of +0.35) is enough to switch.
+
+Offline sim (40 games per pairing vs offense / balance / V5Tar stall, each played by greedy and by stall = 240 games per line):
+                              seed 11              seed 23
+   HP Ice Zapdos (round 1)    0.388 (89-143-8)     0.433 (99-131-10)
+   HP Grass Zapdos (now)      0.479 (111-121-8)    0.527 (122-109-9)
+   Giga Drain Gengar          0.442                -
+   both                       0.479                -
+The gain is all against offense and balance; against the V5Tar stall team the two Zapdos sets score the same.
+The round-2 logic changes alone scored the same as round 1 in the sim (0.429 vs 0.421): the sim shows both sides' full sets, so the
+calibration mostly matters live. Replay check over all 34 new-team-era positions (3763 decisions): 0 random moves, 0 failed Roars.
+
+NOTE: restart the arena after updating, so the bots load the new code (a running arena keeps the code it started with).
+
+
+=====================================================================
+SPENSER VERSION 2: LANTURN'S TEAM ON THE CLAUDE ENGINE
+=====================================================================
+* Spenser lost his last 61 live games (nearly all 6-0) to the evolved stall team. His guide's fixed plans were exploited (the Gengar/Skarmory
+  "Blissey loop" let one Blissey take out three Pokemon). The offline sim showed the same: 0.294 overall, 11 W / 48 L / 21 D vs that team.
+* Persona "spenser" now runs ou_builder/spenserbot.py: the Claude engine (claudebot.py, now generic - any team, a handler per species, and
+  every species without one still gets all the shared rules) plus Spenser's own handlers for Lanturn, Gyarados, Flygon and Skarmory, taken
+  from his guide. The guide-only bot is kept as persona "spenser_classic" (spenser.py, examples/spenser_team_classic.txt), not in the default
+  line-up. His learning hooks (spenser_learned.json records) still run for "spenser"; the fartgpt book is no longer consulted by v2.
+* Team (Lanturn kept, as required): Lanturn / Zapdos (HP Grass) / Gyarados / Blissey / Tyranitar / Skarmory (Spikes, Drill Peck, Protect, Toxic).
+  Sim (240 games per line, vs offense / balance / V5Tar stall, each played by greedy and stall):
+      spenser_classic           seed 11: 0.294   seed 23: 0.290
+      Spenser v2 (this)         seed 11: 0.610   seed 23: 0.617
+  (5 team variants were tried; the table is at the end of examples/spenser_guide.txt.) Weak spot: offense (~22 of 80 wins).
+* Shared engine changes that the Claude bot also gets: a foe sleeping through its Rest is now also a free turn to Dragon Dance / Calm Mind
+  and, with 2+ sleep turns left, for a much harder hitter to come in. Claude's sim score after it: 0.487 (was 0.479), so no harm.
+* Untested live. Restart the arena so the bots load the new code; read runs\replays\spenser afterwards (scripts\replay_probe.py
+  --persona spenser works on them too).
+
+=====================================================================
+SPENSER 2.1: A ROCK RESIST (two live losses: vs skarmorius, vs BotSerral)
+=====================================================================
+* A Dragon Dance Tyranitar lead swept all six: nothing resisted Rock Slide or was immune to Earthquake, and Lanturn's "Protect before the
+  switch" gave it the first Dance. Flygon (Earthquake / Toxic / Protect / Flamethrower) replaces Tyranitar in examples\spenser_team.txt.
+* Engine fixes (shared with Claude and the new OfficerJohnny):
+    - no scouting Protect before a switch against a foe that can boost (shown / likely boost move, or a usual booster as the early lead);
+    - abilities the battle shows are used: no Toxic into Immunity (Skarmory Toxiced Serral's Snorlax twice), no Thunder Wave into Limber...;
+    - no Protect into a boosted foe that takes no poison / burn damage (it just boosts again).
+* Sim (240 games):  offense / balance / stall wins of 80      seed 11   seed 23
+      v2 team (Tyranitar) + engine fixes  22 / 60 / 61       0.600     0.621
+      v2.1 team (Flygon)                  48 / 27 / 72       0.629     0.633
+  Claude after the engine fixes: 0.483 / 0.540 (was 0.487 / 0.527) - no harm.
+* scripts\replay_probe.py now also reads replays downloaded from the Showdown client (percent HP, "\/" escapes) and revealed abilities.
+
+=====================================================================
+BOTTHORTON: THE CARTRIDGE AI, OPTIMISED
+=====================================================================
+* New bot "thorton" (BotThorton, avatar "thorton"; in the default agent lists after Palmer). Plays the pool like Noland.
+* ou_builder/thorton.py. Every move still gets the Emerald cartridge's own score (the game's Basic / Strong / Expert scripts, exactly as
+  Noland), then a fourth "Thorton" script adds points on the same scale, and a switch layer runs first (the cartridge never switches):
+    T1 Hidden Power by its real type (the cartridge reads it as a 1-power Normal move)     T2 moves that cannot work: -20
+    T3 status timing (sleep, Toxic on walls, Thunder Wave on faster foes, Wisp on physical)  T4 setup when safe, never into a KO
+    T5 recovery when it outpaces the hit                                                     T6 Spikes (not into a spinner)
+    T7 Explosion only as a good trade                                                        T8 free turns while the foe sleeps on Rest
+    T9 Roar / Whirlwind / Haze a boosted foe at once, no Protect into it                    T10 Aromatherapy / Heal Bell when it matters
+    S1 a healthy Pokemon about to be KO'd -> a better answer that survives coming in;   S2 outclassed -> best surviving answer;
+    S3 the foe's attack is absorbed by a bench ability (Volt / Water Absorb, Flash Fire, Levitate);   S4 a clearly better healthy answer.
+    After a faint the best answer comes in (Spikes on entry, calibrated foe damage) instead of the next Pokemon in the party.
+* Sim (every pool team vs every pool team, 360 games per line):
+      vs greedy             seed 11   seed 23
+      noland                 0.308     0.317
+      thorton                0.400     0.393
+      thorton vs noland head to head: 0.572 (192 W / 140 L / 28 D)
+  Tried and dropped: a damage bonus on every attack (0.26 - it buried the cartridge's status / recovery logic), switching out of every
+  "about to be KO'd" spot (fed free hits: -0.07), Protect -3 when nothing ticks on the foe (no difference).
+* For experiments: THOFF=t1,...,s4 switches terms off; TH_S1HP / TH_S1M / TH_SWM change the switch thresholds.
+
+=====================================================================
+OVERNIGHT FORM REMEMBERS YOUR SETTINGS
+=====================================================================
+Pressing "Start overnight run" now saves every setting on the form (data\evolve_defaults.json); the next time the page opens, the form
+shows them. The "guest" team picks are for one run only and are not kept. A bot added to the project later starts ticked.
+
+=====================================================================
+VIABILITY LAB: ARE LESSER-USED POKEMON BETTER THAN THEIR USAGE SAYS?
+=====================================================================
+Page: "Viability lab" tab. Command: python -m ou_builder lab [plan|run|report|usage] --name NAME ...
+Needs the Showdown server running (like Practice games). Results: runs\lab\NAME\report.md (also on the Results tab).
+
+How a test works
+ 1. Modern meta = every team whose title has a year from --since on (default 2022: "[2025] ..."), from teams\, TeamDumps\*.txt,
+    data\teamdump.txt, examples\teamdump.txt and examples\lab\ (the Slop sample team from Fruhdazi's guide). Usage = share of team sides in
+    replays_pro (uploaded since then) that showed the Pokemon.
+ 2. Two separate groups of modern teams, each as varied as possible: HOSTS (proven teams the candidates are tried in) and the GAUNTLET
+    (who everyone plays). --host slop forces teams with "slop" in the name to be hosts.
+ 3. CANDIDATES: the ones you name (--candidates aggron,regirock) plus --auto N lesser-used ones (under --max-usage, default 3%, legal and
+    fully evolved, listed for a job in the compendium or seen on real teams). Set: data\lab_sets.txt (yours) > examples\lab\lab_sets.txt
+    (from guides, e.g. Slop's Sub / Endeavor / Taunt Aggron) > the most common set on real teams > the set library > usage stats.
+ 4. SLOT SWAP: in each host the candidate replaces the member whose job is most like its own (compendium roles, what its moves do, physical /
+    special, typing; never the team's only spiker or spinner unless the candidate also does it). In the Slop teams Aggron and Regirock take
+    Registeel's slot, the "fourth piece" the guide describes.
+ 5. GAMES: the original host (twice as many games) and every swapped host play every gauntlet team --games times, the same pilot bot
+    (--pilot, default norman) on both sides, --workers games at once. Every game is saved immediately: stop whenever you like and press
+    "Play the games and report" again later to continue.
+ 6. SCORE: for each candidate, the average over host x gauntlet pairs of (win rate WITH it - win rate of the original), with a standard error.
+    "as good as what it replaced" (within 1 se) already says it is under-used; "BETTER" needs 2 se.
+Size: hosts x (candidates + 2) x gauntlet x games. The defaults (6 hosts, 10 gauntlet, 4 games) are ~240 games per candidate, plus 480 for
+the original hosts. Use --hours to cap a session; the order of games is spread so a stopped run is still balanced.
+Read some replays of the best candidates (--replays) before believing a result: the bots pilot everything, so a Pokemon that needs careful
+play may be underrated, and one the bots happen to handle well overrated. --sim plays the offline simulator instead (a quick smoke test only:
+it has no Substitute, Taunt, screens or Baton Pass).
+Examples:
+  python -m ou_builder lab plan --name slop4th --candidates aggron,regirock,metagross --host slop --auto 0
+  python -m ou_builder lab --name slop4th --workers 4 --hours 8
+  python -m ou_builder lab usage --since 2024
+
+=====================================================================
+CHILD BOTS: RANDOM TEAMS AGAIN (with a box to switch back)
+=====================================================================
+Child bots born during an overnight run play a different pool team every game again, like their parents. To bring back "one team for
+life" (each new bot picks one pool team at birth and plays only that), tick "Child bots keep one team" on the Overnight page
+(command line: evolve --sticky-teams). The box is remembered with the other Overnight settings. Bots that already picked a team keep it
+on file, so ticking the box later puts them back on that team.
+
+=====================================================================
+SMOGON RS DEX SETS IN THE COMMON SPREADS, NEW POKEMON IN THE COMPENDIUM, MORE VARIED SETS
+=====================================================================
+* data\gen3ou_sets.txt (the Common Spreads) now also holds every Smogon RS dex set for OU, UU and RU (the dex files UUBL Pokemon under
+  those, so UUBL is included; Chansey and Kadabra have no RS sets there): 392 new sets, 98 Pokemon that had none before (161 Pokemon now).
+  Each is named after its Smogon set and tier, e.g. "Swords Dance + Baton Pass UU (Absol)". Where Smogon lists options in a slot
+  ("Shadow Ball / Substitute"), the first option is used. A set already in the file (same Pokemon, same four moves) is not added twice.
+  Source: the Smogon dex data as published by pkmn/smogon; the copy is examples\smogon_rs_sets.txt.
+* The 98 new Pokemon were added to the roles compendium (examples\ADV_OU_TEAMBUILDING_COMPENDIUM.txt) in every role their Smogon sets show:
+  Spikes, Rapid Spin, attackers / walls (from moves and EVs), Choice Band, setup moves, Baton Pass, status moves, status absorbers (typing /
+  ability / Refresh), phazing, Wish, Heal Bell, Taunt, item removal, screens, weather, trapping, Explosion, Endeavor, Rock resist, bulky
+  Water... OU-tier Pokemon go on the [OU] line, the rest on [Non-OU]. The file as it was is kept as
+  ADV_OU_TEAMBUILDING_COMPENDIUM_before_smogon_sets.txt.
+* python -m ou_builder smogon-sets          adds them again if missing (safe to run any time)
+  python -m ou_builder smogon-sets --download   refreshes the Smogon copy from the internet first
+  fetch-sets (re-downloading the Common Spreads) puts the Smogon sets back in afterwards.
+* Set variety: the team builders (make-teams, cover / counter-meta teams, Build a team, role suggestions, team mutations) used to give a
+  Pokemon the set that best matched ladder usage EVERY time. Now they still prefer sets that look like what people play, but choose among
+  them (a set whose match is clearly worse is rarer, not impossible), and a set that went into teams often recently is less likely next
+  time (runs\set_picks.json remembers how often each set was used). So the good sets take turns.
+
+=====================================================================
+SMOGON SET OPTIONS: THE BUILDER PICKS THE BEST ONES FOR THE TEAM
+=====================================================================
+* The Smogon sets in the Common Spreads now keep every option Smogon lists, written Smogon-style:
+      Swords Dance + Baton Pass UU (Absol) @ Leftovers / Salac Berry
+      Adamant / Jolly Nature
+      - Shadow Ball / Substitute
+      - Hidden Power [Fighting] / Taunt
+  (326 of the library's sets have options. EVs and abilities keep Smogon's first choice.)
+* A set with options always starts as its first option. When the team builder (make-teams, Build a team, cover / counter-meta teams,
+  team completion, mutations, viability-lab swaps) has the whole team, it settles each slot by trying every option:
+    - threat coverage of the whole team with that option (the same damage calcs the builder already scores teams with),
+    - plus a bonus when the option does a job nobody else on the team does (Spikes and Rapid Spin count most; also phazing, Heal Bell /
+      Aromatherapy, Wish, Toxic / paralysis / burn / sleep, Explosion, Taunt, screens, Baton Pass, Leech Seed, recovery),
+    - minus a little when two teammates already do that job, and a tiny tie-break toward Smogon's own order.
+  Items and natures need a clear coverage gain to replace the first option (the score sees Choice Band damage but not Leftovers).
+  Hidden Power IVs follow the chosen type. Team files only ever get one option per slot.
+* The compendium roles of the new Pokemon now count every option (e.g. Absol is also a Taunt user and a Berry sweeper).
+
+=====================================================================
+CHILD BOTS CAN INHERIT THE TEAM RULE; NO STATUS INTO A SHOWN IMMUNITY
+=====================================================================
+* New box on the Overnight page: "Child bots inherit their parent's team rule" (evolve --inherit-team-rule, remembered with the other
+  settings). Ticked, Norman's children play the pool team closest to a 50% win rate like Norman (and a Serral child seeded at the start
+  plays the best team like Serral); they then ignore "Child bots keep one team". Unticked (default), children play the pool like any bot.
+  (Gary and Palmer do not have children.)
+* A replay showed a Flygon using Toxic again and again on a Snorlax that had already shown Immunity. The ordinary brain only knew TYPE
+  immunities. Now every bot treats a status move as useless when the foe's shown ability blocks it: Immunity (poison), Limber
+  (paralysis), Insomnia / Vital Spirit (sleep), Water Veil / Flash Fire (burn), Magma Armor (freeze). The ability is read from the
+  Pokemon when poke-env records it, and otherwise straight from the battle log ("[from] ability: Immunity"). A Snorlax that has not shown
+  its ability yet may still be Thick Fat, so Toxic stays possible until then. The "behind and passive -> use status" rule also no longer
+  pushes a blocked status move.
+
+=====================================================================
+LOGIC FROM THE CUSTOM BOTS, NOW IN EVERY BOT (ou_builder\globalrules.py)
+=====================================================================
+Always on (facts of the game):
+  1. The foe's real hitting power: every hit is compared with the calculator's guess and the foe's attack is scaled to match (a special
+     Swampert, a Choice Band user), for the rest of the battle.
+  2. A foe asleep from its own Rest cannot move for two turns: no switching away from it, no status into it; a free turn is worth a boost
+     or a Spikes layer.
+  3. Our own Spikes on the way in cost the real amount (1/8, 1/6, 1/4; nothing for Flying / Levitate), and a Pokemon that would faint
+     coming in (Spikes, or Spikes plus the foe's best hit) is never switched in, also not after a faint.
+  4. When nothing scores, Thorton's move scoring picks the move (the Emerald cartridge's scripts plus Thorton's checks); only if that
+     finds nothing either does the bot hit with whatever does damage. Never a random move.
+  5. No scouting Protect against a likely setup lead.
+  6. Roar / Whirlwind / Haze a foe at +1 already; no Protect into a boosted foe that takes no poison / burn / weather damage.
+Style (inside the rules layer, followed persona.rules of the time, 85% by default):
+  7. Wall breaker: no progress against a healer -> the healthy teammate that hits it twice as hard is preferred.
+  8. A teammate whose ability absorbs the foe's last attack (Volt / Water Absorb, Flash Fire, Levitate) is preferred.
+  9. Natural Cure: badly poisoned for 3+ turns and under 50% -> switch out to cure it.
+ 10. When a miss would be fatal, the sure move beats an inaccurate one that does about the same.
+A foe's ability now only blocks a status move once the battle has SHOWN it (or the species has only one): a Snorlax that has not shown
+Immunity may still be Thick Fat.
+Offline sim (each pool team vs each, 360 games): the new bot vs the same bot without these: greedy 0.528 / 0.476 / 0.543, stall 0.483 /
+0.504 / 0.467, norman 0.526, gary 0.526 - about even, as expected: the simulator shows both sides the full sets and has no Rest
+counter to misread, which is where most of these help on the real server. A first version of 7 and 9 (switching at once) LOST 0.42 there,
+so they were made milder before going in.
+Testing switch: a persona's `off` setting turns single items off ("calib", "rest", "entry", "last", "protect", "phaze", "wall",
+"absorb", "natcure", "acc").
+
+=====================================================================
+FAVOURITE POKEMON NO LONGER PIN A BOT TO ONE TEAM
+=====================================================================
+Norman89 kept playing "Jolt Spikes Edit": it (and 9 of the 12 Norman children) favours Starmie, a trait passed down the family, and a
+bot with a favourite always picked a pool team carrying it - here the pool's only Starmie team. Now, when fewer than 4 pool teams carry
+the favourite, those teams get only their share (1 team: about 1 game in 4), and the other games go to the least-played teams.
+
+============================================================
+RESET THE LADDER AT EVERY RUN; TRUANT (SLAKING)
+============================================================
+Overnight form: "Reset the bots' ladder rows when the run starts". Ticked, Start first clears the bots' gen3ou ladder rows (your
+own rows stay), restarting the local Showdown server if it is up, then starts the run. Like the other boxes it is remembered as a
+default.
+
+Truant, all bots (global rules), following Showdown's gen 3 rule: a lead acts on turn 1, a Pokemon switched in by choice acts on
+the next turn, one sent in after a faint loafs first, then it alternates. The bot tracks this from the battle log.
+  Our Slaking, loafing turn: attacking is pointless, so it prefers switching to a teammate that takes the hit (and comes back in
+  to act next turn).
+  Foe Slaking (or a foe using Rest) loafing: a free turn -- set Spikes, set up, status it (not while it sleeps from Rest), heal; don't switch out or Protect for nothing.
+Offline test (Slaking team vs the pool): our-Slaking logic +1 to +4 points of win rate; the anti-Truant logic about even.
+
+============================================================
+REPLAY REVIEW 18 OCT: MOVES THAT CANNOT WORK, PROTECT CYCLES, RE-TAUNT
+============================================================
+24 replays from the overnight run (Norman's line) showed whole stretches of wasted turns. Every bot now has:
+
+Doomed moves (ou_builder/doomed.py). Before any engine decides, moves that fail or change nothing are removed from the choice:
+  heal at 95%+ HP, Rest at full HP, Wish while our Wish is still pending, Taunt into a Taunted foe, Leech Seed into a seeded / Grass foe,
+  Substitute at 25% HP or behind a Substitute, Baton Pass with nobody left, a 4th layer of Spikes, status into a foe that cannot get it,
+  Aromatherapy / Heal Bell with nobody statused, a weather move into the same weather, Roar with nothing to drag in, boosts at +6,
+  Sleep Talk while awake, status moves while Taunted, and attacks the foe is immune to (type immunity, or an ability it has SHOWN, such
+  as Volt Absorb; a guessed ability does not count).
+  If every move left is doomed (typically: out of PP on the useful moves), the bot switches to its best replacement.
+  Seen in the replays: Blissey Calm Mind at +6 for 15 turns, Soft-Boiled at 99-100% for 15 turns, Thunderbolt into a Volt Absorb Jolteon
+  for 30; "Wish [still] -fail" in four games; "Taunt [still] -fail" every other turn for 20 turns.
+
+Protect cycle. A foe that alternates Protect with another move (Protect, X, Protect, X) is expected to Protect on the turn after X:
+  attacks into it score lower, a boost / heal / Spikes / Wish scores higher (Snorlax hit a Swampert's Protect every other turn for 10 turns).
+
+Re-Taunt. A faster foe that has used Taunt re-Taunts the moment it runs out, so our status moves score lower against it (a Snorlax
+  clicked Curse into a Skarmory's fresh Taunt every other turn for 40 turns).
+
+persona.off names for testing: "doomed", "pcycle", "retaunt".
+
+============================================================
+WATCH REPLAYS FROM ACROSS THE ROOM
+============================================================
+Two buttons at the top of the page (always visible):
+  Watch latest replay     opens the newest saved bot game in a new tab and starts playing it.
+  Watch replays nonstop   the same, but when the game ends it waits a few seconds and loads the next NEW game (one the bots finished
+                          since), forever. Leave it running during an overnight run.
+The bar at the top of the replay tab shows which game it is, a "Keep watching" box (tick / untick to switch between the two modes
+without reopening) and "Next replay now" (skip to the newest game). If no newer game has finished yet it waits and checks every 5
+seconds. Pausing the replay is fine: the paused time does not count toward skipping ahead.
+The replay player itself (with its speed and music settings) is Pokemon Showdown's, so the computer needs to be online.
+While the replay tab is showing, it keeps the screen from turning off and the PC from sleeping (like a looping YouTube video; the bar
+says "Screen stays on").
+Every replay starts with the player set to Speed: Fast, Music: Off, Color scheme: Dark (the tab clicks those before pressing Play). Switch to another tab or minimise the window and that stops; come back and it starts again.
+
+============================================================
+ENDGAME SOLVER (ONE POKEMON LEFT EACH)
+============================================================
+When both sides are down to their last Pokemon, every bot works out the exact chance to win of each of its moves and plays the best
+one (ou_builder/endgame.py). The ordinary brain uses averages ("Rock Slide = 90% of its damage", no critical hits); the solver plays the
+position out as a tree: miss / four damage rolls / critical hit (Gen 3: a crit ignores the attacker's drops and the defender's boosts),
+flinch, secondary paralysis / burn / poison, full paralysis, speed order and ties, priority, recoil, drain, Explosion, boosts, recovery,
+Rest, Toxic / Thunder Wave / Will-O-Wisp, sand, Leftovers, poison and burn damage, and Choice Band lock. Each turn is solved as a
+simultaneous choice (the foe picks its best reply without seeing ours).
+Speed: it searches deeper until about 0.6 seconds have passed, and stops early when every line ends the game. It only runs in 1-vs-1
+endgames, so the rest of the game is as fast as before.
+It steps aside (the normal brain decides) if our Pokemon has a move it does not model (sleep moves, Substitute, Protect, Counter...),
+or if either Pokemon is asleep or frozen.
+Checked on QueenRainy vs Kaboom (smogtours-gen3ou-978758) turn 22, the position lew worked out by hand: Salamence vs a -1 Choice Band
+Aerodactyl locked into Double-Edge. Rock Slide 92.9%, Dragon Dance 92.8%, Dragon Dance -> Hidden Power Flying 90.3% (lew's 98.4% /
+98.4% / 94.1% assume the first Double-Edge does not crit; times 15/16 they match). Had Aerodactyl NOT been locked, its own Rock Slide
+(faster, 30% flinch, then a second Slide) would have dropped Salamence's chances to about 63%.
+persona.off name for testing: "endgame".
+
+============================================================
+VIABILITY RANKINGS (THE PLAYERS' VR)
+============================================================
+data/vr/ holds the ADV OU Viability Rankings voted by qualifying players, one CSV per round ("ADV Viability Rankings - R14.csv" = this
+year). To add a new round, drop its CSV in data/vr/ with the same name pattern; nothing else to do.
+How it is read: a blank cell means that voter did not rank the Pokemon at all. So every Pokemon gets a "relevance":
+  share of voters who ranked it x how high they ranked it (1.0 = everybody ranked it first).
+Ninetales at #39 from 1 voter of 50 is about 0.01; Donphan at #38 from 40 voters is 0.24. "Current" blends R14 x1, R13 x0.5, R12 x0.25.
+Report: Results tab, "Viability Rankings" (rebuilt automatically when the files change), or `python -m ou_builder vr`. It shows the
+current order with the rank in each of the last six rounds, who is rising and falling, and the fringe (ranked by at least a quarter of the
+voters but outside the top 20).
+Viability lab: the automatic candidates now come mostly from that fringe (Pokemon with a VR relevance of 0.6 or more are skipped: the
+players already rate them highly), and the lab report shows each candidate's VR rank next to the lab's verdict, so you can see at a glance
+where the bots agree or disagree with the players.
+
+Team builder: the 20 threats a team is built against are now chosen and weighted half from ladder usage (the Smogon stats file) and half
+from the VR relevance (core_builder.VR_WEIGHT = 0.5). The set barely moves (this month: Flygon in, Charizard out) but the weights do:
+Jirachi, Dugtrio and Claydol count about as much as Snorlax now, and Tyranitar's lead over the rest is smaller. Every builder uses it
+(Build a team, Make teams, the evolution's new teams, the lab).
+
+VIABILITY RANKINGS TAB
+The tab of the same name shows the rankings properly:
+  - the rank river: how the top 20 moved over the last ten rounds (hover a line to pick it out, click it to open that Pokemon);
+  - the biggest climb, the biggest drop, the most divided Pokemon and the newest arrival of the chosen round;
+  - a table you can sort by any column and filter by tier (S 1-5, A 6-15, B 16-30, C 31-45, D 46+), type, how many voters ranked it,
+    trend (rising / falling / new) and "builder threats only"; pick any round, or the current blend, and the round to compare with;
+  - per row: relevance bar, average rank on a heat scale (teal = top, sand = middle, coral = low), voters, change, a sparkline of
+    its rank over all 14 rounds, outlier share, ladder usage, its place in the team builder's threats, and how many pool teams use it;
+  - "Each voter's ranks" adds every voter's column as a heatmap, like the spreadsheet;
+  - click a Pokemon for its history chart, the spread of this round's votes, and every voter's rank (and who left it out).
+Your filters are remembered. The Pokemon icons are the Gen 3 party icons in ou_builder/web/sprites.zip (named by dex number; data/dexnum.json
+maps names to numbers), so they work offline. Only the animated sprite in the detail panel and the pixel font need the internet.
+
+POKEMON PAGES (click any Pokemon in the Viability Rankings tab)
+A full page per Pokemon, with its icon tiled faintly over the background. Sections:
+  Viability Rankings   its rank in every round, how this round's voters ranked it, every voter.
+  Sets                 moves, items, abilities (and spreads from Smogon; the bots' actual sets with their win rates).
+  Teammates            who it is seen with most.
+  Checks & counters    who beats it head to head: of the times it and that foe were both out and one left the field, how often it
+                       was the one that fainted (red) or switched / was dragged out (yellow). Smogon's own score for its source.
+  Teammates by win %   its win rate when each teammate was on the team too (not from Smogon: it publishes no win rates).
+  Worst matchups       its win rate when the foe brought each Pokemon, lowest first (not from Smogon either).
+Every section shows three columns, never mixed: Smogon monthly usage (the newest stats file in data/cache), Tournaments (the replays in
+replays_pro: what each Pokemon actually revealed, who won), and AI vs AI (runs/games.jsonl with the team files, plus the bots' saved
+replays for checks and counters). Click any Pokemon in a list to jump to its page. Esc or "All Pokemon" goes back.
+The first time, counting takes up to a minute (the page says so); the result is kept in runs/monstats.json and refreshed by itself in the
+background after every ~5 MB of new games, after a new stats file, or when replays are added to replays_pro.
+
+THEME
+The "Theme" button at the top switches auto (follow Windows) -> dark -> light. It is remembered.
+
+BASE STATS (Viability Rankings tab)
+Each Pokemon's page shows its base stats in the header, coloured red (low) -> yellow -> blue (high), with how far each one sits from an
+average. The button above them switches that average: the VR Pokemon (ranked by a quarter of the voters or more in the chosen round),
+the OU pool (the 178 non-Uber Pokemon with a base stat total of 420+, what the lab considers), or every OU-legal Pokemon (unevolved
+ones too).
+In the list, "Base stats" adds the six stats and the total as coloured columns (click a heading to sort), and the Stat filter keeps only
+Pokemon whose chosen stat is at least / at most N points from the chosen average (e.g. Spe at least +20 vs the VR average).
+
+LEARNABLE MOVES (Viability Rankings tab, a Pokemon's page)
+The "Learnable moves" tab lists every move it can learn in ADV with type, category, power, accuracy, PP and effect. First the moves it is
+known to use (share of its sets in the newest Smogon monthly stats, most used first), then the rest in the order Showdown's teambuilder
+shows them: usable moves A-Z, then "Usually useless moves". The Tournaments and AI columns show how often the move was seen in its games
+there. Type in the filter box to narrow by name, type, category or effect. Smeargle gets everything Sketch can copy.
+
+IN BATTLE (Viability Rankings tab, a Pokemon's page)
+Read from the battle logs, tournaments and the bots' replays side by side: how often it leads, how it does as the lead compared with
+when it is not (win rate, KOs, fainting, turns on the field, moves used), its turn-1 action and the opposing leads; how it comes in
+(chosen switch, after a KO, Baton Pass, dragged), which foes it switches in on and what it does next against each, which attacks it
+switches into, its first one and two actions after coming in, and when it leaves: to whom, and facing whom.
+The first time after this update the page recounts every replay once (up to a minute or two on a big folder).
+Also new: the jobs the ADV OU Teambuilding Compendium lists it for appear under its name, and the base stat bars run red -> yellow -> blue.
+
+POKEMON INFO (was "Viability Rankings")
+The tab is now called Pokemon Info. The VR trends graph is folded away; click its bar to open it (it remembers).
+Roles: click a role under a Pokemon's name for every Pokemon the ADV OU Teambuilding Compendium lists for that job (ranked ones first; the
+cards open each Pokemon, including unranked ones). In the list, tick "Roles" for a panel of role checkboxes (keep Pokemon with any / all
+of the checked roles; the arrow next to a role opens its page) and a Roles column.
+In battle stats: on a Pokemon's page, "Base / In battle" above the stats switches to its level-100 stats. The drop-down lists spreads from
+Smogon usage (share of its sets), data\gen3ou_sets.txt (set names), your teams folder and SampleTeams (how many sets use it, and where);
+pick one and the numbers and bars update. The right-hand column then shows the EVs, with + / - for the nature.
+
+SPEED TIERS (Pokemon Info tab, "Speed tiers" at the top right)
+Every ranked Pokemon (voted by at least the chosen share in the chosen round) on one ladder, fastest first. "Base Speed" uses base stats;
+"Common spreads" uses the level-100 Speed of each spread in Smogon's monthly stats, so a Pokemon appears once per common Speed
+investment (the chip shows the Speed EVs, + / - for the nature, and the share of its sets; lower "spreads used by at least" to see rarer
+ones). Boosts: +1 (Dragon Dance), +2 (Agility) or paralysis. Type a name in "Highlight a Pokemon" to find it. Click a chip for its page.
+
+POKEMON INFO ON YOUR PHONE
+python -m ou_builder phone (or double-click PHONE_EXPORT.bat) writes runs\pokemon_info.html: the Pokemon Info tab as one page with every
+number, icon and move baked in, laid out for a phone. It works offline and needs nothing else. It is a snapshot; run it again after more
+games (open a Pokemon page in the control page first so runs\monstats.json is up to date). Claude can also host it as a private page you
+open from your phone's browser.
+
+TOURNAMENT PLAYER FILTER (Pokemon Info, a Pokemon's page)
+"Tournament player" above the tabs: type or pick a player (the list shows how many replays each has) and the Tournaments column, the
+In battle tab and the tournament win rate count only that player's side of the replays: their sets, teammates, checks and counters,
+matchups, leads and habits with this Pokemon. The x button goes back to everyone. It remembers the player while you browse.
+The first time after this update the page recounts the replays once and keeps one line per game in runs\tour_games.jsonl for this.
+The phone copy (PHONE_EXPORT.bat) includes the players with the most games.
+
+REPLAY LAB: PLAYERS, LUCK, DECISION LEVELS, POKEMON ELO (Pokemon Info tab: "Pokemon Elo" and "Players")
+Reads every tournament replay once (a few minutes the first time, again when replays are added) -> runs\replaylab.json.
+Player ratings: data\elo\full_rankings.csv (the ADV OU Elo Project sheet, about a year old) is the starting point; every replay then
+updates the ratings in upload order ("Rating now"). Titles S / A / B / C are the Elo Project's Master / Elite / Advanced / Ace.
+Players: luck per game and its parts (crits, misses, secondary status, flinches, stat drops / raises, full paralysis, confusion), each as
+happened / expected from the move data (data\movefx.json), turns spent frozen and asleep, and decision levels: each choice compared with
+a small level-k model (level 0 = stay in and hit hard, level k = the best reply to the opponent's level k-1), with regret (how much better
+the best option was against what the opponent really did). Click a player for the breakdown and to filter the Pokemon pages to them.
+Pokemon Elo: plain Elo (each game a team-vs-team match, every Pokemon that came out counts the same, like team games rate players; fitted to all games at once), team Elo (the same, corrected for the players' ratings), duel Elo
+(every one-on-one where one side left), win rate above what the players' ratings predicted, and who uses it. Also on each Pokemon's page.
+For the coming level 1-4 bots it also writes runs\pro_turns.jsonl (every turn of every replay: the state, both choices, the level-k
+answers) and runs\pro_actions.json (with my A facing their B, what the pros did, weighted by rating).
+
+SHARING POKEMON INFO WITH FRIENDS
+Double-click SHARE_EXPORT.bat (or python -m ou_builder phone --public --out runs\pokemon_info_share.html). It writes one page with the
+Pokemon Info tab only and nothing from the bots: no AI vs AI column or win rates, no builder threats, no pool counts, no spreads from your
+teams folder. Smogon stats, the Viability Rankings, roles, speed tiers, learnable moves, the tournament replays (with the player filter for
+the busiest players), Pokemon Elo and Players are all in it. It is one file (about 10 MB) that opens offline in any browser, phone or PC.
+
+SMOGON STATS: THE LAST THREE MONTHS
+The Pokemon Info tab (and the phone / shared copies) now reads the last three published months of Smogon's gen3ou-1500 stats added
+together (data\cache\combined\...). The control page downloads missing months in the background when it starts; the exports do it too.
+The Smogon column says which months, e.g. "Jul-Sep 2026 (3 months)". The bots and the team builder still use the newest single month.
+
+THE "YOUR OWN REPLAYS" COPY (runs\pokemon_info_blank.html, made by SHARE_EXPORT.bat or python -m ou_builder phone --blank)
+Pokemon Info with no replays in it and nothing from the bots. Its Replays view (top right) adds replays to a database kept in that
+browser: by Showdown replay link, by a player's name (Showdown's replay search, their public ADV OU replays), by file (a replay's .html
+from its Download button, .json, or a database saved from another copy) or by pasting a battle log. Then it counts them with the same
+code as the PC app, in the browser (it downloads the Python engine, about 15 MB, the first time; needs the internet for that and for
+links). "Save the database" writes every replay to one .json to keep or give to a friend. If adding by link fails, the browser blocked the
+download: open the replay, press Download, and add the file. Open it as a file (not the hosted page, which cannot download anything).
+
+OLD REPLAYS (data\replay_cutoff.txt)
+data\replay_cutoff.txt holds a date (now 2025-10-01). Replays uploaded before it are ignored by the Pokemon Info stats (tournament
+numbers, In battle, player filter, Pokemon Elo, Players) and are not kept by fetch-replays. PRUNE_OLD_REPLAYS.bat (python -m ou_builder
+prune-replays) moves the old files out of replays_pro into replays_pro_before_<date>, so nothing else reads them either; nothing is
+deleted. Change or delete the date in the file to change or remove the cutoff (then put the files back if you want them counted again).

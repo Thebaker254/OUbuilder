@@ -1,0 +1,2 @@
+# Replays uploaded before this date (YYYY-MM-DD) are not used anywhere: stats, Elo, players, the bots, new downloads.
+2025-10-01

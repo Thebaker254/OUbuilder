@@ -1,0 +1,56 @@
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 252 Def / 8 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 200 HP / 252 SpD / 56 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Toxic
+- Rest
+- Substitute
+
+Porygon2 @ Leftovers
+Ability: Trace
+EVs: 252 HP / 200 Def / 56 SpD
+Bold Nature
+- Recover
+- Ice Beam
+- Thunderbolt
+- Thunder Wave
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 4 Def / 252 SpA
+Quiet Nature
+- Ice Beam
+- Thunderbolt
+- Explosion
+- Thunder Wave
+
+Magmar @ Leftovers
+Ability: Flame Body
+EVs: 64 Atk / 252 SpA / 192 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Flamethrower
+- Cross Chop
+- Thunder Punch
+- Hidden Power Grass
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion

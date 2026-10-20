@@ -1,0 +1,530 @@
+=== [gen3ou] [2025] SPL XVI W1 vs @Arctic (W) by @mielke ===
+
+Suicune @ Leftovers  
+Ability: Pressure  
+EVs: 252 HP / 96 SpA / 160 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Surf  
+- Calm Mind  
+- Substitute  
+- Roar  
+
+Magneton @ Magnet  
+Ability: Magnet Pull  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 2 Atk / 30 SpA / 30 Spe  
+- Thunderbolt  
+- Hidden Power [Fire]  
+- Thunder Wave  
+- Sunny Day  
+
+Celebi @ Leftovers  
+Ability: Natural Cure  
+EVs: 192 HP / 16 Def / 100 SpA / 200 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Leech Seed  
+- Calm Mind  
+- Giga Drain  
+- Psychic  
+
+Metagross @ Leftovers  
+Ability: Clear Body  
+EVs: 172 HP / 204 Atk / 16 Def / 116 Spe  
+Adamant Nature  
+- Meteor Mash  
+- Earthquake  
+- Agility  
+- Explosion  
+
+Charizard @ Leftovers  
+Ability: Blaze  
+EVs: 24 Atk / 232 SpA / 252 Spe  
+Naive Nature  
+- Fire Blast  
+- Dragon Claw  
+- Hidden Power [Grass]  
+- Focus Punch  
+
+Snorlax @ Leftovers  
+Ability: Immunity  
+EVs: 252 Atk / 120 Def / 136 SpD  
+Adamant Nature  
+- Double-Edge  
+- Earthquake  
+- Shadow Ball  
+- Curse
+
+=== [gen3ou] [2025] SPL XVI W2 vs @Sadlysius (W) by @mielke ===
+
+Tyranitar @ Leftovers  
+Ability: Sand Stream  
+EVs: 184 HP / 112 Atk / 32 Def / 180 Spe  
+Adamant Nature  
+- Rock Slide  
+- Earthquake  
+- Focus Punch  
+- Dragon Dance  
+
+Skarmory @ Leftovers  
+Ability: Keen Eye  
+EVs: 248 HP / 252 SpD / 8 Spe  
+Careful Nature  
+- Drill Peck  
+- Spikes  
+- Roar  
+- Counter  
+
+Starmie @ Leftovers  
+Ability: Natural Cure  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Hydro Pump  
+- Ice Beam  
+- Recover  
+- Rapid Spin  
+
+Jirachi @ Leftovers  
+Ability: Serene Grace  
+EVs: 80 Atk / 252 SpA / 176 Spe  
+Rash Nature  
+- Body Slam  
+- Fire Punch  
+- Hidden Power [Grass]  
+- Dynamic Punch  
+
+Flygon @ Leftovers  
+Ability: Levitate  
+EVs: 248 HP / 16 Atk / 188 Def / 16 SpA / 40 Spe  
+Lax Nature  
+- Earthquake  
+- Rock Slide  
+- Fire Blast  
+- Toxic  
+
+Blissey (F) @ Leftovers  
+Ability: Natural Cure  
+EVs: 252 Def / 252 SpA / 4 Spe  
+Modest Nature  
+IVs: 2 Atk / 30 SpA  
+- Flamethrower  
+- Hidden Power [Grass]  
+- Soft-Boiled  
+- Calm Mind
+
+=== [gen3ou] [2025] SPL XVI W3 vs @Fruhdazi (W) by @mielke ===
+
+Tyranitar @ Leftovers  
+Ability: Sand Stream  
+EVs: 252 HP / 252 SpA / 4 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Crunch  
+- Pursuit  
+- Fire Blast  
+- Roar  
+
+Jirachi @ Leftovers  
+Ability: Serene Grace  
+EVs: 248 HP / 224 Def / 36 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Fire Punch  
+- Toxic  
+- Wish  
+- Protect  
+
+Flygon @ Leftovers  
+Ability: Levitate  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Naive Nature  
+- Earthquake  
+- Rock Slide  
+- Hidden Power [Bug]  
+- Fire Blast  
+
+Blissey (F) @ Leftovers  
+Ability: Natural Cure  
+EVs: 204 HP / 252 Def / 4 SpD / 48 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Seismic Toss  
+- Soft-Boiled  
+- Thunder Wave  
+- Toxic  
+
+Celebi @ Leftovers  
+Ability: Natural Cure  
+EVs: 192 HP / 16 Def / 108 SpA / 192 Spe  
+Modest Nature  
+IVs: 2 Atk / 30 SpA / 30 Spe  
+- Psychic  
+- Giga Drain  
+- Hidden Power [Fire]  
+- Leech Seed  
+
+Forretress @ Leftovers  
+Ability: Sturdy  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Zap Cannon  
+- Spikes  
+- Rapid Spin  
+- Counter
+
+=== [gen3ou] [2025] SPL XVI W4 vs @Baddummy (L) by @mielke ===
+
+Metagross @ Choice Band  
+Ability: Clear Body  
+EVs: 112 HP / 208 Atk / 188 Spe  
+Adamant Nature  
+- Meteor Mash  
+- Earthquake  
+- Double-Edge  
+- Explosion  
+
+Snorlax @ Leftovers  
+Ability: Immunity  
+EVs: 252 Atk / 112 Def / 144 SpD  
+Adamant Nature  
+- Body Slam  
+- Shadow Ball  
+- Focus Punch  
+- Self-Destruct  
+
+Regice @ Leftovers  
+Ability: Clear Body  
+EVs: 252 HP / 4 Atk / 252 SpA  
+Quiet Nature  
+- Ice Beam  
+- Thunderbolt  
+- Explosion  
+- Thunder Wave  
+
+Suicune @ Leftovers  
+Ability: Pressure  
+EVs: 240 HP / 252 SpA / 16 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Surf  
+- Rest  
+- Ice Beam  
+
+Claydol @ Leftovers  
+Ability: Levitate  
+EVs: 252 Atk / 32 SpA / 76 SpD / 148 Spe  
+Adamant Nature  
+- Rapid Spin  
+- Earthquake  
+- Psychic  
+- Explosion  
+
+Salamence @ Leftovers  
+Ability: Intimidate  
+EVs: 116 HP / 252 Atk / 140 Spe  
+Adamant Nature  
+IVs: 30 SpA / 30 SpD / 30 Spe  
+- Dragon Dance  
+- Hidden Power [Flying]  
+- Earthquake  
+- Rock Slide
+
+=== [gen3ou] [2025] SPL XVI W5 vs @River (L) by @mielke ===
+
+Suicune @ Salac Berry  
+Ability: Pressure  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Hydro Pump  
+- Ice Beam  
+- Calm Mind  
+- Roar  
+
+monster carrot (Tyranitar) @ Leftovers  
+Ability: Sand Stream  
+EVs: 220 HP / 160 SpA / 124 SpD / 4 Spe  
+Modest Nature  
+IVs: 2 Atk / 30 SpA  
+- Crunch  
+- Pursuit  
+- Fire Blast  
+- Hidden Power [Grass]  
+
+Salamence @ Leftovers  
+Ability: Intimidate  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Lonely Nature  
+- Brick Break  
+- Rock Slide  
+- Fire Blast  
+- Hidden Power [Grass]  
+
+Breloom @ Leftovers  
+Ability: Effect Spore  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Focus Punch  
+- Sky Uppercut  
+- Mach Punch  
+- Spore  
+
+bad omen (Jirachi) @ Leftovers  
+Ability: Serene Grace  
+EVs: 252 HP / 40 Def / 28 SpA / 188 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Thunderbolt  
+- Ice Punch  
+- Substitute  
+- Calm Mind  
+
+Metagross @ Leftovers  
+Ability: Clear Body  
+EVs: 168 HP / 252 Atk / 88 Spe  
+Adamant Nature  
+- Meteor Mash  
+- Earthquake  
+- Rock Slide  
+- Agility
+
+=== [gen3ou] [2025] SPL XVI W6 vs @Endill (L) by @mielke ===
+
+Tyranitar @ Leftovers  
+Ability: Sand Stream  
+EVs: 248 HP / 252 Atk / 8 SpD  
+Adamant Nature  
+IVs: 30 SpD / 30 Spe  
+- Rock Slide  
+- Earthquake  
+- Hidden Power [Bug]  
+- Focus Punch  
+
+Skarmory @ Leftovers  
+Ability: Keen Eye  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+- Spikes  
+- Roar  
+- Protect  
+- Toxic  
+
+Blissey (F) @ Leftovers  
+Ability: Natural Cure  
+EVs: 252 Def / 116 SpA / 140 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Soft-Boiled  
+- Fire Blast  
+- Seismic Toss  
+- Toxic  
+
+Gengar @ Leftovers  
+Ability: Levitate  
+EVs: 164 HP / 168 SpD / 176 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Taunt  
+- Will-O-Wisp  
+- Thunderbolt  
+- Ice Punch  
+
+Zapdos @ Leftovers  
+Ability: Pressure  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 2 Atk / 30 SpA  
+- Thunderbolt  
+- Hidden Power [Grass]  
+- Toxic  
+- Protect  
+
+Swampert @ Leftovers  
+Ability: Torrent  
+EVs: 248 HP / 156 Def / 60 SpA / 44 SpD  
+Relaxed Nature  
+- Earthquake  
+- Ice Beam  
+- Protect  
+- Hydro Pump
+
+=== [gen3ou] [2025] SPL XVI W7 vs @McMeghan (L) by @mielke ===
+
+Swampert @ Salac Berry  
+Ability: Torrent  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Substitute  
+- Endeavor  
+- Hydro Pump  
+- Roar  
+
+Zapdos @ Leftovers  
+Ability: Pressure  
+EVs: 88 HP / 100 SpA / 140 SpD / 180 Spe  
+Modest Nature  
+IVs: 2 Atk / 30 SpA  
+- Thunderbolt  
+- Hidden Power [Grass]  
+- Protect  
+- Baton Pass  
+
+Celebi @ Leftovers  
+Ability: Natural Cure  
+EVs: 252 HP / 76 SpA / 180 Spe  
+Timid Nature  
+- Calm Mind  
+- Giga Drain  
+- Hidden Power [Fire]  
+- Baton Pass  
+
+Charizard @ Leftovers  
+Ability: Blaze  
+EVs: 4 HP / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 2 Atk / 30 SpA  
+- Beat Up  
+- Hidden Power [Grass]  
+- Fire Blast  
+- Dragon Claw  
+
+Suicune @ Leftovers  
+Ability: Pressure  
+EVs: 240 HP / 252 SpA / 16 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Surf  
+- Rest  
+- Ice Beam  
+
+Metagross @ Leftovers  
+Ability: Clear Body  
+EVs: 168 HP / 252 Atk / 88 Spe  
+Adamant Nature  
+- Agility  
+- Meteor Mash  
+- Earthquake  
+- Explosion
+
+=== [gen3ou] [2025] SPL XVI W8 vs @Mako (W) by @mielke ===
+
+Tyranitar @ Leftovers  
+Ability: Sand Stream  
+EVs: 252 HP / 252 Atk / 4 SpD  
+Adamant Nature  
+- Substitute  
+- Focus Punch  
+- Rock Slide  
+- Hidden Power [Bug]  
+
+Skarmory @ Leftovers  
+Ability: Keen Eye  
+EVs: 240 HP / 148 SpD / 120 Spe  
+Careful Nature  
+- Spikes  
+- Taunt  
+- Roar  
+- Drill Peck  
+
+Celebi @ Leftovers  
+Ability: Natural Cure  
+EVs: 248 HP / 224 SpA / 36 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Hidden Power [Fire]  
+- Giga Drain  
+- Recover  
+- Leech Seed  
+
+Moltres @ Leftovers  
+Ability: Pressure  
+EVs: 184 SpA / 84 SpD / 240 Spe  
+Modest Nature  
+IVs: 2 Atk / 30 SpA  
+- Flamethrower  
+- Hidden Power [Grass]  
+- Overheat  
+- Will-O-Wisp  
+
+Swampert @ Leftovers  
+Ability: Torrent  
+EVs: 248 HP / 76 Def / 164 SpA / 20 Spe  
+Quiet Nature  
+- Hydro Pump  
+- Ice Beam  
+- Earthquake  
+- Refresh  
+
+Aerodactyl @ Choice Band  
+Ability: Rock Head  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Rock Slide  
+- Double-Edge  
+- Earthquake  
+- Hidden Power [Bug]
+
+=== [gen3ou] [2025] SPL XVI W9 vs @48 (W) by @mielke ===
+
+Tyranitar @ Black Belt  
+Ability: Sand Stream  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Adamant Nature  
+- Rock Slide  
+- Focus Punch  
+- Brick Break  
+- Hidden Power [Bug]  
+
+Skarmory  
+Ability: Keen Eye  
+EVs: 252 HP / 252 SpD / 4 Spe  
+Careful Nature  
+IVs: 0 Atk  
+- Spikes  
+- Roar  
+- Protect  
+- Thief  
+
+Claydol @ Leftovers  
+Ability: Levitate  
+EVs: 252 HP / 112 Def / 136 SpD / 8 Spe  
+Sassy Nature  
+- Rapid Spin  
+- Hidden Power [Fire]  
+- Psychic  
+- Explosion  
+
+Milotic @ Leftovers  
+Ability: Marvel Scale  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Recover  
+- Refresh  
+- Toxic  
+- Surf  
+
+Blissey (F) @ Leftovers  
+Ability: Natural Cure  
+EVs: 252 Def / 248 SpA / 8 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Soft-Boiled  
+- Calm Mind  
+- Ice Beam  
+- Thunderbolt  
+
+Dugtrio @ Choice Band  
+Ability: Arena Trap  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Hidden Power [Bug]  
+- Aerial Ace  
+- Screech

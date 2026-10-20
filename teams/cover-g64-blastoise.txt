@@ -1,0 +1,55 @@
+Blastoise @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 148 Def / 68 SpA / 40 Spe
+Bold Nature
+- Surf
+- Ice Beam
+- Rapid Spin
+- Roar
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 144 HP / 152 Atk / 196 Def / 16 SpD
+Adamant Nature
+- Body Slam
+- Earthquake
+- Shadow Ball
+- Self-Destruct
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 240 HP / 16 Atk / 252 Spe
+Jolly Nature
+- Earthquake
+- Toxic
+- Protect
+- Substitute
+
+Slaking @ Choice Band
+Ability: Truant
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Double-Edge
+- Earthquake
+- Shadow Ball
+- Focus Punch
+
+Venusaur @ Leftovers
+Ability: Overgrow
+EVs: 8 HP / 192 SpA / 56 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Giga Drain
+- Leech Seed
+- Sleep Powder
+- Hidden Power Fire
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 248 HP / 140 Atk / 32 SpA / 88 Spe
+Naughty Nature
+IVs: 30 Def / 30 SpA
+- Meteor Mash
+- Earthquake
+- Explosion
+- Hidden Power Grass

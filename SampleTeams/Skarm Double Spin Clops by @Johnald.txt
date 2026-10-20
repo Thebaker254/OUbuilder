@@ -1,0 +1,58 @@
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 136 Def / 120 SpD
+Impish Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Protect
+- Counter
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 232 HP / 252 Def / 24 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Toxic
+- Soft-Boiled
+- Aromatherapy
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 28 Def / 200 SpD / 28 Spe
+Timid Nature
+IVs: 0 Atk
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 72 Def / 184 SpA
+Modest Nature
+IVs: 0 Atk
+- Ice Beam
+- Thunderbolt
+- Psych Up
+- Rest
+
+Donphan @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 220 Def / 32 SpD / 4 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Rest
+- Rapid Spin
+
+Dusclops @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 196 Def / 60 Spe
+Impish Nature
+- Will-O-Wisp
+- Shadow Ball
+- Imprison
+- Rest

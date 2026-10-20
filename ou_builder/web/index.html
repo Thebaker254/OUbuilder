@@ -1,0 +1,1575 @@
+<!doctype html>
+<html lang="en">
+<script>try{const t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OU Builder</title>
+
+<style>
+:root{--bg:#f6f7f9;--panel:#fff;--ink:#1b2430;--muted:#5d6b7c;--line:#d9dee5;--accent:#1f6feb;--accent-ink:#fff;--good:#1a7f37;--bad:#c62828;--warn:#9a6700;--log:#0f1720;--logink:#d6e2ee;--chip:#eef2f7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#10151c;--panel:#18202a;--ink:#e6edf5;--muted:#9aa8b8;--line:#2a3542;--accent:#4c8dff;--accent-ink:#06101f;--good:#4cc26b;--bad:#ff6b6b;--warn:#e3b341;--log:#0a0e13;--logink:#cfe0f1;--chip:#202a36}}
+:root[data-theme=dark]{--bg:#10151c;--panel:#18202a;--ink:#e6edf5;--muted:#9aa8b8;--line:#2a3542;--accent:#4c8dff;--accent-ink:#06101f;--good:#4cc26b;--bad:#ff6b6b;--warn:#e3b341;--log:#0a0e13;--logink:#cfe0f1;--chip:#202a36}
+:root{color-scheme:light}@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark}}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,-apple-system,Arial,sans-serif;padding-bottom:300px}
+header{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 18px}
+header h1{font-size:18px;margin:0 8px 0 0}
+.chip{display:inline-flex;align-items:center;gap:7px;background:var(--chip);border-radius:99px;padding:3px 12px;font-size:13px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--muted)}
+.dot.on{background:var(--good)}.dot.off{background:var(--bad)}.dot.busy{background:var(--warn)}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding:10px 18px 0;border-bottom:1px solid var(--line);background:var(--panel)}
+nav button{border:0;background:none;color:var(--muted);padding:9px 14px;font:inherit;cursor:pointer;border-bottom:3px solid transparent}
+nav button.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+main{max-width:1000px;margin:0 auto;padding:18px}
+section.tab{display:none}section.tab.on{display:block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:16px}
+.card h2{margin:0 0 4px;font-size:17px}.card h3{margin:14px 0 4px;font-size:15px}
+.sub{color:var(--muted);margin:0 0 12px;font-size:14px}
+label{display:block;font-weight:600;font-size:14px;margin:10px 0 3px}
+label small{font-weight:400;color:var(--muted)}
+input[type=text],input[type=number],select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:8px 10px}
+textarea{font-family:Consolas,Menlo,monospace;font-size:13px;min-height:150px}
+.row{display:flex;flex-wrap:wrap;gap:12px}.row>div{flex:1 1 150px;min-width:0}
+.btn{font:inherit;font-weight:600;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:9px 16px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--accent)}.btn.danger{background:transparent;color:var(--bad);border-color:var(--bad)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.checks label{font-weight:400;display:flex;gap:8px;align-items:flex-start;margin:0;background:var(--chip);border-radius:8px;padding:7px 10px}
+.checks label b{font-weight:600}.checks label span{color:var(--muted);font-size:12.5px;display:block}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:13px}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:var(--good)}.no{color:var(--bad)}.warn{color:var(--warn)}
+pre.view{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;white-space:pre-wrap;word-break:break-word;font:13px/1.45 Consolas,Menlo,monospace;max-height:420px;overflow:auto}
+.bar{height:8px;border-radius:4px;background:var(--chip);overflow:hidden;min-width:80px}.bar i{display:block;height:100%;background:var(--accent)}
+#logbox{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--log);color:var(--logink);border-top:2px solid var(--accent)}
+#logbox .hd{display:flex;gap:14px;align-items:center;padding:6px 14px;font-size:13px;flex-wrap:wrap}
+#logbox .hd b{color:#fff}#logbox select{width:auto;background:#1b2733;color:#fff;border-color:#334}
+#logbox .hd button{font:inherit;font-size:12.5px;padding:3px 10px;border-radius:6px;border:1px solid #567;background:none;color:#fff;cursor:pointer}
+#log{margin:0;height:200px;overflow:auto;padding:4px 14px 10px;font:12.5px/1.45 Consolas,Menlo,monospace;white-space:pre-wrap;word-break:break-word}
+#log.small{height:60px}
+#toast{position:fixed;top:70px;right:18px;z-index:9;max-width:420px;background:var(--bad);color:#fff;padding:10px 14px;border-radius:8px;display:none;box-shadow:0 4px 18px #0005}
+.hint{background:var(--chip);border-radius:8px;padding:8px 12px;font-size:13.5px;color:var(--muted);margin:10px 0}
+a{color:var(--accent)}
+@media (max-width:600px){header{padding:8px 12px}main{padding:12px}}
+/* ---------- VR tab ---------- */
+/* Power Clear, the Pokemon DS font, from the fonts installed on this PC (whichever of its names Windows registered) */
+@font-face{font-family:"PowerClear";src:local("Power Clear"),local("PowerClear"),local("Power Clear Regular"),local("Pokemon Power Clear"),local("PowerClear-Regular");}
+body.wide main{max-width:1480px}
+#t-vr{--heat1:#0e7c86;--heat2:#e9c46a;--heat3:#e76f51;--gold:#d4a017;--silver:#9aa7b4;--bronze:#b87333;--slate:#6b7a8f}
+.vr-px{font-family:"PowerClear","Segoe UI",system-ui,sans-serif;letter-spacing:.02em}
+.vr-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 24px;margin:2px 0 10px}
+.vr-head h2{font-size:30px;margin:0;font-weight:600}
+.vr-head .sub{margin:0}
+.vr-river{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 6px 4px;margin-bottom:14px;position:relative;overflow:hidden}
+.vr-river svg{display:block;width:100%;height:auto}
+.vr-river .ln{fill:none;stroke-width:2.6;opacity:.55;transition:opacity .15s,stroke-width .15s}
+.vr-river g.mon:hover .ln,.vr-river g.mon.hl .ln{opacity:1;stroke-width:4.5}
+.vr-river.dim g.mon:not(.hl) .ln{opacity:.12}
+.vr-river text{fill:var(--muted);font-size:11px}
+.vr-river .nm{fill:var(--ink);font-size:12px;font-weight:600}
+.vr-river .rk{font-family:"PowerClear","Segoe UI",system-ui,sans-serif;font-size:13px;fill:var(--ink)}
+.vr-fold-btn{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:4px 12px;cursor:pointer}
+.vr-bar-sum{display:none;color:var(--muted);font-size:13px}
+.vr-bar.min>*:not(.vr-fold-btn):not(.vr-bar-sum){display:none}.vr-bar.min .vr-bar-sum{display:inline}
+.vr-bar.min~#vrTypes,.vr-bar.min~#vrRolesBox{display:none !important}
+.vr-facts-wrap{margin:14px 0}.vr-facts-hd{display:flex;align-items:center;gap:8px;margin-bottom:8px}.vr-facts-hd b{font-size:15px}
+.vr-facts-hd span{color:var(--muted);font-size:12.5px;flex:1}
+.vr-facts-hd button{font:inherit;font-size:18px;line-height:1;width:30px;height:30px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:50%;cursor:pointer}
+.vr-facts{transition:opacity .35s}.vr-facts.fade{opacity:0}
+.vr-fact.new{border-left-color:#8e5bd8}.vr-fact.stat{border-left-color:#3b82f6}.vr-fact.you{border-left-color:#d4a017}
+@media (prefers-reduced-motion:reduce){.vr-facts{transition:none}}
+.vr-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:14px}
+.vr-fact{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--slate);border-radius:10px;padding:9px 12px;display:flex;gap:10px;align-items:center;cursor:pointer}
+.vr-fact img{width:64px;height:64px;image-rendering:pixelated;margin:-10px -4px}
+.vr-fact b{display:block;font-size:15px}.vr-fact span{color:var(--muted);font-size:12.5px}
+.vr-fact.up{border-left-color:#2a9d8f}.vr-fact.down{border-left-color:var(--heat3)}.vr-fact.split{border-left-color:var(--gold)}
+.vr-bar{position:sticky;top:52px;z-index:4;background:var(--bg);padding:8px 0 10px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.vr-bar select,.vr-bar input[type=text]{width:auto;padding:6px 9px}
+.vr-bar input[type=text]{min-width:180px}
+.vr-bar label{display:inline-flex;gap:6px;align-items:center;margin:0;font-weight:400;font-size:13.5px}
+.vr-chips{display:flex;flex-wrap:wrap;gap:5px}
+.vr-chip{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:3px 11px;font:inherit;font-size:12.5px;cursor:pointer}
+.vr-chip.on{border-color:transparent;color:#fff}
+.vr-tier{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;font-family:"PowerClear","Segoe UI",system-ui,sans-serif;font-size:13px;color:#1b1b1b;font-weight:700}
+/* tiers: S diamond (blue, white trim), A gold, B silver, C bronze, D wood / cardboard */
+.t-S{background:linear-gradient(135deg,#e8f6ff 0%,#7cc8ff 22%,#1e6fe0 48%,#9fdcff 62%,#2a5fd0 80%,#cfeeff 100%);color:#fff;border:1.5px solid #fff;box-shadow:0 0 0 1px #4f9bff,0 0 6px #7cc8ffaa;text-shadow:0 1px 1px #0b2f6b}
+.t-A{background:linear-gradient(135deg,#fff3b0 0%,#f2c94c 30%,#c8961e 60%,#ffe48a 100%);color:#4a3200;border:1px solid #b8860b}
+.t-B{background:linear-gradient(135deg,#ffffff 0%,#d9dfe6 35%,#a7b1bc 65%,#eef2f6 100%);color:#2b333c;border:1px solid #8a96a3}
+.t-C{background:linear-gradient(135deg,#f3c79a 0%,#cd8a4c 35%,#9a5a2a 70%,#e0a876 100%);color:#2e1605;border:1px solid #7a4520}
+.t-D{background:repeating-linear-gradient(100deg,#c9a46e 0 3px,#bf9962 3px 5px,#cfab77 5px 9px);color:#4b3218;border:1px solid #9c7a4a}
+.vr-wrap{overflow:auto;max-height:calc(100vh - 150px);border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table.vr{font-size:13.5px;min-width:980px}
+table.vr th{position:sticky;top:0;background:var(--panel);cursor:pointer;user-select:none;white-space:nowrap;z-index:1}
+table.vr th.s::after{content:" ▾";color:var(--accent)}table.vr th.s.asc::after{content:" ▴"}
+table.vr td{padding:4px 9px;vertical-align:middle;white-space:nowrap}
+table.vr tbody tr{cursor:pointer}table.vr tbody tr:hover td{background:var(--chip)}
+table.vr tr.sel td{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.vr-mon{display:flex;align-items:center;gap:8px}
+.vr-mon img{width:32px;height:32px;image-rendering:pixelated}
+.vr-mon b{font-weight:600}
+.vr-type{display:inline-block;font-size:10.5px;font-weight:700;color:#fff;border-radius:4px;padding:0 5px;margin-right:3px;text-shadow:0 1px 0 #0004}
+.vr-rank{font-family:"PowerClear","Segoe UI",system-ui,sans-serif;font-size:20px;text-align:right}
+.vr-heat{border-radius:6px;text-align:center;font-variant-numeric:tabular-nums;font-weight:600;padding:2px 7px;display:inline-block;min-width:46px}
+.vr-rel{display:flex;align-items:center;gap:7px}.vr-rel .track{width:90px;height:9px;border-radius:5px;background:var(--chip);overflow:hidden}
+.vr-rel .track i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--heat3),var(--heat2),var(--heat1))}
+.vr-votes{display:flex;gap:2px;align-items:flex-end;height:16px}
+.vr-up{color:#2a9d8f;font-weight:700}.vr-dn{color:var(--heat3);font-weight:700}.vr-new{color:var(--gold);font-weight:700}
+td.vcell{padding:2px 1px;text-align:center;font-size:11.5px;min-width:26px;font-variant-numeric:tabular-nums}
+th.vcol{writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;padding:6px 2px;font-weight:600;height:118px}
+.vr-badge{font-size:11px;border-radius:5px;padding:1px 6px;background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);font-weight:700}
+.vr-voters{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:4px;font-size:12.5px}
+.vr-voters div{display:flex;justify-content:space-between;gap:6px;border-radius:5px;padding:2px 7px}
+.vr-empty{padding:40px;text-align:center;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){#vrDrawer,.vr-river .ln,#monBg{transition:none}}
+
+/* base stats */
+.vr-view{margin-left:auto}.seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;border:0;background:var(--panel);color:var(--muted);padding:5px 14px;cursor:pointer}.seg button.on{background:var(--accent);color:var(--accent-ink);font-weight:600}
+.spd{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 12px}
+.spd-row{display:grid;grid-template-columns:54px minmax(120px,30%) minmax(0,1fr);gap:10px;align-items:center;padding:3px 0;border-bottom:1px solid var(--line)}
+.spd-row:last-child{border-bottom:0}
+.spd-row .v{font-family:"PowerClear","Segoe UI",system-ui,sans-serif;font-size:20px;text-align:right;font-variant-numeric:tabular-nums}
+.spd-row .bar{height:12px;border-radius:6px;background:var(--chip);overflow:hidden}.spd-row .bar i{display:block;height:100%;border-radius:6px;box-shadow:inset 0 0 0 1px #0002}
+.spd-row .mons{display:flex;flex-wrap:wrap;gap:4px}
+.spd-mon{display:inline-flex;align-items:center;gap:3px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:0 9px 0 2px;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.spd-mon:hover{border-color:var(--accent)}.spd-mon img{width:32px;height:32px;image-rendering:pixelated;margin:-3px 0}
+.spd-mon small{color:var(--muted)}.spd-mon.hl{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}.spd-mon.hl small{color:inherit}
+.spd-mon.dim{opacity:.35}
+.lvbar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--chip);min-width:120px}.lvbar i{display:block;height:100%}
+.pl-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px}
+.pl-card .hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:8px}.pl-card .hd b{font-size:18px}.pl-card .hd span{color:var(--muted);font-size:13px;flex:1}
+.pl-card .hd button{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:3px 10px;cursor:pointer}
+.pl-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}.pl-grid h4{margin:2px 0 6px}
+@media (max-width:760px){.pl-grid{grid-template-columns:1fr}}
+.public .priv{display:none!important}
+:root:not(.blank) .blank-only{display:none!important}
+.rp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-bottom:10px}
+.rp-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}.rp-card h3{margin:0 0 4px;font-size:15px}
+.rp-card textarea,.rp-card input[type=text]{width:100%;font:inherit;font-size:13.5px;padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);box-sizing:border-box}
+.rp-card .row{display:flex;gap:8px;align-items:center}.rp-card .btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rp-status{font-weight:600;min-height:1.2em}.rp-log{font-size:12.5px;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:10px;max-height:180px;overflow:auto}
+.rp-x{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer;padding:0 7px}
+.vr-fold{margin-bottom:14px}.vr-fold>summary{cursor:pointer;font-weight:600;font-size:14px;padding:8px 12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;list-style:none}
+.vr-fold>summary::before{content:"▸ ";color:var(--muted)}.vr-fold[open]>summary::before{content:"▾ "}.vr-fold>summary span{color:var(--muted);font-weight:400;font-size:12.5px;margin-left:6px}
+.vr-fold[open]>summary{margin-bottom:8px}
+.vr-roles{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:13px}
+.vr-roles .grp{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:3px 0}.vr-roles .grp b{min-width:120px;font-size:12px;color:var(--muted)}
+.vr-roles label{display:inline-flex;gap:4px;align-items:center;white-space:nowrap;cursor:pointer}
+.vr-roles .top select{width:auto;flex:0 0 auto;padding:1px 6px}.vr-roles .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:6px}.vr-roles .top button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:1px 10px;cursor:pointer}
+td .rl{display:inline-block;font-size:11px;border:1px solid;border-radius:99px;padding:0 6px;margin:1px 2px 1px 0;white-space:nowrap}
+.mv-roles span{cursor:pointer}.mv-roles span:hover{background:var(--chip)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.rv-card{display:flex;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 10px;cursor:pointer}
+.rv-card:hover{border-color:var(--accent)}.rv-card img{width:48px;height:48px;image-rendering:pixelated}.rv-card .meta{font-size:12px;color:var(--muted)}
+.rv-card .nm{font-weight:600}.rv-card.non{opacity:.75}
+.mv-base .seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}.mv-base .seg button{border:0;border-radius:0;padding:1px 9px}
+.mv-base .seg button.on{background:var(--accent);color:var(--accent-ink)}
+.mv-base select{font:inherit;font-size:11.5px;max-width:100%;width:100%;margin:2px 0 4px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 4px}
+.mv-base{flex:1 1 300px;max-width:430px;min-width:260px}
+.mv-base .hd{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-bottom:2px}
+.mv-base .hd button{font:inherit;font-size:11.5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:1px 9px;cursor:pointer}
+.mv-big{font-size:13px;color:var(--muted)}.mv-big b{font-size:22px;color:var(--ink);margin-right:4px}
+.mv-split{border-collapse:collapse;font-size:13px;margin:8px 0 4px;width:100%}.mv-split th,.mv-split td{padding:3px 8px;border-bottom:1px solid var(--line);text-align:right}
+.mv-split th:first-child,.mv-split td:first-child{text-align:left;color:var(--muted)}.mv-split td.good{font-weight:700;color:#3b82f6}.mv-split small{color:var(--muted);font-weight:400}
+.mv-row.two{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 40px minmax(0,1fr) 40px}
+.mv-row.mon.on{grid-template-columns:28px minmax(0,1fr) minmax(0,.8fr) 64px;row-gap:0}.mv-row.mon.on .then{grid-column:2 / -1;font-size:11.5px;color:var(--muted);margin:-2px 0 3px}
+.mv-row.mon.on .then b{color:var(--ink);font-weight:600}
+.mv-roles{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px;max-width:340px}
+.mv-roles span{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;border:1px solid;border-radius:99px;padding:1px 8px;background:var(--panel);white-space:nowrap}
+.mv-roles i{width:7px;height:7px;border-radius:50%}.mv-roles small{color:var(--muted)}
+.bs-row{display:grid;grid-template-columns:30px 30px minmax(0,1fr) 46px;align-items:center;gap:7px;font-size:12.5px;line-height:1.35}
+.bs-row .k{color:var(--muted);font-weight:600}.bs-row .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.bs-row .t{height:9px;border-radius:5px;background:var(--chip);overflow:hidden}.bs-row .t i{display:block;height:100%;border-radius:5px;box-shadow:inset 0 0 0 1px #0002}
+.bs-row .d{text-align:right;font-variant-numeric:tabular-nums;font-size:11.5px;font-weight:700}
+.bs-row.tot{margin-top:2px;border-top:1px solid var(--line);padding-top:2px}
+td.bs{text-align:center;font-variant-numeric:tabular-nums;font-weight:700;font-size:12.5px;padding:2px 4px}
+td.bs span{display:inline-block;min-width:34px;border-radius:5px;padding:1px 4px}
+/* ---------- Pokemon view ---------- */
+#monBg{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .35s;background-repeat:repeat;image-rendering:pixelated}
+#monBg.on{opacity:.5}
+.arena{position:relative;width:280px;height:176px;flex:0 0 auto}
+.arena .pad{position:absolute;border-radius:50%;background:#0000001f;box-shadow:inset 0 -3px 0 #00000014}
+.arena .pad.f{right:16px;top:82px;width:108px;height:24px}.arena .pad.b{left:6px;bottom:4px;width:132px;height:28px}
+.arena img{position:absolute;image-rendering:pixelated;transition:transform .18s ease-out,opacity .3s,filter .1s}
+.arena .foe{width:96px;height:96px;right:22px;top:4px}.arena .me{width:128px;height:128px;left:8px;bottom:0}
+.arena .hp{position:absolute;width:86px;font:700 9px/1 system-ui,sans-serif;color:#1b2430;background:#f8f8e8ee;border:2px solid #4a5a50;border-radius:6px;padding:3px 5px}
+.arena .hp.f{left:8px;top:10px}.arena .hp.b{right:8px;bottom:40px}
+.arena .hp i{display:block;height:5px;margin-top:3px;border-radius:3px;background:#3c3;transition:width .5s}
+.arena .msg{position:absolute;left:4px;right:4px;bottom:4px;height:0;overflow:hidden;font:600 11px/1.25 system-ui,sans-serif;color:#fff;
+  background:#28384ce6;border:2px solid #d4a017;border-radius:6px;padding:0 7px;transition:height .15s}
+.arena .msg.on{height:30px;padding:3px 7px}
+.arena .fx{position:absolute;width:26px;height:26px;border-radius:50%;pointer-events:none;opacity:0}
+.arena .flash{animation:arenaFlash .45s steps(2) 2}
+@keyframes arenaFlash{50%{opacity:.15}}
+.arena .shake{animation:arenaShake .35s}
+@keyframes arenaShake{25%{translate:-5px 0}75%{translate:5px 0}}
+.arena .faint{transform:translateY(60px)!important;opacity:0}
+.arena .bob{animation:arenaBob 1.6s ease-in-out infinite}
+@keyframes arenaBob{50%{translate:0 -3px}}
+@media (prefers-reduced-motion:reduce){.arena *{animation:none!important;transition:none!important}}
+.mv-top{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.mv-top .back{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}
+.mv-top .icon{width:96px;height:96px;image-rendering:pixelated}
+.mv-top h2{margin:0;font-size:34px;font-weight:600}
+.mv-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-left:auto;width:270px}
+.mv-stat{background:var(--chip);border-radius:10px;padding:6px 9px;min-width:0}.mv-stat span{font-size:11.5px;line-height:1.3;display:block}
+.mv-stat b{display:block;font-size:19px;font-family:"PowerClear","Segoe UI",system-ui,sans-serif}.mv-stat span{font-size:12px;color:var(--muted)}
+.mv-player{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 10px;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:7px 12px;width:fit-content;max-width:100%}
+.mv-player label{font-weight:600}.mv-player input{font:inherit;font-size:13.5px;padding:5px 9px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);width:200px}
+.mv-player button{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:3px 10px;cursor:pointer}
+.mv-player span{color:var(--muted)}
+.mv-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.mv-tabs button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:99px;padding:6px 15px;cursor:pointer}
+.mv-tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+.mv-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:1100px){.mv-cols{grid-template-columns:1fr}}
+.mv-learn{width:100%;border-collapse:collapse;font-size:13.5px}
+.mv-learn th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:4px 6px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel)}
+.mv-learn td{padding:4px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.mv-learn td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mv-learn td.mn{font-weight:600;white-space:nowrap}
+.mv-learn td.ds{color:var(--muted);font-size:12.5px;max-width:520px}
+.mv-learn tr.grp td{background:var(--bg);font-weight:700;font-size:13px;color:var(--ink);padding:8px 6px 5px}
+.mv-learn tr.useless td{opacity:.62}
+.mv-learn .cat{display:inline-block;font-size:10.5px;font-weight:700;border-radius:4px;padding:0 5px;color:#fff}
+.mv-learn .use{display:flex;align-items:center;gap:6px;justify-content:flex-end}
+.mv-learn .use i{display:inline-block;height:7px;border-radius:4px;background:var(--accent)}
+.mv-lsearch{font:inherit;font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:260px;margin:0 0 8px}
+.mv-col{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.mv-col>h3{margin:0;font-size:15px;display:flex;align-items:center;gap:8px}
+.mv-col>h3 i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.mv-col>.src{color:var(--muted);font-size:12px;margin:2px 0 10px}
+.mv-col h4{margin:12px 0 4px;font-size:13px;color:var(--muted);font-weight:600}
+.mv-none{color:var(--muted);font-size:13px;padding:14px 4px;font-style:italic}
+.mv-row{display:grid;grid-template-columns:minmax(0,1fr) 110px 74px;align-items:center;gap:8px;padding:2px 0;font-size:13.5px}
+.mv-row.mon{grid-template-columns:28px minmax(0,1fr) 90px 82px;cursor:pointer;border-radius:6px}
+.mv-row.mon:hover{background:var(--chip)}
+.mv-row img{width:32px;height:32px;image-rendering:pixelated;margin:-4px -2px}
+.mv-row .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mv-row .n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:12.5px}
+.mv-bar{height:10px;border-radius:5px;background:var(--chip);overflow:hidden}.mv-bar i{display:block;height:100%;border-radius:5px}
+.mv-set{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;font:12.5px/1.45 Consolas,Menlo,monospace;white-space:pre-wrap}
+.mv-set .meta{font-family:"Segoe UI",system-ui,sans-serif;font-size:12px;color:var(--muted);margin-bottom:4px;display:flex;justify-content:space-between}
+.mv-note{color:var(--muted);font-size:12.5px;margin:10px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 10px;display:inline-block}
+.mv-wr{font-weight:700;border-radius:5px;padding:0 6px;font-variant-numeric:tabular-nums}
+
+
+</style>
+</head>
+<body>
+<div id="staleBar" style="display:none;background:#b3261e;color:#fff;padding:10px 16px;font-weight:600">The program files changed after this page started (new bots or fixes). Close the black UI window and start START_UI.bat again, then refresh this page.</div>
+<header>
+  <h1>OU Builder</h1>
+  <span class="chip"><span class="dot" id="dServer"></span><span id="tServer">Server: checking...</span></span>
+  <span class="chip"><span class="dot" id="dJob"></span><span id="tJob">Nothing running</span></span>
+  <button class="btn danger" id="stopTop" onclick="stopJob()" style="display:none;padding:4px 12px">Stop</button>
+  <span style="flex:1"></span>
+  <button class="btn alt" id="themeBtn" onclick="cycleTheme()" style="padding:4px 12px" title="Light, dark, or follow the computer's setting"></button>
+  <button class="btn alt" onclick="window.open('/watch?mode=once','_blank')" style="padding:4px 12px" title="Opens the newest saved replay in a new tab and plays it">Watch latest replay</button>
+  <button class="btn alt" onclick="window.open('/watch?mode=auto','_blank')" style="padding:4px 12px" title="Plays the newest replay; when it ends, loads the next new one, forever (for watching an overnight run)">Watch replays nonstop</button>
+</header>
+<nav id="nav"></nav>
+<div id="toast"></div>
+<main>
+
+<section class="tab" id="t-start">
+  <div class="card">
+    <h2>1. Check that everything is ready</h2>
+    <p class="sub">Green means ready. Red tells you what to fix.</p>
+    <table id="checkTable"></table>
+    <div class="btns">
+      <button class="btn alt" onclick="run('fetch_stats')">Download usage statistics</button>
+      <button class="btn alt" onclick="run('fetch_sets')">Download common sets</button>
+    </div>
+    <p class="hint">Only needed the first time (or to refresh the data). Watch the box at the bottom of the page for progress.</p>
+  </div>
+  <div class="card">
+    <h2>2. Start the Showdown server</h2>
+    <p class="sub">The bots play on this. It has to be running before you start any games.</p>
+    <div class="btns" style="margin-top:0">
+      <button class="btn" id="srvStart" onclick="serverOp('start')">Start server</button>
+      <button class="btn danger" id="srvStop" onclick="serverOp('stop')">Stop server</button>
+      <a class="btn alt" href="http://localhost:8000" target="_blank" rel="noopener" style="text-decoration:none">Open Showdown to play yourself</a>
+    </div>
+    <div class="btns">
+      <button class="btn alt" onclick="fmtOp('trim')">Show only Gen 3 OU on the server's ladder list</button>
+      <button class="btn alt" onclick="fmtOp('restore')">Put the full format list back</button>
+    </div>
+    <p class="hint">Edits config/formats.ts in the Showdown folder (the original is backed up). Stop and start the server afterwards.</p>
+    <label for="psdir">Showdown folder <small>(where you installed pokemon-showdown)</small></label>
+    <div class="row"><div style="flex:3 1 300px"><input type="text" id="psdir"></div><div style="flex:0 0 auto"><button class="btn alt" onclick="saveSettings()">Save</button></div></div>
+  </div>
+  <div class="card">
+    <h2>3. Make some teams to play with</h2>
+    <p class="sub">The bots need a pool of teams. This builds one team per popular Pokemon.</p>
+    <div class="row">
+      <div><label for="mkN">How many teams</label><input type="number" id="mkN" value="6" min="1" max="60"></div>
+      <div><label>&nbsp;</label><label style="font-weight:400"><input type="checkbox" id="mkCover"> Also build teams for rarely used Pokemon</label></div>
+    </div>
+    <div class="btns"><button class="btn" onclick="run('make_teams',{n:+v('mkN'),cover_library:c('mkCover')})">Make teams</button></div>
+  </div>
+  <div class="card">
+    <h2>Done for today?</h2>
+    <div class="btns" style="margin-top:0"><button class="btn danger" onclick="quitAll()">Quit (stops everything)</button></div>
+  </div>
+</section>
+
+<section class="tab" id="t-rogue">
+  <div class="card">
+    <h2>Roguelike</h2>
+    <p class="sub">Build a team with a shop, then watch the bots fight it out. You pick your first Pokemon, spend money on Pokemon, moves and items, and press Battle!</p>
+    <table id="rgCheck"></table>
+    <div class="btns">
+      <button class="btn" id="rgSetup" onclick="rogueOp('setup')">1. Install the battle format on the server</button>
+      <button class="btn alt" onclick="srvStartFromRogue()">Start the Showdown server</button>
+    </div>
+    <p class="hint">Only needed once: the roguelike fights on a "Custom Game" format so any move can go on any Pokemon. If your server is already running from this page it restarts by itself; otherwise stop and start it on the Start tab.</p>
+  </div>
+  <div class="card">
+    <h2>2. Play</h2>
+    <div class="btns" style="margin-top:0">
+      <button class="btn" id="rgStart" onclick="rogueStart()">Start the roguelike</button>
+      <a class="btn alt" id="rgOpen" href="http://127.0.0.1:8766/" target="_blank" rel="noopener" style="text-decoration:none;display:none">Open the roguelike</a>
+      <button class="btn danger" id="rgStop" onclick="rogueOp('stop')" style="display:none">Stop the roguelike</button>
+    </div>
+    <p class="hint" id="rgNote">Your run is saved after every move, so you can stop and come back to it. The output of the roguelike shows in the box at the bottom (choose "Roguelike" in its menu).</p>
+  </div>
+</section>
+
+<section class="tab" id="t-arena">
+  <div class="card">
+    <h2>Practice games</h2>
+    <p class="sub">The bots play each other on the local ladder. You can also join from the Start tab.</p>
+    <div class="row">
+      <div><label for="arGames">Games per bot</label><input type="number" id="arGames" value="20" min="1"></div>
+      <div><label for="arMode">Style</label><select id="arMode"><option value="ladder">Ladder (normal)</option><option value="league">League (bots only, round robin)</option></select></div>
+      <div><label for="arBatch">Games before a bot changes team</label><input type="number" id="arBatch" value="2" min="1"></div>
+    </div>
+    <label>Bots</label><div class="checks" id="arAgents"></div>
+    <div class="row">
+      <div><label for="arFocus">Make variants of a team afterwards <small>(optional)</small></label>
+        <select id="arFocus"><option value="">No</option><option value="auto">The best team so far</option></select></div>
+      <div><label for="arMut">How many variants</label><input type="number" id="arMut" value="4" min="1" max="12"></div>
+    </div>
+    <label style="font-weight:400"><input type="checkbox" id="arNoVal"> Skip the Showdown legality check (faster start; fine for teams that were already checked)</label>
+    <div class="btns"><button class="btn" onclick="startArena()">Start practice games</button></div>
+  </div>
+</section>
+
+<section class="tab" id="t-evolve">
+  <div class="card">
+    <h2>Overnight evolution</h2>
+    <p class="sub"><b>Live style</b> (default): bots and teams are judged every few games, not once per big round. Every loss a bot takes is analysed and the bot spawns a child adjusted for what went wrong. Every <i>window</i> games each bot and team is checked: too many losses and it is retired; a dominant one is cloned, then mutated. <b>Rounds style</b> is the older play-a-round-then-cull loop. Keep this page and the black window open, and turn off sleep on the computer.</p>
+    <div class="hint" id="evInfo">Round: 0</div>
+    <div class="row">
+      <div><label for="evHours">Run for (hours)</label><input type="number" id="evHours" value="8" step="0.5" min="0"></div>
+      <div><label for="evRounds">or stop after this many rounds <small>(0 = no limit)</small></label><input type="number" id="evRounds" value="0" min="0"></div>
+      <div><label for="evGames">Games per round</label><input type="number" id="evGames" value="500" min="10"></div>
+    </div>
+    <div class="row">
+      <div><label for="evStyle">Style</label><select id="evStyle"><option value="live">Live (judge every few games)</option><option value="rounds">Rounds (older style)</option></select></div>
+      <div><label for="evWindow">Judge each bot / team every ... games</label><input type="number" id="evWindow" value="30" min="3"></div>
+      <div><label for="evCullLoss">Retire at this many losses in a window</label><input type="number" id="evCullLoss" value="18" min="1"></div>
+      <div><label for="evHuman">Games against people (and strong-player replays) count this many times <small>(1 = same as bots; 50 = a human game is worth 50 bot games)</small></label><input type="number" id="evHuman" value="50" min="1" step="0.5"></div>
+      <div><label for="evRefresh">Add cover / team-dump teams every ... games <small>(0 = never)</small></label><input type="number" id="evRefresh" value="300" min="0"></div>
+    </div>
+    <div class="row">
+      <div><label for="evReplayEvery">Learn from replays, then delete old ones, every ... games <small>(0 = never)</small></label><input type="number" id="evReplayEvery" value="2000" min="0"></div>
+      <div><label for="evKeepReplays">Newest replays to keep on disk <small>(0 = keep all)</small></label><input type="number" id="evKeepReplays" value="3000" min="0"></div>
+    </div>
+    <label style="font-weight:400"><input type="checkbox" id="evNoLoss" checked> Do not analyse bot losses (live style: no child bot after each loss)</label>
+    <div class="row">
+      <div><label for="evTarget">Teams after each round</label><input type="number" id="evTarget" value="60" min="4"></div>
+      <div><label for="evCover">New "cover" teams per round</label><input type="number" id="evCover" value="0" min="0"></div>
+      <div><label for="evDump">Teams picked from your team dump per round</label><input type="number" id="evDump" value="0" min="0"></div>
+      <div><label for="evCounter">New "counter-meta" teams per round</label><input type="number" id="evCounter" value="0" min="0"></div>
+      <div><label for="evKeep">Fraction kept each round</label><input type="number" id="evKeep" value="0.5" step="0.05" min="0.1" max="0.9"></div>
+    </div>
+    <div class="row">
+      <div><label for="evWhat">What to evolve</label><select id="evWhat"><option value="both">Teams and bots (same games)</option><option value="teams">Only the team pool</option><option value="bots">Only the bots (team pool stays as it is)</option></select></div>
+      <div><label for="evBotPop">Evolving bot variants</label><input type="number" id="evBotPop" value="12" min="2"></div>
+      <div><label for="evSparring">Sparring partners for the benchmark (comma list, blank = norman)</label><input type="text" id="evSparring" value="" placeholder="norman"></div>
+      <div><label for="evMinTeam">Games before a team can be retired</label><input type="number" id="evMinTeam" value="60" min="0"></div>
+      <div><label for="evMinBot">Games before a bot variant can be retired</label><input type="number" id="evMinBot" value="60" min="0"></div>
+    </div>
+    <p class="hint">A round ends when half of the bots that have a game quota have played theirs, so slow bots (lookahead) never hold things up. No new teams are made while the pool already has the target number.</p>
+    <label>Bots</label><div class="checks" id="evAgents"></div>
+    <label for="evGuest">Temporary bot "guest": plays only the teams you pick here, this run only <small>(hold Ctrl to pick several; none = no guest bot)</small></label>
+    <select id="evGuest" multiple size="6" style="width:100%"></select>
+    <label style="font-weight:400"><input type="checkbox" id="evNoVal"> Skip the Showdown legality check</label>
+    <label style="font-weight:400"><input type="checkbox" id="evSticky"> Child bots keep one team: each new bot picks one pool team at birth and plays only that (unticked: they take a different pool team every game, like their parents)</label>
+    <label style="font-weight:400"><input type="checkbox" id="evResetLadder"> Reset the bots' ladder rows when the run starts (your own rows are kept; the Showdown server restarts if it is running)</label>
+    <label style="font-weight:400"><input type="checkbox" id="evInherit"> Child bots inherit their parent's team rule: Norman's children play the pool team closest to a 50% win rate, Gary's / Palmer's / Serral's the best one (unticked: they play the pool like any other bot)</label>
+    <label style="font-weight:400"><input type="checkbox" id="evHard"> Really delete retired teams (otherwise they are moved to teams_retired)</label>
+    <div class="btns">
+      <button class="btn" onclick="startEvolve()">Start overnight run</button>
+      <button class="btn alt" onclick="evStop('games')">Stop after these games</button>
+      <button class="btn alt" onclick="evStop('set')">Stop after this round</button>
+      <button class="btn alt" onclick="evStop('clear')">Cancel stop request</button>
+      <button class="btn danger" onclick="evCull()">Cull losers now</button>
+      <button class="btn alt" onclick="if(confirm('Learn from the replays not read yet, then delete all but the newest '+v('evKeepReplays')+'? (Not while a run is going.)'))run('trim_replays',{keep:+v('evKeepReplays')||3000})">Free disk space (old replays)</button>
+    </div>
+    <p class="hint"><b>Stop after these games</b>: the games in progress finish (up to 15 minutes), nobody starts a new one, and the run ends. <b>Cull losers now</b>: retires the worst half of the team pool by win rate (only teams with at least 10 games can be cut) and every bot variant whose record is below 50% (at least 10 games); the built-in bots are never retired. It works on the running session, or directly on the files if nothing is running. Each session writes a summary you can read on the Results tab. Retired teams are never lost.</p>
+  </div>
+</section>
+
+<section class="tab" id="t-build">
+  <div class="card">
+    <h2>Build a team around one Pokemon</h2>
+    <p class="sub">Paste the Pokemon's set the way Showdown exports it (name on the first line, then item, nature, EVs and moves).</p>
+    <label for="bText">The set</label>
+    <textarea id="bText" placeholder="Lanturn @ Leftovers&#10;Ability: Volt Absorb&#10;EVs: 252 HP / 252 SpA / 4 SpD&#10;Modest Nature&#10;- Thunderbolt&#10;- Surf&#10;- Rest&#10;- Sleep Talk"></textarea>
+    <div class="row">
+      <div><label for="bLead">Who should lead?</label><select id="bLead"><option value="auto">Let the builder choose (best opener)</option><option value="anchor">The Pokemon above</option></select></div>
+      <div><label for="bThreats">Threats to cover</label><input type="number" id="bThreats" value="20" min="5" max="60"></div>
+    </div>
+    <div class="btns"><button class="btn" onclick="startBuild()">Build team</button></div>
+  </div>
+  <div class="card" id="bResult" style="display:none">
+    <h2>Result</h2>
+    <div class="btns" style="margin-top:0">
+      <button class="btn" onclick="copyText('bTeam')">Copy team (paste into Showdown)</button>
+      <button class="btn alt" id="bAdd" onclick="addBuilt()">Add to my team pool</button>
+    </div>
+    <h3>Team</h3><pre class="view" id="bTeam"></pre>
+    <h3>Report</h3><pre class="view" id="bReport"></pre>
+  </div>
+</section>
+
+<section class="tab" id="t-teams">
+  <div class="card">
+    <h2>My teams <span class="sub" id="teamCount"></span></h2>
+    <table id="teamTable"></table>
+  </div>
+  <div class="card" id="teamView" style="display:none">
+    <h2 id="tvName"></h2>
+    <div class="btns" style="margin-top:0">
+      <button class="btn" onclick="copyText('tvText')">Copy</button>
+      <button class="btn alt" onclick="teamRun('analyze')">Weaknesses</button>
+      <button class="btn alt" onclick="teamRun('validate')">Is it legal?</button>
+      <button class="btn alt" onclick="teamRun('friends_foes')">Teammates and checks</button>
+      <button class="btn alt" onclick="teamRun('role_gaps')">Missing roles</button>
+      <button class="btn alt" onclick="teamRun('mutate',{n:4})">Make 4 variants</button>
+      <button class="btn danger" onclick="retireTeam()">Remove from pool</button>
+    </div>
+    <pre class="view" id="tvText"></pre>
+  </div>
+  <div class="card">
+    <h2>Add a team</h2>
+    <div class="row"><div><label for="ntName">Name</label><input type="text" id="ntName" placeholder="my-team"></div></div>
+    <label for="ntText">Team <small>(Showdown export format)</small></label><textarea id="ntText"></textarea>
+    <div class="btns">
+      <button class="btn" onclick="addTeam()">Add to pool</button>
+      <button class="btn alt" onclick="run('clean_teams')">Remove nicknames and shiny from every team</button>
+    </div>
+  </div>
+</section>
+
+<section class="tab" id="t-results">
+  <div class="card">
+    <h2>Bots <span class="sub" id="resGames"></span></h2>
+    <p class="sub">Win rate leaves out ties. "+/-" is the usual wobble from luck: gaps smaller than that mean nothing yet.</p>
+    <table id="botTable"></table>
+    <div class="btns"><button class="btn alt" onclick="loadResults()">Refresh</button><button class="btn alt" onclick="run('review_batch')">Write full summary</button></div>
+  </div>
+  <div class="card">
+    <h2>Showdown ladder: Gen 3 OU <span class="sub" id="ladNote"></span></h2>
+    <p class="sub">Read straight from the local server's ladder file, so you do not have to scroll the Showdown page.</p>
+    <table id="ladTable"></table>
+    <label style="font-weight:400"><input type="checkbox" id="ladBots" onchange="loadLadder()"> Only the bots</label>
+    <div class="btns">
+      <button class="btn alt" onclick="loadLadder()">Refresh ladder</button>
+      <button class="btn danger" onclick="ladReset('bots')">Reset the bots' ladder data</button>
+      <button class="btn danger" onclick="ladReset('all')">Reset the whole ladder</button>
+    </div>
+    <p class="hint">Resetting deletes those rows, so they start again from the default rating. If this page started the server it is stopped and started again for you.</p>
+  </div>
+  <div class="card">
+    <h2>Teams <span class="sub">(smoothed win rate)</span></h2>
+    <div class="row"><div><h3>Best</h3><table id="bestTable"></table></div><div><h3>Weakest</h3><table id="worstTable"></table></div></div>
+  </div>
+  <div class="card">
+    <h2>Reports</h2>
+    <label for="fileSel">Open a report</label><select id="fileSel" onchange="openFile()"></select>
+    <pre class="view" id="fileView" style="margin-top:10px"></pre>
+  </div>
+</section>
+
+<section class="tab" id="t-playbook">
+  <div class="card">
+    <h2>Playbook <small class="sub" id="pbSrc"></small></h2>
+    <p class="sub">"If you see X, do Y" rules every bot follows. One per line, for example: <code>vs tyranitar: switch to resist Rock</code>. Lines starting with # are notes.
+      Add conditions with <code>if</code> ... <code>and</code> ...: <code>my hp above 60</code>, <code>foe hp below 40</code>, <code>foe can switch to blissey</code> / <code>foe cannot switch to role=physicalwalls</code> (only Pokemon already seen on their bench), <code>I can switch to skarmory with hp above 50</code>, <code>foe bench hp below 30</code>, <code>target hp above 50</code> (the Pokemon you would switch to). Full list in the Help tab, section 6.</p>
+    <textarea id="pbText" style="min-height:260px"></textarea>
+    <div class="hint" id="pbErr" style="display:none"></div>
+    <div class="btns"><button class="btn" onclick="savePb('playbook')">Save</button><button class="btn alt" onclick="loadPb('playbook')">Undo changes</button></div>
+  </div>
+  <div class="card">
+    <h2>Learn from tournament replays</h2>
+    <p class="sub">Paste replay links, or a whole chat copy/paste (names, dates, scores and all - only the replay links are used, and broken ones are skipped), or load saved .txt files. Then download them and let the tool find patterns in what strong players do.</p>
+    <div class="btns"><input type="file" id="rpFiles" accept=".txt,.md,.csv" multiple onchange="loadReplayFiles(this)"><span class="sub" id="rpCount"></span></div>
+    <textarea id="rpUrls" placeholder="https://replay.pokemonshowdown.com/gen3ou-123456789"></textarea>
+    <div class="btns"><button class="btn" onclick="run('fetch_replays',{urls:v('rpUrls')})">1. Download replays</button></div>
+    <div class="row"><div style="flex:3 1 280px"><label for="rpFolder">Folder with replays</label><input type="text" id="rpFolder" value="replays_pro"></div></div>
+    <label style="font-weight:400"><input type="checkbox" id="rpAppend"> Also add the drafted rules to my playbook automatically (I will review them afterwards)</label>
+    <div class="btns"><button class="btn" onclick="run('playbook_mine',{folder:v('rpFolder'),append:c('rpAppend')})">2. Find patterns</button></div>
+    <p class="hint">When it finishes, open "Replay patterns" and "Drafted playbook rules" on the Results tab. Copy the good rules into the playbook above.</p>
+  </div>
+</section>
+
+<section class="tab" id="t-lab">
+  <div class="card">
+    <h2>Viability lab: are lesser-used Pokemon better than their usage says?</h2>
+    <p class="sub">Each candidate is swapped into proven modern teams (in the slot of the member whose job is most like its own), and the original and the swapped teams play the same modern gauntlet on your Showdown server, with the same bot piloting both sides. The score is how much more (or less) often the team wins with the candidate. Keep the Showdown server running. A run can be stopped at any time and continues where it left off.</p>
+    <div class="row">
+      <div><label for="lbName">Test name <small>(folder runs\lab\name)</small></label><input type="text" id="lbName" value="lab1"></div>
+      <div style="flex:3 1 280px"><label for="lbCand">Pokemon to test <small>(comma list, any usage; blank = only automatic ones)</small></label><input type="text" id="lbCand" placeholder="aggron, regirock, kingdra"></div>
+      <div><label for="lbAuto">Add this many lesser-used Pokemon automatically</label><input type="number" id="lbAuto" value="8" min="0"></div>
+      <div><label for="lbMax">"Lesser used" = under this % of modern teams</label><input type="number" id="lbMax" value="3" min="0" step="0.5"></div>
+    </div>
+    <div class="row">
+      <div><label for="lbSince">Modern meta from year</label><input type="number" id="lbSince" value="2022"></div>
+      <div><label for="lbHosts">Host teams</label><input type="number" id="lbHosts" value="6" min="1"></div>
+      <div><label for="lbHost">Host teams to include <small>(words from their names, e.g. slop)</small></label><input type="text" id="lbHost" placeholder="slop"></div>
+      <div><label for="lbGauntlet">Gauntlet teams</label><input type="number" id="lbGauntlet" value="10" min="2"></div>
+      <div><label for="lbGames">Games per team / gauntlet pair</label><input type="number" id="lbGames" value="4" min="1"></div>
+    </div>
+    <div class="row">
+      <div><label for="lbSets">Sets per candidate</label><input type="number" id="lbSets" value="1" min="1" max="4"></div>
+      <div><label for="lbSlots">Slots tried per host</label><input type="number" id="lbSlots" value="1" min="1" max="3"></div>
+      <div><label for="lbPilot">Pilot bot (plays both sides)</label><input type="text" id="lbPilot" value="norman"></div>
+      <div><label for="lbWorkers">Games at the same time</label><input type="number" id="lbWorkers" value="3" min="1" max="12"></div>
+      <div><label for="lbHours">Stop after (hours, 0 = when done)</label><input type="number" id="lbHours" value="0" min="0" step="0.5"></div>
+    </div>
+    <label style="font-weight:400"><input type="checkbox" id="lbReplays"> Save the replays (to read how the candidates were played)</label>
+    <label style="font-weight:400"><input type="checkbox" id="lbForce"> Plan: replace an existing plan with this name</label>
+    <div class="btns">
+      <button class="btn alt" onclick="startLab('plan')">1. Plan (see the candidates, hosts and game count)</button>
+      <button class="btn" onclick="startLab('all')">2. Play the games and report</button>
+      <button class="btn alt" onclick="startLab('report')">Report so far</button>
+    </div>
+    <p class="hint">Your own sets for candidates go in data\lab_sets.txt (Showdown format); otherwise the most common set from real teams is used. The report (Results tab, "Viability lab: name") ranks the candidates by how much they changed the win rate, with the noise level next to it. Six hosts, ten gauntlet teams and 4 games per pair is about 250 games per candidate.</p>
+  </div>
+</section>
+
+
+<section class="tab" id="t-vr">
+<div id="vrList">
+  <div class="vr-head">
+    <h2 class="vr-px" id="vrTitle">Pokemon Info</h2>
+    <p class="sub" id="vrSub">Loading...</p>
+    <span class="vr-view seg"><button id="vwRank" class="on" onclick="setVrView('rank')">Rankings</button><button id="vwSpeed" onclick="setVrView('speed')">Speed tiers</button><button id="vwElo" onclick="setVrView('elo')">Pokemon Elo</button><button id="vwPlayers" onclick="setVrView('players')">Players</button><button id="vwReplays" class="blank-only" onclick="setVrView('replays')">Replays</button></span>
+  </div>
+  <div id="vrSpeedView" style="display:none">
+    <div class="vr-bar">
+      <span class="seg"><button id="spBase" onclick="SPD.mode='base';spdRender()">Base Speed</button><button id="spSpread" onclick="SPD.mode='spread';spdRender()">Common spreads (level 100)</button></span>
+      <label>Pokemon voted by at least <input type="range" id="spMin" min="0" max="100" step="5" value="25" style="width:110px"> <span id="spMinV">25%</span> in <select id="spRound"></select></label>
+      <label id="spShareL">spreads used by at least <input type="range" id="spShare" min="1" max="40" step="1" value="8" style="width:100px"> <span id="spShareV">8%</span> of its sets</label>
+      <label>Boosts <select id="spBoost"><option value="0">none</option><option value="1">+1 (Dragon Dance)</option><option value="2">+2 (Agility)</option><option value="-1">paralysed (x0.25)</option></select></label>
+      <input type="text" id="spFind" placeholder="Highlight a Pokemon">
+    </div>
+    <div class="spd" id="spdChart"></div>
+    <p class="hint" id="spdHint"></p>
+  </div>
+  <div id="vrReplaysView" style="display:none"></div>
+  <div id="vrEloView" style="display:none">
+    <div class="vr-bar"><label>Games at least <input type="range" id="elMin" min="0" max="300" step="10" value="30" style="width:120px"> <span id="elMinV">30</span></label>
+      <input type="text" id="elQ" placeholder="Find a Pokemon"></div>
+    <div class="vr-wrap"><table class="vr" id="elTable"></table></div>
+    <p class="hint">From the tournament replays. <b>Plain Elo</b>: rated the way team games rate their players: each game is a match between two
+    teams, the expected result comes from the average Elo of the Pokemon each team showed, and every one of them gains or loses the same amount
+    (no turns, damage or roles involved). <b>Team Elo</b>: the same, but the expected result also uses the two players' ratings, so a strong
+    player's Pokemon do not get the credit for the player. Both are fitted to all the games at once (the batch form of Elo: the order of the games does not matter and nothing drifts), starting from 1500; a Pokemon seen only a few times stays near 1500. A Pokemon only counts in games where it came out (a winner's unrevealed Pokemon do not count). <b>Duel Elo</b>: whenever two Pokemon face each other and
+    one leaves (faints, switches or is dragged out), the one that stayed wins that duel. <b>Above expected</b>: its win rate minus what the
+    players' ratings predicted. <b>Users</b> / <b>teammates</b>: the average rating of the players who bring it and the average team Elo of its
+    teammates. Player ratings start from the Elo Project sheet and follow the replays from there. Hover a column name for its short version.</p>
+    <p class="hint"><b>Reading them together:</b> Plain Elo well above Team Elo = mostly brought by strong players; high Team Elo and high Duel Elo = strong and hard to remove; high Team Elo but low Duel Elo = a pivot
+    or support that wins games without staying in; low Team Elo but high users' rating = overrated by good players, or hard to use; a big gap
+    between Team Elo and VR rank = the replays and the voters disagree. <b>Caveats:</b> small samples are noisy (hence the Games slider); the
+    players' skill is corrected with each player's final rating rather than their rating at the time of each game, slightly unfair to players
+    who improved a lot.</p>
+  </div>
+  <div id="vrPlayersView" style="display:none">
+    <div class="vr-bar"><label>Games at least <input type="range" id="plMin" min="1" max="100" step="1" value="10" style="width:120px"> <span id="plMinV">10</span></label>
+      <input type="text" id="plQ" placeholder="Find a player">
+      <label><input type="checkbox" id="plLuckCols" checked> Luck details</label><label><input type="checkbox" id="plLvCols" checked> Decision levels</label></div>
+    <div id="plDetail"></div>
+    <div class="vr-wrap"><table class="vr" id="plTable"></table></div>
+    <p class="hint"><b>Luck</b> per game = events that helped this player minus events that hurt them, each counted as what happened minus what
+    the move data expected: critical hits (1/16 per hit, 1/8 for high-crit moves), misses (by accuracy), secondary burns / freezes / paralysis /
+    poison, flinches (only when the target had not moved yet), secondary stat drops on the foe and raises for itself (Meteor Mash...), full
+    paralysis (1/4 per turn) and confusion self-hits (1/2). +1 = one lucky break more than expected every game. Shown as happened / expected.
+    Frozen and asleep: average turns a frozen or (foe-induced) asleep Pokemon of theirs could not move.
+    <b>Decision levels</b>: each choice at the start of a turn compared with a simple model: level 0 = stay in and hit as hard as possible,
+    level k = the best reply to the opponent playing level k-1. The bar shows the share of choices that matched level 1 (direct play),
+    level 2 (playing around the opponent's direct play), level 3 and 4, and none of them (grey). <b>Regret</b>: how much better the best
+    option was against what the opponent really did (share of a Pokemon's HP; lower = better reads). The model is rough (types, base stats,
+    the most common moves), so read these as tendencies. Click a player for their breakdown and to filter the Pokemon pages to their games.</p>
+  </div>
+  <div id="vrRankView">
+  <div class="vr-bar" id="vrBar">
+    <button class="vr-fold-btn" id="vrBarBtn" title="Show or hide the filters">▾ Filters</button><span class="vr-bar-sum" id="vrBarSum"></span>
+    <label>Round <select id="vrRound"></select></label>
+    <label>vs <select id="vrCmp"></select></label>
+    <input type="text" id="vrQ" placeholder="Find a Pokemon or type">
+    <div class="vr-chips" id="vrTiers"></div>
+    <label>Voted by at least <input type="range" id="vrMin" min="0" max="100" step="5" value="10" style="width:110px"> <span id="vrMinV">10%</span></label>
+    <select id="vrTrend"><option value="">Every trend</option><option value="up">Rising</option><option value="down">Falling</option><option value="new">New this round</option></select>
+    <label><input type="checkbox" id="vrVoters"> Each voter's ranks</label>
+    <label class="priv"><input type="checkbox" id="vrThreat"> Builder threats only</label>
+    <label><input type="checkbox" id="vrStatsCol"> Base stats</label>
+    <label title="Show the roles filter and a Roles column"><input type="checkbox" id="vrRolesOn"> Roles</label>
+    <label title="Keep only Pokemon whose stat is this far above (or below) the chosen average">Stat
+      <select id="vrStat"><option value="">any</option><option value="hp">HP</option><option value="atk">Atk</option><option value="def">Def</option><option value="spa">SpA</option><option value="spd">SpD</option><option value="spe">Spe</option><option value="bst">Total</option></select>
+      <select id="vrDir"><option value="up">at least</option><option value="down">at most</option></select>
+      <input type="number" id="vrDev" value="0" step="5" style="width:64px"> vs the
+      <select id="vrBase"><option value="vr">VR average</option><option value="pool">OU pool average</option><option value="legal">all OU-legal average</option></select></label>
+  </div>
+  <div class="vr-chips" id="vrTypes" style="margin:-2px 0 10px"></div>
+  <div class="vr-roles" id="vrRolesBox" style="display:none"></div>
+  <div class="vr-wrap"><table class="vr" id="vrTable"></table></div>
+  <p class="hint" style="margin-top:12px">Relevance = share of voters who ranked it &times; how high they ranked it (1.00 = every voter ranked it first). A blank means that voter did not rank it at all.
+  "Current" blends the last three rounds (newest counts most). Outlier = share of its votes far from the typical vote. Ladder = Smogon usage (<span id="vrStats"></span>).
+  <span class="priv">Threat = where it sits in the 20 threats the team builder plans around (ladder usage and this ranking, half and half). Pool = how many of your pool teams use it.</span> Click any Pokemon for its full history.</p>
+  <details class="vr-fold" id="vrRiverBox"><summary>VR trends graph <span>every Pokemon's rank, round by round</span></summary>
+  <div class="vr-river" id="vrRiver"></div></details>
+  <div class="vr-facts-wrap"><div class="vr-facts-hd"><b>Fun facts</b><span id="vrFactsPos"></span><button id="vrFactPrev" aria-label="Previous facts">‹</button><button id="vrFactNext" aria-label="Next facts">›</button></div><div class="vr-facts" id="vrFacts"></div></div>
+  </div>
+</div>
+<div id="vrMon" style="display:none"></div>
+</section>
+<div id="monBg" aria-hidden="true"></div>
+
+<section class="tab" id="t-tools">
+  <div class="card">
+    <h2>Look up roles</h2>
+    <div class="row">
+      <div><label for="roSp">A Pokemon</label><input type="text" id="roSp" placeholder="Registeel"></div>
+      <div><label for="roRole">or a job</label><input type="text" id="roRole" placeholder="rock resists"></div>
+    </div>
+    <div class="btns"><button class="btn" onclick="run('roles',{species:v('roSp'),role:v('roRole')})">Show</button></div>
+  </div>
+  <div class="card">
+    <h2>Other tools</h2>
+    <div class="btns" style="margin-top:0">
+      <button class="btn alt" onclick="run('counter_meta')">Build a team to beat what is on my ladder</button>
+      <button class="btn alt" onclick="run('local_stats')">Usage tables from my games</button>
+      <button class="btn alt" onclick="run('review_batch')">Summarise all games</button>
+    </div>
+    <h3>Review one replay</h3>
+    <div class="row"><div style="flex:3 1 280px"><label for="rrFile">Full path of the replay file</label><input type="text" id="rrFile" placeholder="C:\Users\you\Downloads\replay.html"></div>
+    <div><label for="rrMe">Your Showdown name</label><input type="text" id="rrMe"></div></div>
+    <div class="btns"><button class="btn alt" onclick="run('review_replay',{file:v('rrFile'),me:v('rrMe')})">Review</button></div>
+    <h3>Compare two bots without a server</h3>
+    <div class="row">
+      <div><label for="bnA">Bot A <small>(e.g. lookahead)</small></label><input type="text" id="bnA" value="lookahead"></div>
+      <div><label for="bnB">Bot B</label><input type="text" id="bnB" value="greedy"></div>
+      <div><label for="bnG">Games</label><input type="number" id="bnG" value="40"></div>
+    </div>
+    <div class="btns"><button class="btn alt" onclick="run('bench_brain',{a:v('bnA'),b:v('bnB'),games:+v('bnG')})">Compare</button></div>
+  </div>
+</section>
+
+<section class="tab" id="t-help">
+  <div class="card"><h2>Full guide</h2><pre class="view" id="helpView" style="max-height:none"></pre></div>
+</section>
+
+</main>
+
+<div id="logbox">
+  <div class="hd">
+    <b>Live output</b>
+    <select id="logSlot" onchange="resetLog()"><option value="job">Tasks</option><option value="server">Showdown server</option><option value="rogue">Roguelike</option></select>
+    <label style="margin:0;font-weight:400"><input type="checkbox" id="autoscroll" checked> follow</label>
+    <button onclick="toggleLog()">Make smaller / bigger</button>
+    <button onclick="stopJob()">Stop</button>
+  </div>
+  <pre id="log"></pre>
+</div>
+
+<script>
+const TOKEN="__TOKEN__";
+const TABS=[["start","Start"],["arena","Practice games"],["evolve","Overnight evolution"],["lab","Viability lab"],["vr","Pokemon Info"],["rogue","Roguelike"],["build","Build a team"],["teams","My teams"],["results","Results"],["playbook","Playbook and learning"],["tools","Tools"],["help","Help"]];
+let state=null, logSince=0, builtId="", pendingBuild=false, selTeam="", lastJobRunning=false, loaded={};
+const $=id=>document.getElementById(id), v=id=>$(id).value, c=id=>$(id).checked;
+
+async function api(path,body){
+  const opt={headers:{"X-Token":TOKEN}};
+  if(body!==undefined){opt.method="POST";opt.body=JSON.stringify(body);opt.headers["Content-Type"]="application/json";}
+  const r=await fetch(path,opt); let j={}; try{j=await r.json();}catch(e){}
+  if(!r.ok) throw new Error(j.error||("Problem ("+r.status+")"));
+  return j;
+}
+function toast(msg){const t=$("toast");t.textContent=msg;t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.display="none",6000);}
+function esc(s){return String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));}
+const pct=x=>(100*x).toFixed(1)+"%";
+
+function buildNav(){
+  try{themeLabel();}catch(e){}
+  $("nav").innerHTML=TABS.map(([id,l])=>`<button id="nb-${id}" onclick="show('${id}')">${l}</button>`).join("");
+}
+function show(id){
+  TABS.forEach(([t])=>{$("t-"+t).classList.toggle("on",t===id);$("nb-"+t).classList.toggle("on",t===id);});
+  try{localStorage.setItem("tab",id);}catch(e){}
+  document.body.classList.toggle("wide",id==="vr");
+  if(id==="vr")loadVR();
+  if(id==="rogue")rogueRefresh();
+  if(id==="teams")loadTeams(); if(id==="results"){loadResults();loadLadder();} if(id==="playbook"&&!loaded.pb){loadPb("playbook");loaded.pb=1;}
+  if(id==="help"&&!loaded.help){api("/api/file?path=HOW_TO_RUN.txt").then(j=>{$("helpView").textContent=j.text;loaded.help=1;});}
+}
+async function run(action,params){
+  try{await api("/api/run",{action,params:params||{}});resetLog("job");}catch(e){toast(e.message);return false;}
+  return true;
+}
+async function stopJob(){const slot=$("logSlot").value;await api("/api/stop",{slot});}
+async function serverOp(op){try{await api("/api/server",{op});$("logSlot").value="server";resetLog();}catch(e){toast(e.message);}}
+async function saveSettings(){await api("/api/settings",{ps_dir:v("psdir")});toast2("Saved.");poll();}
+function toast2(m){const t=$("toast");t.style.background="var(--good)";t.textContent=m;t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>{t.style.display="none";t.style.background="";},2500);}
+async function quitAll(){ if(!confirm("Stop everything and close the control page?"))return; try{await api("/api/quit",{});}catch(e){} document.body.innerHTML="<p style='padding:30px;font-size:18px'>Stopped. You can close this tab.</p>";}
+
+const guestPicked=()=>[...($("evGuest")||{options:[]}).options].filter(o=>o.selected).map(o=>o.value);
+function agentBoxes(el,defaults){
+  const desc={greedy:"plays the best-scored move",mixup:"sometimes plays the second-best",aggro:"attacks, rarely switches",stall:"status, recovery, switching",tft:"tit for tat",rare:"plays the least-played team",setup:"patient setup and hazards",norman:"neutral: no style bias, plays the pool team closest to a 50% win rate (the sparring partner)",serral:"Gary, plus it follows what strong players do in each spot (pro_bias) when the play makes sense",gary:"always plays the pool team with the best win rate so far",claude:"fixed Claude team (Gengar lead, Skarmory Spikes, Blissey), follows a written flowchart",spenser:"fixed Spenser team, follows his written guide turn by turn",noland:"plays like the Pokemon Emerald Battle Factory AI",officerjohnny:"plays the ABR Arcanine / Breloom / Spikes team like ABR in his replays",palmer:"Noland's battle logic on the pool team with the best win rate",thorton:"Noland's cartridge AI, optimised: extra move scoring and a switch layer",abr:"ABR's teams, Stall weights",made0fmoss:"made0fmoss's teams",mayo:"mayo's teams",mcmeghan:"McMeghan's teams",mielke:"mielke's teams",miscauthors:"teams by assorted authors",zinc:"zinc's teams",johnald:"Johnald's teams",samples:"the sample teams",mdragon:"MDragon's teams",spreek:"Spreek's teams",lookahead:"looks ahead; slow, so it has no game quota and the round ends without waiting for it"};
+  $(el).innerHTML=state.agents.map(a=>`<label><input type="checkbox" value="${a}" ${defaults.includes(a)?"checked":""}><div><b>${a}</b><span>${desc[a]||""}</span></div></label>`).join("");
+}
+const picked=el=>[...document.querySelectorAll("#"+el+" input:checked")].map(x=>x.value);
+const DEFAULT_AGENTS=["greedy","mixup","aggro","stall","tft","rare","setup","noland","spenser","claude","officerjohnny","gary","palmer","thorton","serral","lookahead"];
+
+async function startArena(){
+  const ok=await run("arena",{games:+v("arGames"),mode:v("arMode"),batch:+v("arBatch"),agents:picked("arAgents"),guest_teams:guestPicked(),focus:v("arFocus"),mutants:+v("arMut"),no_validate:c("arNoVal")});
+}
+// The Overnight form opens with whatever the last started run used (saved by the server in data\\evolve_defaults.json).
+const EV_FIELDS=[["replay_every","evReplayEvery"],["keep_replays","evKeepReplays"],["hours","evHours"],["rounds","evRounds"],["round_games","evGames"],["target","evTarget"],["cover","evCover"],["dump","evDump"],["counter","evCounter"],["keep","evKeep"],["what","evWhat"],["bot_pop","evBotPop"],["sparring","evSparring"],["min_team_games","evMinTeam"],["min_bot_games","evMinBot"],["style","evStyle"],["window","evWindow"],["cull_losses","evCullLoss"],["refresh_every","evRefresh"],["human_weight","evHuman"]];
+const EV_CHECKS=[["no_loss_analysis","evNoLoss"],["no_validate","evNoVal"],["hard_delete","evHard"],["sticky_teams","evSticky"],["inherit_team_rule","evInherit"],["reset_ladder","evResetLadder"]];
+function evAgentDefaults(d){
+  if(!d||!Array.isArray(d.agents))return DEFAULT_AGENTS;
+  const known=d.known_agents||[];
+  return state.agents.filter(a=>d.agents.includes(a)||(!known.includes(a)&&DEFAULT_AGENTS.includes(a)));   // a bot added since then starts ticked
+}
+function applyEvolveDefaults(d){
+  if(!d)return;
+  for(const [k,id] of EV_FIELDS){if(d[k]!==undefined&&d[k]!==null&&$(id))$(id).value=d[k];}
+  for(const [k,id] of EV_CHECKS){if(typeof d[k]==="boolean"&&$(id))$(id).checked=d[k];}
+}
+async function startLab(sub){
+  await run("lab",{sub,name:v("lbName"),candidates:v("lbCand"),auto:+v("lbAuto"),max_usage:(+v("lbMax"))/100,since:+v("lbSince"),hosts:+v("lbHosts"),host:v("lbHost"),gauntlet:+v("lbGauntlet"),games:+v("lbGames"),sets:+v("lbSets"),slots:+v("lbSlots"),pilot:v("lbPilot"),workers:+v("lbWorkers"),hours:+v("lbHours"),replays:c("lbReplays"),force:c("lbForce")});
+}
+async function startEvolve(){
+  if(c("evResetLadder")){                   // a fresh ladder for this run (the server keeps it in memory, so it is restarted)
+    try{
+      let j=await api("/api/ladder_reset",{who:"bots"});
+      if(j.needs_confirm){ if(!confirm(j.message))return; j=await api("/api/ladder_reset",{who:"bots",force:true}); }
+      toast2("Ladder reset: "+j.removed+" bot rows removed"+(j.restarted?" (server restarted)":"")+".");
+      if(j.restarted){ for(let i=0;i<60;i++){ const st=await api("/api/state"); if(st.server.up)break; await new Promise(r=>setTimeout(r,500)); } }
+    }catch(e){toast(e.message);return;}
+  }
+  await run("evolve",{reset_ladder:c("evResetLadder"),replay_every:+v("evReplayEvery"),keep_replays:+v("evKeepReplays"),guest_teams:guestPicked(),hours:+v("evHours"),rounds:+v("evRounds"),round_games:+v("evGames"),target:+v("evTarget"),cover:+v("evCover"),dump:+v("evDump"),counter:+v("evCounter"),keep:+v("evKeep"),what:v("evWhat"),bot_pop:+v("evBotPop"),sparring:v("evSparring"),min_team_games:+v("evMinTeam"),min_bot_games:+v("evMinBot"),style:v("evStyle"),window:+v("evWindow"),cull_losses:+v("evCullLoss"),refresh_every:+v("evRefresh"),human_weight:+v("evHuman"),no_loss_analysis:c("evNoLoss"),agents:picked("evAgents"),no_validate:c("evNoVal"),hard_delete:c("evHard"),sticky_teams:c("evSticky"),inherit_team_rule:c("evInherit")});
+}
+async function evStop(op){await api("/api/evolve_stop",{op});toast2(op==="games"?"Stopping once the games in progress finish.":op==="set"?"It will stop after the current round.":"Stop request cancelled.");poll();}
+async function evCull(){
+  const scope=v("evWhat"); if(!confirm("Retire every "+(scope==="teams"?"team":scope==="bots"?"bot variant":"team and bot variant")+(scope==="bots"?" with a record below 50%":" in the worst half of the pool by win rate")+" (at least 10 games)?"))return;
+  const j=await api("/api/cull",{scope});
+  toast2(j.queued?"Cull requested; the running session does it within a few seconds.":"Retired "+j.teams.length+" teams and "+j.bots.length+" bot variants.");loadTeams();}
+
+function speciesId(text){
+  let first=(text.split("\n").find(l=>l.trim())||"").split("@")[0].trim();
+  const m=first.match(/\(([^)]+)\)\s*(\(.\))?$/); if(m&&m[1].length>1)first=m[1];
+  return first.toLowerCase().replace(/[^a-z0-9]/g,"");
+}
+async function startBuild(){
+  const id=speciesId(v("bText")); builtId=id;
+  if(await run("build",{text:v("bText"),lead:v("bLead"),threats:+v("bThreats")})) pendingBuild=true;
+}
+async function showBuilt(){
+  try{
+    const [t,r]=await Promise.all([api("/api/file?path=reports/"+builtId+"/team.txt"),api("/api/file?path=reports/"+builtId+"/report.md")]);
+    $("bTeam").textContent=t.text;$("bReport").textContent=r.text;$("bResult").style.display="block";$("bResult").scrollIntoView({behavior:"smooth"});
+  }catch(e){toast("The build did not produce a team. Check the output box at the bottom.");}
+}
+async function addBuilt(){try{await api("/api/report_to_pool",{name:builtId});toast2("Added to your team pool.");}catch(e){toast(e.message);}}
+async function copyText(id){
+  const t=$(id).textContent;
+  try{await navigator.clipboard.writeText(t);toast2("Copied.");}catch(e){const r=document.createRange();r.selectNodeContents($(id));const s=getSelection();s.removeAllRanges();s.addRange(r);toast2("Selected. Press Ctrl+C.");}
+}
+
+async function loadTeams(){
+  const ts=await api("/api/teams"); $("teamCount").textContent="("+ts.length+")";
+  $("teamTable").innerHTML="<tr><th>Team</th><th>Kind</th><th>Pokemon</th><th></th></tr>"+ts.map(t=>`<tr><td>${esc(t.name)}</td><td>${t.kind}</td><td>${esc(t.species.join(", "))}</td><td><button class="btn alt" style="padding:3px 10px" onclick="viewTeam(${JSON.stringify(t.name).replace(/"/g,"&quot;")})">Open</button></td></tr>`).join("");
+  const gs=$("evGuest"); if(gs){const had=new Set(guestPicked()); gs.innerHTML=ts.map(t=>`<option value="${esc(t.name)}"${had.has(t.name)?" selected":""}>${esc(t.name)} - ${esc(t.species.join(", "))}</option>`).join("");}
+  const sel=$("arFocus"); const keep=sel.value;
+  sel.innerHTML='<option value="">No</option><option value="auto">The best team so far</option>'+ts.map(t=>`<option>${esc(t.name)}</option>`).join(""); sel.value=keep;
+}
+async function viewTeam(n){
+  selTeam=n; const j=await api("/api/team?name="+encodeURIComponent(n));
+  $("tvName").textContent=n;$("tvText").textContent=j.text;$("teamView").style.display="block";$("teamView").scrollIntoView({behavior:"smooth"});
+}
+function teamRun(action,extra){run(action,Object.assign({team:selTeam},extra||{}));}
+async function retireTeam(){
+  if(!confirm("Move '"+selTeam+"' out of the pool? (It goes to teams_retired, not deleted.)"))return;
+  await api("/api/team_retire",{name:selTeam});$("teamView").style.display="none";loadTeams();
+}
+async function addTeam(){try{await api("/api/team_add",{name:v("ntName"),text:v("ntText")});toast2("Team added.");$("ntName").value="";$("ntText").value="";loadTeams();}catch(e){toast(e.message);}}
+
+async function fmtOp(op){try{const j=await api("/api/formats",{op});toast2(j.note);}catch(e){toast(e.message);}}
+async function loadLadder(){
+  try{
+    const j=await api("/api/ladder"); const only=$("ladBots").checked;
+    const rows=j.rows.filter(r=>!only||r.bot);
+    $("ladNote").textContent=j.exists?"("+rows.length+" players)":"(no ladder file yet: play a game first)";
+    $("ladTable").innerHTML="<tr><th>#</th><th>Player</th><th class='n'>Elo</th><th class='n'>W</th><th class='n'>L</th><th class='n'>T</th></tr>"+
+      rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(r.name)}</td><td class="n">${r.elo}</td><td class="n">${r.wins}</td><td class="n">${r.losses}</td><td class="n">${r.ties}</td></tr>`).join("");
+  }catch(e){$("ladNote").textContent="("+e.message+")";}
+}
+async function ladReset(who){
+  if(!confirm(who==="all"?"Delete the ENTIRE Gen 3 OU ladder?":"Delete the ladder rows of all the bots?"))return;
+  try{
+    let j=await api("/api/ladder_reset",{who});
+    if(j.needs_confirm){
+      if(!confirm(j.message))return;
+      j=await api("/api/ladder_reset",{who,force:true});
+    }
+    toast2("Removed "+j.removed+" rows"+(j.restarted?" (server restarted).":"."));loadLadder();
+  }catch(e){toast(e.message);}
+}
+async function loadResults(){
+  const [r,f]=await Promise.all([api("/api/results"),api("/api/files")]);
+  $("resGames").textContent="("+r.games+" game records)";
+  $("botTable").innerHTML="<tr><th>Bot</th><th class='n'>Wins</th><th class='n'>Losses</th><th class='n'>Ties</th><th class='n'>Win rate</th><th class='n'>+/-</th><th></th></tr>"+
+    r.bots.map(b=>`<tr><td>${esc(b.bot)}</td><td class="n">${b.wins}</td><td class="n">${b.losses}</td><td class="n">${b.ties}</td><td class="n">${pct(b.rate)}</td><td class="n">${pct(b.se)}</td><td><div class="bar"><i style="width:${Math.max(0,Math.min(100,b.rate*100))}%"></i></div></td></tr>`).join("");
+  const row=t=>`<tr><td>${esc(t.team)}</td><td class="n">${pct(t.rate)}</td><td class="n">${t.games}</td></tr>`;
+  const head="<tr><th>Team</th><th class='n'>Rate</th><th class='n'>Games</th></tr>";
+  const played=r.teams.filter(t=>t.games>=4);
+  $("bestTable").innerHTML=head+played.slice(0,12).map(row).join("");
+  $("worstTable").innerHTML=head+played.slice(-12).reverse().map(row).join("");
+  const keep=$("fileSel").value;
+  $("fileSel").innerHTML='<option value="">Choose...</option>'+f.map(x=>`<option value="${esc(x.path)}">${esc(x.label)}</option>`).join(""); $("fileSel").value=keep;
+}
+async function openFile(){const p=v("fileSel");if(!p){$("fileView").textContent="";return;}const j=await api("/api/file?path="+encodeURIComponent(p));$("fileView").textContent=j.text;}
+
+const PBPRE={playbook:"pb"};
+async function loadPb(which){
+  const j=await api("/api/playbook?which="+which); const pre=PBPRE[which];
+  $(pre+"Text").value=j.text; $(which+"Src").textContent="(showing "+j.source+")"; showErr(pre,j.errors);
+}
+function showErr(pre,errs){const e=$(pre+"Err");if(errs&&errs.length){e.style.display="block";e.innerHTML="<b class='warn'>These lines were not understood and will be ignored:</b><br>"+errs.map(esc).join("<br>");}else e.style.display="none";}
+async function savePb(which){const pre=PBPRE[which];const j=await api("/api/playbook",{which,text:v(pre+"Text")});showErr(pre,j.errors);toast2("Saved ("+j.rules+" rules). Applies the next time games start.");}
+
+function resetLog(slot){if(slot)$("logSlot").value=slot;logSince=0;$("log").textContent="";}
+function toggleLog(){$("log").classList.toggle("small");document.body.style.paddingBottom=$("log").classList.contains("small")?"140px":"300px";}
+async function pollLog(){
+  try{
+    const j=await api("/api/log?slot="+$("logSlot").value+"&since="+logSince);
+    if(j.lines.length){const box=$("log");box.textContent+=(box.textContent?"\n":"")+j.lines.join("\n");if(c("autoscroll"))box.scrollTop=box.scrollHeight;}
+    logSince=j.next;
+  }catch(e){}
+}
+async function poll(){
+  try{
+    state=await api("/api/state"); $("staleBar").style.display=state.stale?"block":"none";
+  }catch(e){$("tServer").textContent="Control page lost contact (is the black window still open?)";return;}
+  const s=state;
+  $("dServer").className="dot "+(s.server.up?"on":"off");
+  $("tServer").textContent=s.server.up?"Server running":"Server not running";
+  $("srvStart").disabled=s.server.up; $("srvStop").disabled=!s.server.managed;
+  $("dJob").className="dot "+(s.job.running?"busy":"");
+  $("tJob").textContent=s.job.running?("Running: "+s.job.label):(s.job.label&&s.job.exit!==null?("Finished: "+s.job.label):"Nothing running");
+  $("stopTop").style.display=s.job.running?"inline-block":"none";
+  if(document.activeElement.id!=="psdir"&&!$("psdir").dataset.set){$("psdir").value=s.settings.ps_dir||"";$("psdir").dataset.set=1;}
+  const ck=s.checks, row=(ok,t,fix)=>`<tr><td class="${ok?"ok":"no"}">${ok?"Ready":"Needs attention"}</td><td>${t}</td><td class="sub">${ok?"":fix}</td></tr>`;
+  $("checkTable").innerHTML=row(ck.node,"Node.js installed","Install Node.js from nodejs.org")+row(ck.ps_dir,"Showdown folder found","Fix the folder in step 2")+row(ck.poke_env,"poke-env installed","In Command Prompt: python -m pip install poke-env")+
+    row(ck.dex,"Game data file (data\\dex.json)","Run the one-time setup from the guide (Help tab, step A4)")+row(ck.sets,"Common sets downloaded","Use the Download buttons below")+row(ck.teams>0,"Teams to play with ("+ck.teams+")","Use step 3");
+  $("evInfo").textContent="Rounds finished so far: "+s.evolve.round+(s.evolve.stop_requested?"  |  A stop has been requested: the run will end after its current round.":"");
+  if(!$("arAgents").children.length){agentBoxes("arAgents",DEFAULT_AGENTS);agentBoxes("evAgents",evAgentDefaults(s.evolve_defaults));applyEvolveDefaults(s.evolve_defaults);}
+  if(lastJobRunning&&!s.job.running){
+    if(pendingBuild){pendingBuild=false;showBuilt();}
+    if(["teams","results"].some(t=>$("t-"+t).classList.contains("on"))){loadTeams();loadResults();}
+  }
+  lastJobRunning=s.job.running;
+}
+
+async function rogueOp(op){try{const j=await api("/api/rogue",{op});if(j.note)toast2(j.note);rogueRefresh();return j}catch(e){toast(e.message);}}
+async function srvStartFromRogue(){await serverOp("start");}
+async function rogueStart(){
+  const j=await rogueOp("start"); if(!j)return;
+  $("logSlot").value="rogue";resetLog();
+  for(let i=0;i<40;i++){                                   // wait until its page answers, then open it
+    await new Promise(r=>setTimeout(r,500));
+    const st=await api("/api/rogue",{op:"status"});
+    if(st.up){rogueRefresh();window.open(st.url,"_blank");return}
+    if(!st.managed){toast("The roguelike stopped. Look at the output box at the bottom.");return}
+  }
+  toast("It is taking a long time to start. Look at the output box at the bottom.");
+}
+async function rogueRefresh(){
+  try{
+    const s=await api("/api/rogue",{op:"status"});
+    const row=(ok,t,fix)=>`<tr><td class="${ok?"ok":"no"}">${ok?"Ready":"Needs attention"}</td><td>${t}</td><td class="sub">${ok?"":fix}</td></tr>`;
+    $("rgCheck").innerHTML=row(s.dex,"Game data file (data\\dex.json)","Run the one-time setup from the Help tab (step A4)")+
+      row(s.pp,"Move data has PP","Re-run the dump: node node\\dump_dex.js data\\dex.json (see the Help tab), or install poke-env")+
+      row(s.format,"Battle format installed on the server","Press button 1 below")+
+      row(s.showdown,"Showdown server running","Press \"Start the Showdown server\" below (or on the Start tab)");
+    $("rgStart").style.display=s.up?"none":"inline-block";
+    $("rgOpen").style.display=s.up?"inline-block":"none";
+    $("rgStop").style.display=s.managed?"inline-block":"none";
+  }catch(e){}
+}
+setInterval(()=>{if($("t-rogue").classList.contains("on"))rogueRefresh()},2500);
+buildNav();
+let start="start"; try{start=localStorage.getItem("tab")||"start";}catch(e){}
+poll().then(()=>show(TABS.some(t=>t[0]===start)?start:"start"));
+setInterval(poll,2000); setInterval(pollLog,900);
+
+function loadReplayFiles(inp){
+  var box=document.getElementById('rpUrls'), n=0, left=inp.files.length;
+  if(!left) return;
+  box.value='';
+  Array.prototype.forEach.call(inp.files,function(f){
+    var r=new FileReader();
+    r.onload=function(){ box.value+=r.result+'\n'; if(--left===0){
+      var m=box.value.match(/replay\.pokemonshowdown\.com\/[A-Za-z0-9-]+/g)||[];
+      document.getElementById('rpCount').textContent=' '+m.length+' links found (junk ones are dropped when downloading)'; } };
+    r.readAsText(f);
+  });
+}
+
+// ================= VR tab =================
+const IS_PUBLIC=!!window.OU_PUBLIC;   // the shareable copy: no bots, no AI games, no team builder
+if(IS_PUBLIC)document.documentElement.classList.add("public");
+const VR={data:null,round:null,cmp:null,sort:"rank",asc:true,tiers:new Set(),types:new Set(),sel:null,roles:new Set(),rmode:"any",bmode:false,spread:"",sp:null};
+const TYPE_COL={Normal:"#9a9a6b",Fire:"#e8742e",Water:"#4f86e8",Electric:"#e0b71c",Grass:"#5fae3c",Ice:"#6cc6c6",Fighting:"#b8352c",Poison:"#9541a0",
+  Ground:"#d1a94c",Flying:"#8f7de6",Psychic:"#ee4f7f",Bug:"#9aae1f",Rock:"#ae9535",Ghost:"#6a5394",Dragon:"#6a3df0",Dark:"#6b5546",Steel:"#a5a5c4"};
+const TIERS=[["S",1,5],["A",6,15],["B",16,30],["C",31,45],["D",46,999]];
+const tierOf=r=>r?(TIERS.find(([_,a,b])=>r>=a&&r<=b)||TIERS[4])[0]:"D";
+const sprite=id=>`/sprites/${id}.png`;
+const anim=id=>`https://play.pokemonshowdown.com/sprites/ani/${id}.gif`;
+function vrSave(){try{localStorage.setItem("vrState",JSON.stringify({scol:$("vrStatsCol").checked,stat:$("vrStat").value,dir:$("vrDir").value,dev:$("vrDev").value,base:$("vrBase").value,min:$("vrMin").value,trend:$("vrTrend").value,voters:$("vrVoters").checked,threat:$("vrThreat").checked,rolesOn:$("vrRolesOn").checked,roles:[...VR.roles],rmode:VR.rmode,river:$("vrRiverBox").open,
+  tiers:[...VR.tiers],types:[...VR.types],sort:VR.sort,asc:VR.asc}));}catch(e){}}
+function vrLoadState(){try{const s=JSON.parse(localStorage.getItem("vrState")||"null");if(!s)return;$("vrMin").value=s.min;$("vrTrend").value=s.trend;
+  $("vrVoters").checked=s.voters;$("vrStatsCol").checked=!!s.scol;$("vrStat").value=s.stat||"";$("vrDir").value=s.dir||"up";$("vrDev").value=s.dev||0;$("vrBase").value=s.base||"vr";$("vrThreat").checked=s.threat;VR.tiers=new Set(s.tiers);VR.types=new Set(s.types);VR.sort=s.sort||"rank";VR.asc=s.asc!==false;$("vrRolesOn").checked=!!s.rolesOn;VR.roles=new Set(s.roles||[]);VR.rmode=s.rmode||"any";$("vrRiverBox").open=!!s.river;}catch(e){}}
+// heat: rank 1 teal -> ~30 sand -> 70+ coral
+function heat(r){if(r==null)return["transparent","var(--muted)"];const t=Math.min(1,Math.max(0,(r-1)/69));
+  const c=t<.42?mix([14,124,134],[233,196,106],t/.42):mix([233,196,106],[231,111,81],(t-.42)/.58);
+  const lum=(.3*c[0]+.59*c[1]+.11*c[2]);return[`rgb(${c.join(",")})`,lum>150?"#1b1b1b":"#fff"];}
+function mix(a,b,t){return a.map((x,i)=>Math.round(x+(b[i]-x)*t));}
+async function loadVR(force){
+  if(VR.data&&!force){vrRender();return;}
+  try{VR.data=await api("/api/vr");}catch(e){$("vrSub").textContent=e.message;return;}
+  const R=VR.data.rounds; if(!R.length){$("vrSub").textContent="No rankings found. Put the CSV files in data/vr/.";return;}
+  vrLoadState();
+  setTimeout(spdInit,0);
+  const opts=`<option value="cur">Current (blend)</option>`+R.slice().reverse().map(r=>`<option value="${r.n}">R${r.n}</option>`).join("");
+  $("vrRound").innerHTML=opts; $("vrRound").value=String(R[R.length-1].n);
+  $("vrCmp").innerHTML=`<option value="">nothing</option>`+R.slice().reverse().map(r=>`<option value="${r.n}">R${r.n}</option>`).join("");
+  $("vrCmp").value=R.length>1?String(R[R.length-2].n):"";
+  $("vrTiers").innerHTML=TIERS.map(([t,a,b])=>`<button class="vr-chip" data-t="${t}" title="ranks ${a}${b<999?"-"+b:"+"}"><span class="vr-tier t-${t}" style="width:18px;height:18px;font-size:11px">${t}</span></button>`).join("");
+  $("vrTypes").innerHTML=Object.keys(TYPE_COL).map(t=>`<button class="vr-chip" data-ty="${t}">${t}</button>`).join("");
+  document.querySelectorAll("#vrTiers .vr-chip").forEach(b=>b.onclick=()=>{const t=b.dataset.t;VR.tiers.has(t)?VR.tiers.delete(t):VR.tiers.add(t);vrSave();vrRender();});
+  document.querySelectorAll("#vrTypes .vr-chip").forEach(b=>b.onclick=()=>{const t=b.dataset.ty;VR.types.has(t)?VR.types.delete(t):VR.types.add(t);vrSave();vrRender();});
+  $("vrRiverBox").ontoggle=()=>vrSave();
+  $("vrBarBtn").onclick=()=>{const m=!$("vrBar").classList.contains("min");$("vrBar").classList.toggle("min",m);$("vrBarBtn").textContent=(m?"▸":"▾")+" Filters";try{localStorage.setItem("vrBarMin",m?"1":"");}catch(e){}};
+  try{if(localStorage.getItem("vrBarMin")){$("vrBar").classList.add("min");$("vrBarBtn").textContent="▸ Filters";}}catch(e){}
+  ["vrRound","vrCmp","vrTrend","vrVoters","vrThreat","vrStatsCol","vrStat","vrDir","vrBase","vrRolesOn"].forEach(id=>$(id).onchange=()=>{vrSave();vrRender();});
+  $("vrDev").oninput=()=>{vrSave();vrRender();};
+  $("vrMin").oninput=()=>{vrSave();vrRender();}; $("vrQ").oninput=()=>vrRender();
+  $("vrStats").textContent=VR.data.stats_file||"no stats file yet";
+  vrRender();
+}
+function rowOf(m,rk){ // numbers of mon m in round rk ("cur" = blend)
+  if(rk==="cur") return m.cur_rank?{rank:m.cur_rank,rel:m.cur_rel,avg:(m.rounds[lastN()]||{}).avg,votes:(m.rounds[lastN()]||{}).votes,share:(m.rounds[lastN()]||{}).share,outlier:(m.rounds[lastN()]||{}).outlier,by:(m.rounds[lastN()]||{}).by||{}}:null;
+  return m.rounds[rk]||null;}
+const lastN=()=>String(VR.data.rounds[VR.data.rounds.length-1].n);
+function votersOf(rk){const R=VR.data.rounds;const r=R.find(x=>String(x.n)===(rk==="cur"?lastN():rk));return r?r.voters:[];}
+function vrRows(){
+  const rk=$("vrRound").value, ck=$("vrCmp").value, q=$("vrQ").value.trim().toLowerCase(), min=+$("vrMin").value/100, tr=$("vrTrend").value;
+  $("vrMinV").textContent=$("vrMin").value+"%";
+  const out=[];
+  for(const m of VR.data.mons){
+    const r=rowOf(m,rk); if(!r)continue;
+    const c=ck?rowOf(m,ck):null;
+    const d=c?c.rank-r.rank:null;
+    const row={m,r,c,d,tier:tierOf(r.rank)};
+    if(q&&!(m.name.toLowerCase().includes(q)||(m.types||[]).some(t=>t.toLowerCase()===q)))continue;
+    if((r.share||0)<min)continue;
+    if(VR.tiers.size&&!VR.tiers.has(row.tier))continue;
+    if(VR.types.size&&!(m.types||[]).some(t=>VR.types.has(t)))continue;
+    if(!IS_PUBLIC&&$("vrThreat").checked&&!m.threat)continue;
+    if($("vrRolesOn").checked&&VR.roles.size){const mine=new Set((m.roles||[]).map(x=>x[0]));
+      if(VR.rmode==="all"?![...VR.roles].every(x=>mine.has(x)):![...VR.roles].some(x=>mine.has(x)))continue;}
+    const st=$("vrStat").value;
+    if(st){const v=statOf(m,st), b=baseAvg($("vrBase").value,rk), dev=+$("vrDev").value||0;
+      if(v==null||!b)continue; const diff=v-b[st][0]; if($("vrDir").value==="up"?diff<dev:diff>dev)continue;}
+    if(tr==="up"&&!(d>0))continue; if(tr==="down"&&!(d<0))continue; if(tr==="new"&&!(ck&&!c))continue;
+    out.push(row);
+  }
+  const key={rank:x=>x.r.rank,name:x=>x.m.name,rel:x=>-x.r.rel,avg:x=>x.r.avg,votes:x=>-x.r.votes,d:x=>-(x.d??-999),outlier:x=>-(x.r.outlier||0),
+    usage:x=>-x.m.usage,hp:x=>-statOf(x.m,"hp"),atk:x=>-statOf(x.m,"atk"),def:x=>-statOf(x.m,"def"),spa:x=>-statOf(x.m,"spa"),spd:x=>-statOf(x.m,"spd"),spe:x=>-statOf(x.m,"spe"),bst:x=>-statOf(x.m,"bst"),threat:x=>x.m.threat?x.m.threat.pos:99,pool:x=>-x.m.pool}[VR.sort]||(x=>x.r.rank);
+  out.sort((a,b)=>{const A=key(a),B=key(b);return (A<B?-1:A>B?1:0)*(VR.asc?1:-1);});
+  return out;
+}
+function spark(m,w=110,h=26){
+  const R=VR.data.rounds, pts=[]; const max=70;
+  R.forEach((r,i)=>{const e=m.rounds[r.n];if(e)pts.push([i/(R.length-1)*(w-4)+2,2+(Math.min(e.rank,max)-1)/(max-1)*(h-4)]);});
+  if(!pts.length)return"";
+  const last=pts[pts.length-1];
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><polyline points="${pts.map(p=>p.join(",")).join(" ")}" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linejoin="round"/>`+
+    `<circle cx="${last[0]}" cy="${last[1]}" r="2.6" fill="var(--accent)"/></svg>`;
+}
+function typeTags(m){return (m.types||[]).map(t=>`<span class="vr-type" style="background:${TYPE_COL[t]||"#888"}">${t}</span>`).join("");}
+function vrRender(){
+  if(!VR.data)return;
+  if(VR.view==="speed"&&$("vrList").style.display!=="none"){spdRender();return;}
+  if((VR.view==="elo"||VR.view==="players")&&$("vrList").style.display!=="none"){labRender();return;}
+  if(VR.view==="replays"&&window.replaysRender&&$("vrList").style.display!=="none"){window.replaysRender();return;}
+  const rk=$("vrRound").value, ck=$("vrCmp").value, rows=vrRows(), voters=$("vrVoters").checked?votersOf(rk):[];
+  const R=VR.data.rounds, rr=R.find(x=>String(x.n)===(rk==="cur"?lastN():rk));
+  $("vrTitle").textContent=rk==="cur"?"Pokemon Info: Viability Rankings, current":`Pokemon Info: Viability Rankings, R${rk}`;
+  $("vrSub").textContent=`${rr.voters.length} voters, ${Object.values(VR.data.mons).filter(m=>rowOf(m,rk)).length} Pokemon ranked`+(rk==="cur"?" (R"+lastN()+" x1, previous rounds less)":"")+`. Showing ${rows.length}.`;
+  vrRiver(rk); vrFacts(rk,ck); vrRolesPanel();
+  {const on=[`R${rk==="cur"?"current":rk}`];if(VR.tiers.size)on.push("tiers "+[...VR.tiers].join(""));if(VR.types.size)on.push([...VR.types].join("/"));
+   if($("vrQ").value.trim())on.push(`"${$("vrQ").value.trim()}"`);if(+$("vrMin").value)on.push(`voted ≥${$("vrMin").value}%`);if($("vrTrend").value)on.push($("vrTrend").selectedOptions[0].text);
+   if(!IS_PUBLIC&&$("vrThreat").checked)on.push("threats");if($("vrStat").value)on.push(`${STAT_LBL[$("vrStat").value]} ${$("vrDir").value==="up"?"≥":"≤"} ${$("vrDev").value}`);
+   if($("vrRolesOn").checked&&VR.roles.size)on.push([...VR.roles].join(", "));$("vrBarSum").textContent=on.join(" · ")+` · ${rows.length} shown`;}
+  const cols=[["rank","#"],["name","Pokemon"],["rel","Relevance"],["avg","Avg rank"],["votes","Voted by"],["d",ck?`vs R${ck}`:"Change"],["trend","Trend R1-R"+lastN()],
+    ["outlier","Outlier"],["usage","Ladder"]].concat(IS_PUBLIC?[]:[["threat","Threat"],["pool","Pool"]]).concat($("vrRolesOn").checked?[["roles","Roles"]]:[]).concat($("vrStatsCol").checked?STATS.map(k=>[k,STAT_LBL[k]]):[]);
+  let h=`<thead><tr>`+cols.map(([k,l])=>`<th data-k="${k}" class="${["rank","avg","votes","outlier","usage","pool","d","threat"].concat(STATS).includes(k)?"n":""}${VR.sort===k?" s"+(VR.asc?" asc":""):""}">${l}</th>`).join("")+
+    voters.map(v=>`<th class="vcol" title="${esc(v)}">${esc(v)}</th>`).join("")+`</tr></thead><tbody>`;
+  const nv=rr.voters.length;
+  for(const x of rows){
+    const {m,r,d}=x, [bg,fg]=heat(r.avg), dd=d==null?(ck?`<span class="vr-new">new</span>`:""):d>0?`<span class="vr-up">▲${d}</span>`:d<0?`<span class="vr-dn">▼${-d}</span>`:`<span style="color:var(--muted)">=</span>`;
+    h+=`<tr data-id="${m.id}" class="${VR.sel===m.id?"sel":""}"><td class="vr-rank"><span class="vr-tier t-${x.tier}" title="tier ${x.tier}">${x.tier}</span> ${r.rank}</td>`+
+      `<td><div class="vr-mon"><img src="${sprite(m.id)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><div><b>${esc(m.name)}</b><br>${typeTags(m)}</div></div></td>`+
+      `<td><div class="vr-rel"><div class="track"><i style="width:${(r.rel*100).toFixed(1)}%"></i></div>${r.rel.toFixed(2)}</div></td>`+
+      `<td class="n"><span class="vr-heat" style="background:${bg};color:${fg}">${r.avg??""}</span></td>`+
+      `<td class="n">${r.votes??""}<span style="color:var(--muted)">/${nv}</span></td><td class="n">${dd}</td><td>${spark(m)}</td>`+
+      `<td class="n" style="color:${(r.outlier||0)>.15?"var(--heat3)":"var(--muted)"}">${r.outlier!=null?Math.round(r.outlier*100)+"%":""}</td>`+
+      `<td class="n">${m.usage?(m.usage*100).toFixed(1)+"%":"<span style='color:var(--muted)'>-</span>"}</td>`+
+      (IS_PUBLIC?"":`<td class="n">${m.threat?`<span class="vr-badge" title="weight ${(m.threat.w*100).toFixed(1)}%">#${m.threat.pos}</span>`:""}</td>`+
+      `<td class="n">${m.pool||""}</td>`)+($("vrRolesOn").checked?`<td style="min-width:200px;max-width:340px;white-space:normal">${(m.roles||[]).map(([l,c])=>`<span class="rl" style="border-color:${ROLE_COL[c]||"#888"};${VR.roles.has(l)?`background:${ROLE_COL[c]||"#888"};color:#fff`:""}">${esc(l)}</span>`).join("")}</td>`:"")+($("vrStatsCol").checked?STATS.map(k=>{const v=statOf(m,k);if(v==null)return`<td></td>`;const b=baseAvg($("vrBase").value,rk),dv=b?Math.round(v-b[k][0]):null;
+        return `<td class="bs" title="${STAT_LBL[k]} ${v}${dv!=null?` (${dv>=0?"+":""}${dv} vs ${BASE_LBL[$("vrBase").value]})`:""}"><span style="${statStyle(v,k)}">${v}</span></td>`;}).join(""):"")+
+      voters.map(v=>{const k=(r.by||{})[v];if(k==null)return`<td class="vcell"></td>`;const [b2,f2]=heat(k);return`<td class="vcell" style="background:${b2};color:${f2}">${k}</td>`;}).join("")+`</tr>`;
+  }
+  h+=`</tbody>`;
+  $("vrTable").innerHTML=rows.length?h:`<tbody><tr><td class="vr-empty">Nothing matches these filters. Lower "Voted by at least", or clear the tier and type chips.</td></tr></tbody>`;
+  document.querySelectorAll("#vrTable th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(k==="trend")return;
+    if(VR.sort===k)VR.asc=!VR.asc;else{VR.sort=k;VR.asc=true;}vrSave();vrRender();});
+  document.querySelectorAll("#vrTable tbody tr[data-id]").forEach(tr=>tr.onclick=()=>vrOpen(tr.dataset.id));
+  document.querySelectorAll("#vrTiers .vr-chip").forEach(b=>{const on=VR.tiers.has(b.dataset.t);b.classList.toggle("on",on);b.style.background=on?"var(--accent)":"";});
+  document.querySelectorAll("#vrTypes .vr-chip").forEach(b=>{const on=VR.types.has(b.dataset.ty);b.classList.toggle("on",on);b.style.background=on?TYPE_COL[b.dataset.ty]:"";});
+}
+function vrRiver(rk){
+  const R=VR.data.rounds, endIdx=rk==="cur"?R.length-1:R.findIndex(r=>String(r.n)===rk), startIdx=Math.max(0,endIdx-9);
+  const span=R.slice(startIdx,endIdx+1), top=VR.data.mons.map(m=>({m,e:m.rounds[R[endIdx].n]})).filter(x=>x.e&&x.e.rank<=20).sort((a,b)=>a.e.rank-b.e.rank);
+  const W=1200,H=470,L=46,Rp=210,T=22,B=24,rows=24, x=i=>L+(span.length>1?i/(span.length-1):0)*(W-L-Rp), y=r=>T+(Math.min(r,rows)-1)/(rows-1)*(H-T-B);
+  let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="How the top 20 moved over the last rounds">`;
+  span.forEach((r,i)=>{g+=`<line x1="${x(i)}" x2="${x(i)}" y1="${T-8}" y2="${H-B+4}" stroke="var(--line)"/><text x="${x(i)}" y="${H-6}" text-anchor="middle" class="vr-px">R${r.n}</text>`;});
+  for(const k of [1,5,10,15,20])g+=`<text x="${L-12}" y="${y(k)+4}" text-anchor="end" class="rk">${k}</text>`;
+  for(const {m,e} of top){
+    const col={S:"var(--gold)",A:"var(--silver)",B:"var(--bronze)"}[tierOf(e.rank)]||"var(--slate)";
+    const pts=span.map((r,i)=>{const q=m.rounds[r.n];return q&&q.rank<=rows?[x(i),y(q.rank),q.rank]:null;});   // outside the chart: the line breaks
+    let d="",pen=false;pts.forEach(p=>{if(!p){pen=false;return;}d+=(pen?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1);pen=true;});
+    g+=`<g class="mon" data-id="${m.id}"><path class="ln" d="${d}" stroke="${col}"/>`+pts.filter(Boolean).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${p[2]>rows?2:3.4}" fill="${col}"><title>${esc(m.name)}: R-rank #${p[2]}</title></circle>`).join("")+
+      `<image href="${sprite(m.id)}" x="${x(span.length-1)+10}" y="${y(e.rank)-16}" width="32" height="32" style="image-rendering:pixelated"/>`+
+      `<text x="${x(span.length-1)+48}" y="${y(e.rank)+4}" class="nm">${e.rank}. ${esc(m.name)}</text></g>`;
+  }
+  g+=`</svg>`;
+  const box=$("vrRiver"); box.innerHTML=g;
+  box.querySelectorAll("g.mon").forEach(el=>{el.onmouseenter=()=>{box.classList.add("dim");el.classList.add("hl");};el.onmouseleave=()=>{box.classList.remove("dim");el.classList.remove("hl");};el.onclick=()=>vrOpen(el.dataset.id);el.style.cursor="pointer";});
+}
+function vrFacts(rk,ck){
+  const r=rk==="cur"?lastN():rk, c=ck||String(+r-1), mons=VR.data.mons, R=VR.data.rounds.map(x=>String(x.n)), nv=votersOf(r).length;
+  const F=[], add=(cls,m,title,line)=>{if(m)F.push({cls,m,title,line});};
+  const now=mons.filter(m=>m.rounds[r]), at=m=>m.rounds[r];
+  const moves=now.filter(m=>m.rounds[c]&&at(m).share>=.25).map(m=>({m,a:at(m),b:m.rounds[c],d:m.rounds[c].rank-at(m).rank}));
+  const up=moves.slice().sort((a,b)=>b.d-a.d)[0], dn=moves.slice().sort((a,b)=>a.d-b.d)[0];
+  if(up&&up.d>0)add("up",up.m,"Biggest climb",`#${up.b.rank} to #${up.a.rank} since R${c}`);
+  if(dn&&dn.d<0)add("down",dn.m,"Biggest drop",`#${dn.b.rank} to #${dn.a.rank} since R${c}`);
+  const split=now.filter(m=>at(m).share>=.5).sort((a,b)=>b.rounds[r].outlier-a.rounds[r].outlier)[0];
+  if(split)add("split",split,"Most divided voters",`${Math.round(at(split).outlier*100)}% of its votes are far from the rest`);
+  const fresh=now.filter(m=>!m.rounds[c]&&at(m).share>=.1).sort((a,b)=>at(a).rank-at(b).rank)[0];
+  if(fresh)add("new",fresh,"New on the list",`#${at(fresh).rank}, ranked by ${at(fresh).votes} voters`);
+  const top=now.slice().sort((a,b)=>at(a).rank-at(b).rank);
+  if(top[0])add("stat",top[0],"Number one",`average rank ${at(top[0]).avg}, ranked by ${at(top[0]).votes} of ${nv} voters`);
+  const prevR=R.slice(0,R.indexOf(r));
+  const hist=m=>prevR.filter(x=>m.rounds[x]).map(x=>m.rounds[x].rank);
+  const high=top.filter(m=>at(m).rank<=40&&hist(m).length>=3&&at(m).rank<Math.min(...hist(m))).sort((a,b)=>(at(a).rank-Math.min(...hist(a)))-(at(b).rank-Math.min(...hist(b))))[0];
+  if(high)add("up",high,"Best rank ever",`#${at(high).rank}, its best in ${hist(high).length+1} rounds (before: #${Math.min(...hist(high))})`);
+  const low=top.filter(m=>hist(m).length>=3&&at(m).share>=.25&&at(m).rank>Math.max(...hist(m))).sort((a,b)=>(Math.max(...hist(b))-at(b).rank)-(Math.max(...hist(a))-at(a).rank))[0];
+  if(low)add("down",low,"Lowest rank ever",`#${at(low).rank}, below its worst in ${hist(low).length} earlier rounds`);
+  const streak=m=>{let k=0;for(let i=R.indexOf(r);i>=0;i--){const q=m.rounds[R[i]];if(q&&q.rank<=10)k++;else break;}return k;};
+  const st=top.slice(0,10).map(m=>({m,k:streak(m)})).sort((a,b)=>b.k-a.k)[0];
+  if(st&&st.k>=2)add("stat",st.m,"Top-10 streak",`in the top 10 for ${st.k} rounds in a row`);
+  const back=top.find(m=>!m.rounds[c]&&hist(m).length>=1&&at(m).share>=.1);
+  if(back)add("new",back,"Back on the list",`#${at(back).rank} after missing R${c}`);
+  const first=m=>{const x=R.find(n=>m.rounds[n]);return x;};
+  const rise=top.filter(m=>at(m).share>=.25&&first(m)&&first(m)!==r&&R.indexOf(r)-R.indexOf(first(m))>=4).map(m=>({m,d:m.rounds[first(m)].rank-at(m).rank,f:first(m)})).sort((a,b)=>b.d-a.d)[0];
+  if(rise&&rise.d>0)add("up",rise.m,"Long climb",`#${rise.m.rounds[rise.f].rank} in R${rise.f}, #${at(rise.m).rank} now`);
+  const ladderFav=top.filter(m=>at(m).rank>25&&m.usage).sort((a,b)=>b.usage-a.usage)[0];
+  if(ladderFav)add("split",ladderFav,"Ladder favourite, voters disagree",`on ${(ladderFav.usage*100).toFixed(1)}% of ladder teams but #${at(ladderFav).rank} in the VR`);
+  const darling=top.slice(0,20).filter(m=>m.usage!=null).sort((a,b)=>a.usage-b.usage)[0];
+  if(darling)add("split",darling,"Voters' darling",`#${at(darling).rank} in the VR, only ${(darling.usage*100).toFixed(1)}% of ladder teams`);
+  const t20=top.slice(0,20).filter(m=>m.stats);
+  const fast=t20.slice().sort((a,b)=>b.stats.spe-a.stats.spe)[0], slow=t20.slice().sort((a,b)=>a.stats.spe-b.stats.spe)[0];
+  if(fast)add("stat",fast,"Fastest of the top 20",`base ${fast.stats.spe} Speed`);
+  if(slow)add("stat",slow,"Slowest of the top 20",`base ${slow.stats.spe} Speed, still #${at(slow).rank}`);
+  const t30=top.slice(0,30).filter(m=>m.stats), bst=m=>statOf(m,"bst");
+  const small=t30.slice().sort((a,b)=>bst(a)-bst(b))[0];
+  if(small)add("stat",small,"Most from the least",`#${at(small).rank} with a base stat total of ${bst(small)}, the lowest in the top 30`);
+  const big=t30.slice().sort((a,b)=>bst(b)-bst(a))[0];
+  if(big)add("stat",big,"Biggest stats in the top 30",`base stat total ${bst(big)}`);
+  const spread=now.filter(m=>at(m).share>=.5).map(m=>{const v=Object.values(at(m).by||{});return {m,lo:Math.min(...v),hi:Math.max(...v)};}).sort((a,b)=>(b.hi-b.lo)-(a.hi-a.lo))[0];
+  if(spread)add("split",spread.m,"Widest range of votes",`ranked anywhere from #${spread.lo} to #${spread.hi}`);
+  const solo=now.filter(m=>at(m).votes===1).sort((a,b)=>Object.values(at(a).by)[0]-Object.values(at(b).by)[0])[0];
+  if(solo){const [who,k]=Object.entries(at(solo).by)[0];add("new",solo,"A fan of one",`only ${who} ranked it, at #${k}`);}
+  const thr=IS_PUBLIC?null:mons.find(m=>m.threat&&m.threat.pos===1);
+  if(thr)add("you",thr,"Your builder's top threat",`the team builder plans around it first (${(thr.threat.w*100).toFixed(1)}% weight)`);
+  const pool=IS_PUBLIC?null:mons.filter(m=>m.pool).sort((a,b)=>b.pool-a.pool)[0];
+  if(pool)add("you",pool,"Your pool's favourite",`on ${pool.pool} of your teams`);
+  const types={};top.slice(0,20).forEach(m=>(m.types||[]).forEach(t=>(types[t]=types[t]||[]).push(m)));
+  const ty=Object.entries(types).sort((a,b)=>b[1].length-a[1].length)[0];
+  if(ty)add("stat",ty[1][0],`${ty[0]} is the type of the top 20`,`${ty[1].length} of the top 20 are ${ty[0]}, led by ${ty[1][0].name}`);
+  VR.facts=F; if(VR.factIdx==null||VR.factIdx>=F.length)VR.factIdx=0; factsShow(false);
+  if(!VR.factTimer){VR.factTimer=setInterval(()=>{const box=$("vrFacts");if(!box||!box.offsetParent||box.matches(":hover")||document.hidden)return;factsStep(1);},8000);
+    $("vrFactPrev").onclick=()=>factsStep(-1);$("vrFactNext").onclick=()=>factsStep(1);}
+}
+function factsPer(){const w=($("vrFacts")||{}).clientWidth||900;return Math.max(1,Math.min(4,Math.floor(w/260)));}
+function factsStep(d){const n=(VR.facts||[]).length,k=factsPer();if(!n)return;VR.factIdx=((VR.factIdx+d*k)%n+n)%n;factsShow(true);}
+function factsShow(anim){
+  const F=VR.facts||[],k=Math.min(factsPer(),F.length),box=$("vrFacts");if(!box)return;
+  const draw=()=>{const pick=Array.from({length:k},(_,i)=>F[(VR.factIdx+i)%F.length]);
+    box.innerHTML=pick.map(f=>`<div class="vr-fact ${f.cls}" data-id="${f.m.id}"><img src="${sprite(f.m.id)}" alt="" onerror="this.style.visibility='hidden'"><div><b>${esc(f.m.name)}</b><span>${esc(f.title)}: ${esc(f.line)}</span></div></div>`).join("");
+    box.querySelectorAll(".vr-fact").forEach(el=>el.onclick=()=>vrOpen(el.dataset.id));
+    $("vrFactsPos").textContent=F.length?`${Math.floor(VR.factIdx/k)+1} of ${Math.ceil(F.length/k)} · ${F.length} facts, a new set every 8 seconds`:"";
+    box.classList.remove("fade");};
+  if(anim){box.classList.add("fade");setTimeout(draw,300);}else draw();
+}
+
+// ---------- theme ----------
+function themeLabel(){const t=document.documentElement.dataset.theme||"auto";$("themeBtn").textContent={auto:"Theme: auto",light:"Theme: light",dark:"Theme: dark"}[t];}
+function cycleTheme(){const cur=document.documentElement.dataset.theme||"auto",nx={auto:"dark",dark:"light",light:"auto"}[cur];
+  if(nx==="auto")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=nx;
+  try{localStorage.setItem("theme",nx);}catch(e){} themeLabel(); if(VR.data&&$("vrRiver"))vrRender();}
+// ---------- base stats ----------
+const STATS=["hp","atk","def","spa","spd","spe","bst"], STAT_LBL={hp:"HP",atk:"Atk",def:"Def",spa:"SpA",spd:"SpD",spe:"Spe",bst:"Total"};
+const BASE_LBL={vr:"the VR average",pool:"the OU pool average",legal:"the all-legal average"};
+function statOf(m,k){if(!m.stats)return null;return k==="bst"?Object.values(m.stats).reduce((a,b)=>a+b,0):m.stats[k];}
+// red (low) -> yellow -> blue (high); a single stat spans 20-150, the total 300-650
+const SC_STOPS=[[0,[229,72,77]],[.3,[240,200,80]],[.46,[140,196,245]],[.6,[40,96,230]],[.73,[75,50,190]],[.86,[150,70,210]],[1,[255,255,255]]];   // red -> yellow -> blue -> indigo -> violet -> white
+function statT(v,k){const lo=k==="bst"?300:20, hi=k==="bst"?650:150; return Math.min(1,Math.max(0,(v-lo)/(hi-lo)));}
+function statColor(v,k){const t=statT(v,k);
+  for(let i=1;i<SC_STOPS.length;i++){const [a,ca]=SC_STOPS[i-1],[b,cb]=SC_STOPS[i];if(t<=b)return mix(ca,cb,(t-a)/(b-a));}
+  return SC_STOPS[SC_STOPS.length-1][1];}
+const SC_GRAD="linear-gradient(90deg,"+SC_STOPS.map(([t,c])=>`rgb(${c.join(",")}) ${t*100}%`).join(",")+")";
+function statStyle(v,k){const c=statColor(v,k),lum=.3*c[0]+.59*c[1]+.11*c[2];return `background:rgb(${c.join(",")});color:${lum>150?"#1b1b1b":"#fff"}`;}
+const _vrAvg={};
+function baseAvg(which,rk){
+  if(which==="pool")return VR.data.avg_pool; if(which==="legal")return VR.data.avg_legal;
+  const r=rk==="cur"||!rk?lastN():rk; if(_vrAvg[r])return _vrAvg[r];
+  const ms=VR.data.mons.filter(m=>m.stats&&m.rounds[r]&&m.rounds[r].share>=.25); if(!ms.length)return null;
+  const out={n:ms.length}; for(const k of STATS){const vs=ms.map(m=>statOf(m,k)),mu=vs.reduce((a,b)=>a+b,0)/vs.length;
+    out[k]=[Math.round(mu*10)/10,Math.round(Math.sqrt(vs.reduce((a,b)=>a+(b-mu)**2,0)/vs.length)*10)/10];}
+  return _vrAvg[r]=out;}
+function cycleBase(){const o=["vr","pool","legal"],v=$("vrBase").value;$("vrBase").value=o[(o.indexOf(v)+1)%3];vrSave();
+  if(VR.sel)mvRender(monOf(VR.sel));}
+const ROLE_COL={"Spikes":"#b07d2b","Core":"#4c6ef5","Setup Sweepers":"#d9480f","Baton Pass":"#ae3ec9","Status":"#2b8a3e","Status Absorbers":"#0b7285","Supporters":"#5c7cfa"};
+function roleChips(m){const r=m.roles||[];if(!r.length)return"";
+  return `<div class="mv-roles">`+r.map(([l,c,n])=>`<span style="border-color:${ROLE_COL[c]||"#888"}" onclick="roleView('${esc(l).replace(/'/g,"\\'")}')" title="${esc(c)}${n?": "+esc(n):""} (ADV OU Teambuilding Compendium). Click for every Pokemon with this role"><i style="background:${ROLE_COL[c]||"#888"}"></i>${esc(l)}${n?` <small>${esc(n)}</small>`:""}</span>`).join("")+`</div>`;}
+// ---------- replay lab: Pokemon Elo and players ----------
+const LAB={data:null,sort:{elo:["elo",false],players:["elo",false]},sel:null};
+function labLoad(cb){
+  if(LAB.data&&LAB.data.ready&&!LAB.data.building){cb&&cb();return;}
+  api("/api/lab").then(d=>{LAB.data=d;cb&&cb();if(d.building)setTimeout(()=>labLoad(()=>{if(VR.view==="elo"||VR.view==="players")labRender();if(VR.sel)mvRender(monOf(VR.sel));}),5000);}).catch(e=>toast(e.message));}
+function labRender(){
+  if(!LAB.data){$("vrTitle").textContent="Pokemon Info";$("vrSub").textContent="Loading...";labLoad(labRender);return;}
+  const d=LAB.data;
+  if(!d.ready){const msg=`Reading every tournament replay for the first time (${esc(d.status||"working")}). This takes a few minutes once.`;
+    $(VR.view==="elo"?"elTable":"plTable").innerHTML=`<tbody><tr><td class="vr-empty">${msg}</td></tr></tbody>`;return;}
+  if(VR.view==="elo")eloRender();else playersRender();
+}
+function sortRows(rows,key,asc,get){rows.sort((a,b)=>{const A=get(a,key),B=get(b,key);return ((A??-1e9)<(B??-1e9)?-1:(A??-1e9)>(B??-1e9)?1:0)*(asc?1:-1);});return rows;}
+function thSort(view,cols,tableId){
+  document.querySelectorAll(`#${tableId} th[data-k]`).forEach(th=>th.onclick=()=>{const k=th.dataset.k,s=LAB.sort[view];
+    LAB.sort[view]=s[0]===k?[k,!s[1]]:[k,["name","rank"].includes(k)];labRender();});}
+function eloRender(){
+  const d=LAB.data,min=+$("elMin").value,q=$("elQ").value.trim().toLowerCase(); $("elMinV").textContent=min;
+  $("vrTitle").textContent="Pokemon Info: Pokemon Elo";$("vrSub").textContent=`${(d.games||0).toLocaleString()} tournament games, read ${esc(d.built||"")}`;
+  let rows=Object.entries(d.mons).map(([id,x])=>({id,name:monOf(id).name,...x,vr:monOf(id).cur_rank})).filter(x=>x.games>=min&&(!q||x.name.toLowerCase().includes(q)));
+  const [k,asc]=LAB.sort.elo; sortRows(rows,k,asc,(r,k)=>k==="name"?r.name:r[k]);
+  const cols=[["rank","#"],["name","Pokemon"],["plain","Plain Elo"],["elo","Team Elo"],["duel","Duel Elo"],["games","Games"],["winrate","Win %"],["above","Above expected"],["user","Users' rating"],["mates","Teammates' Elo"],["vr","VR rank"]];
+  const eColor=v=>statStyle(Math.max(20,Math.min(150,20+(v-1350)/300*130)),"spe");
+  let h=`<thead><tr>`+cols.map(([c,l])=>`<th data-k="${c}" title="${esc(ELO_TIPS[c]||"")}" class="${c==="name"?"":"n"}${k===c?" s"+(asc?" asc":""):""}">${l}</th>`).join("")+`</tr></thead><tbody>`;
+  rows.forEach((r,i)=>{h+=`<tr data-id="${r.id}"><td class="n">${k==="elo"&&!asc?i+1:(r.rank||"")}</td><td><div class="vr-mon"><img src="${sprite(r.id)}" alt="" loading="lazy"><div><b>${esc(r.name)}</b><br>${typeTags(monOf(r.id))}</div></div></td>`+
+    `<td class="n"><span class="vr-heat" style="${eColor(r.plain??r.elo)}">${Math.round(r.plain??r.elo)}</span></td><td class="n"><span class="vr-heat" style="${eColor(r.elo)}">${Math.round(r.elo)}</span></td><td class="n"><span class="vr-heat" style="${eColor(r.duel)}">${Math.round(r.duel)}</span></td>`+
+    `<td class="n">${r.games.toLocaleString()}</td><td class="n">${Math.round(r.winrate*100)}%</td>`+
+    `<td class="n" style="color:${r.above>=0?"#3b82f6":"#e5484d"};font-weight:700">${r.above>=0?"+":""}${(r.above*100).toFixed(1)}%</td>`+
+    `<td class="n">${Math.round(r.user)}</td><td class="n">${Math.round(r.mates)}</td><td class="n">${r.vr?"#"+r.vr:""}</td></tr>`;});
+  $("elTable").innerHTML=rows.length?h+`</tbody>`:`<tbody><tr><td class="vr-empty">No Pokemon with that many games.</td></tr></tbody>`;
+  thSort("elo",cols,"elTable");
+  document.querySelectorAll("#elTable tbody tr[data-id]").forEach(tr=>tr.onclick=()=>vrOpen(tr.dataset.id));
+}
+const ELO_TIPS={
+  rank:"Place by Team Elo (only Pokemon with 20+ games get a number).",
+  name:"Click a Pokemon for its page.",
+  plain:"The plain team-game rating (like League, Counter-Strike or Overwatch matchmaking): every Pokemon that came out counts the same, and its rating is whatever best explains all the wins and losses of the teams it was on, given the other Pokemon's ratings. No other factors: not the players, not turns on the field, not damage.",
+  elo:"Plain Elo plus one correction: the prediction also uses the two players' ratings, so a strong player's Pokemon do not get the credit for the player (and upsets move it most). Every Pokemon on the team still gets the same change.",
+  duel:"How well it holds its ground one-on-one: whenever two Pokemon face each other and one leaves (faints, switches or is Roared out), the one that stayed wins. A switch-out counts as a loss even when it was the right play, so pivots score low and walls / sweepers that stay in score high.",
+  games:"Replays it appeared in. Small samples are noisy: use the Games slider.",
+  winrate:"How often its team won those games.",
+  above:"Its win rate minus what the two players' ratings alone predicted. +5% = its teams win 5 points more often than the players' skill explains. Simpler but rougher than Team Elo (ignores the rest of the team).",
+  user:"Average rating of the players who bring it. High here but low Team Elo: good players like it but it is not winning them games (overrated, or hard to use).",
+  mates:"Average Team Elo of its teammates. If high, check its own Team Elo is high on its own merit, not just from strong teams.",
+  vr:"Its current place in the players' Viability Rankings. A big gap from Team Elo = the replays and the voters disagree."};
+const PL_TIPS={name:"Click a player for the full breakdown and to filter the Pokemon pages to their games.",elo:"Rating now: starts from the Elo Project sheet (or 1000) and is updated by every replay in upload order.",
+  elo_project:"The ADV OU Elo Project rating (sheet about a year old).",games:"Tournament replays they played.",winrate:"Share of those games won.",
+  luck:"Lucky breaks minus unlucky ones beyond what the move data expects, per game. +1 = one extra lucky break every game.",
+  d_crit:"Critical hits their moves landed / expected (1/16 per hit, 1/8 for high-crit moves).",f_crit:"Critical hits they took / expected.",
+  d_miss:"Times their moves missed / expected from accuracy.",f_miss:"Times the foe's moves missed them / expected.",
+  d_sec:"Secondary status they inflicted (burn, freeze, paralysis, poison) / expected.",f_sec:"Secondary status they suffered / expected.",
+  d_flinch:"Flinches they caused / expected (only when the target had not moved yet).",f_flinch:"Times they flinched / expected.",
+  d_fullpara:"Turns their paralysed Pokemon were fully paralysed / expected (1/4 per turn).",frz_turns:"Average turns a frozen Pokemon of theirs stayed stuck (× = how many freezes).",
+  slp_turns:"Average turns their Pokemon slept after a foe's sleep move (expected about 2.5; Rest not counted).",
+  l1:"Share of choices matching level 1 (blue: direct play), 2 (violet: playing around the foe's direct play), 3 (gold), 4 (red), none (grey). Rough model: types, base stats, common moves.",
+  regret:"How much better the best option was against what the opponent really did (share of a Pokemon's HP). Lower = better reads."};
+const LUCK_LBL={crit:"Crits",miss:"Misses",sec:"Secondary status",flinch:"Flinches",drop:"Stat drops on foe",raise:"Stat raises",fullpara:"Full paralysis",confhit:"Confusion self-hits"};
+function titleBadge(t){const cls={S:"t-S",A:"t-A",B:"t-B",C:"t-C"}[t];return cls?`<span class="vr-tier ${cls}" title="${{S:"Master",A:"Elite",B:"Advanced",C:"Ace"}[t]} Trainer (Elo Project)" style="width:18px;height:18px;font-size:11px">${t}</span>`:"";}
+function lvBar(l){if(!l)return"";const C=["#8a8a8a55","#3b82f6","#8e5bd8","#d4a017","#e5484d"];const order=[1,2,3,4,0];
+  return `<div class="lvbar" title="${order.map(i=>`${i?"level "+i:"none"}: ${Math.round(l[i]*100)}%`).join(", ")}">`+order.map(i=>`<i style="width:${l[i]*100}%;background:${C[i]}"></i>`).join("")+`</div>`;}
+function luckCell(v){const [o,e]=v;return `<span title="happened ${o}, expected ${e.toFixed(1)}">${o}<small style="color:var(--muted)">/${e.toFixed(1)}</small></span>`;}
+function playersRender(){
+  const d=LAB.data,min=+$("plMin").value,q=$("plQ").value.trim().toLowerCase(); $("plMinV").textContent=min;
+  $("vrTitle").textContent="Pokemon Info: Players";$("vrSub").textContent=`${Object.keys(d.players).length.toLocaleString()} players in ${(d.games||0).toLocaleString()} tournament games`;
+  let rows=Object.entries(d.players).map(([k,p])=>({k,...p})).filter(p=>p.games>=min&&(!q||p.name.toLowerCase().includes(q)));
+  const [sk,asc]=LAB.sort.players;
+  const get=(r,k)=>k==="name"?r.name.toLowerCase():k==="l1"?(r.levels||[])[1]:k==="l2"?((r.levels||[])[2]||0)+((r.levels||[])[3]||0)+((r.levels||[])[4]||0):k.startsWith("d_")?(r.detail[k.slice(2)]||[0])[0]-(r.detail[k.slice(2)]||[0,0])[1]:k.startsWith("f_")?(r.detail[k.slice(2)]||[0,0,0])[2]-(r.detail[k.slice(2)]||[0,0,0,0])[3]:r[k];
+  sortRows(rows,sk,asc,get);
+  const luck=$("plLuckCols").checked, lv=$("plLvCols").checked;
+  const cols=[["name","Player"],["elo","Rating now"],["elo_project","Elo Project"],["games","Games"],["winrate","Win %"],["luck","Luck / game"]]
+    .concat(luck?[["d_crit","Crits landed"],["f_crit","Crits taken"],["d_miss","Own misses"],["f_miss","Foe misses"],["d_sec","Status landed"],["f_sec","Status taken"],["d_flinch","Flinches caused"],["f_flinch","Flinched"],["d_fullpara","Full paras"],["frz_turns","Frozen turns"],["slp_turns","Asleep turns"]]:[])
+    .concat(lv?[["l1","Decision levels"],["regret","Regret"]]:[]);
+  let h=`<thead><tr>`+cols.map(([c,l])=>`<th data-k="${c}" title="${esc(PL_TIPS[c]||"")}" class="${c==="name"||c==="l1"?"":"n"}${sk===c?" s"+(asc?" asc":""):""}">${l}</th>`).join("")+`</tr></thead><tbody>`;
+  for(const r of rows.slice(0,600)){
+    const D=r.detail, lk=r.luck;
+    h+=`<tr data-k="${esc(r.k)}" class="${LAB.sel===r.k?"sel":""}"><td><b>${esc(r.name)}</b> ${titleBadge(r.title)}</td><td class="n">${r.elo?Math.round(r.elo):""}</td><td class="n">${r.elo_project?Math.round(r.elo_project):""}</td>`+
+      `<td class="n">${r.games}</td><td class="n">${Math.round(r.winrate*100)}%</td>`+
+      `<td class="n" style="font-weight:700;color:${lk>=0?"#3b82f6":"#e5484d"}">${lk>=0?"+":""}${lk.toFixed(2)}</td>`+
+      (luck?[["crit",0],["crit",2],["miss",0],["miss",2],["sec",0],["sec",2],["flinch",0],["flinch",2],["fullpara",0]].map(([k2,o])=>`<td class="n">${luckCell([D[k2][o],D[k2][o+1]])}</td>`).join("")+
+        `<td class="n">${r.frz_turns??""}${r.freezes?`<small style="color:var(--muted)"> ×${r.freezes}</small>`:""}</td><td class="n">${r.slp_turns??""}${r.sleeps?`<small style="color:var(--muted)"> ×${r.sleeps}</small>`:""}</td>`:"")+
+      (lv?`<td style="min-width:140px">${lvBar(r.levels)}</td><td class="n">${r.regret??""}</td>`:"")+`</tr>`;
+  }
+  $("plTable").innerHTML=rows.length?h+`</tbody>`:`<tbody><tr><td class="vr-empty">No players with that many games.</td></tr></tbody>`;
+  thSort("players",cols,"plTable");
+  document.querySelectorAll("#plTable tbody tr[data-k]").forEach(tr=>tr.onclick=()=>{LAB.sel=tr.dataset.k;playerDetail();playersRender();});
+  playerDetail();
+}
+function playerDetail(){
+  const box=$("plDetail"),p=LAB.sel&&LAB.data.players[LAB.sel]; if(!p){box.innerHTML="";return;}
+  const rows=Object.entries(LUCK_LBL).map(([k,l])=>{const [mo,me,fo,fe]=p.detail[k];const sign=["miss","fullpara","confhit"].includes(k)?-1:1;
+    const mine=k==="fullpara"||k==="confhit"?"Happened to them":"By their moves", theirs=k==="fullpara"||k==="confhit"?"Happened to the foe":"By the foe's moves";
+    const d1=(mo-me)*sign,d2=(fo-fe)*sign;
+    return `<tr><td>${l}</td><td class="n">${mo} / ${me.toFixed(1)}</td><td class="n" style="color:${d1>=0?"#3b82f6":"#e5484d"}">${d1>=0?"+":""}${d1.toFixed(1)}</td><td class="n">${fo} / ${fe.toFixed(1)}</td><td class="n" style="color:${-d2>=0?"#3b82f6":"#e5484d"}">${-d2>=0?"+":""}${(-d2).toFixed(1)}</td></tr>`;}).join("");
+  box.innerHTML=`<div class="pl-card"><div class="hd"><b>${esc(p.name)}</b> ${titleBadge(p.title)}<span>${p.games} games, ${Math.round(p.winrate*100)}% won · rating now ${p.elo?Math.round(p.elo):"-"}${p.elo_project?` (Elo Project ${Math.round(p.elo_project)}, peak ${Math.round(p.peak)}, ${p.project_games} games)`:""}</span>
+    <button onclick="setPlayer('${esc(p.name).replace(/'/g,"\\'")}');toast('Pokemon pages now show ${esc(p.name).replace(/'/g,"")}\\'s tournament games.')">Use as the tournament player on Pokemon pages</button><button onclick="LAB.sel=null;playersRender()">✕</button></div>
+    <div class="pl-grid"><table class="mv-split"><tr><th></th><th>Their side: happened / expected</th><th>for them</th><th>Foe's side</th><th>for them</th></tr>${rows}</table>
+    <div><h4>Luck per game: <span style="color:${p.luck>=0?"#3b82f6":"#e5484d"}">${p.luck>=0?"+":""}${p.luck.toFixed(2)}</span></h4>
+    <p class="mv-note">Frozen: ${p.freezes} time(s)${p.frz_turns!=null?`, ${p.frz_turns} turns stuck on average`:""}. Put to sleep by the foe: ${p.sleeps} time(s)${p.slp_turns!=null?`, ${p.slp_turns} turns asleep on average (expected about 2.5)`:""}. Contact abilities (Static, Flame Body...) triggered for them: ${p.procs}.</p>
+    <h4>Decision levels (${p.decisions} choices)</h4>${lvBar(p.levels)}<p class="mv-note">${p.levels?[1,2,3,4,0].map(i=>`${i?"level "+i:"none"} ${Math.round(p.levels[i]*100)}%`).join(" · "):""}${p.regret!=null?` · regret ${p.regret}`:""}</p></div></div></div>`;
+}
+function monEloChip(id){const x=LAB.data&&LAB.data.mons&&LAB.data.mons[id];if(!x)return"";
+  return `<div class="mv-stat" title="Plain Elo ${Math.round(x.plain??x.elo)} · Team Elo (players' skill taken out) ${Math.round(x.elo)} · Duel Elo ${Math.round(x.duel)}"><b>${Math.round(x.plain??x.elo)}</b><span>Pokemon Elo · team ${Math.round(x.elo)}${x.rank?` #${x.rank}`:""}</span></div>`;}
+// ---------- speed tiers ----------
+const SPD={mode:"base",data:null};
+function setVrView(v){VR.view=v;try{localStorage.setItem("vrView",v);}catch(e){}
+  const V={rank:"vrRankView",speed:"vrSpeedView",elo:"vrEloView",players:"vrPlayersView",replays:"vrReplaysView"};
+  if(v==="replays"&&!window.replaysRender)v="rank";
+  for(const [k,id] of Object.entries(V)){$(id).style.display=k===v?"block":"none";}
+  $("vwRank").classList.toggle("on",v==="rank");$("vwSpeed").classList.toggle("on",v==="speed");$("vwElo").classList.toggle("on",v==="elo");$("vwPlayers").classList.toggle("on",v==="players");$("vwReplays").classList.toggle("on",v==="replays");
+  if(v==="speed")spdRender();else if(v==="elo"||v==="players")labRender();else if(v==="replays")window.replaysRender();else vrRender();}
+function spdSave(){try{localStorage.setItem("spd",JSON.stringify({mode:SPD.mode,min:$("spMin").value,share:$("spShare").value,boost:$("spBoost").value,round:$("spRound").value}));}catch(e){}}
+function spdInit(){
+  const R=VR.data.rounds;
+  $("spRound").innerHTML=`<option value="cur">the current blend</option>`+R.slice().reverse().map(r=>`<option value="${r.n}">R${r.n}</option>`).join("");
+  $("spRound").value=String(R[R.length-1].n);
+  try{const s=JSON.parse(localStorage.getItem("spd")||"null");if(s){SPD.mode=s.mode||"base";$("spMin").value=s.min;$("spShare").value=s.share;$("spBoost").value=s.boost||"0";if(s.round)$("spRound").value=s.round;}}catch(e){}
+  ["spMin","spShare","spBoost","spRound","spFind"].forEach(id=>$(id).oninput=()=>spdRender());
+  ["elMin","elQ","plMin","plQ","plLuckCols","plLvCols"].forEach(id=>$(id).oninput=()=>labRender());
+  let v="rank";try{v=localStorage.getItem("vrView")||"rank";}catch(e){} if(v!=="rank")setVrView(v);
+}
+function spdRender(){
+  if(!VR.data)return;
+  if(SPD.mode==="spread"&&!SPD.data){$("spdChart").innerHTML=`<div class="mv-none">Loading the spreads...</div>`;
+    api("/api/speed").then(d=>{SPD.data=d;spdRender();}).catch(e=>toast(e.message));return;}
+  spdSave();
+  const sp=SPD.mode==="spread", min=+$("spMin").value/100, shareMin=+$("spShare").value/100, rk=$("spRound").value, boost=+$("spBoost").value, q=$("spFind").value.trim().toLowerCase();
+  $("spMinV").textContent=$("spMin").value+"%"; $("spShareV").textContent=$("spShare").value+"%";
+  $("spBase").classList.toggle("on",!sp); $("spSpread").classList.toggle("on",sp); $("spShareL").style.display=sp?"":"none";
+  const mult=boost===-1?.25:boost===1?1.5:boost===2?2:1;
+  const mons=VR.data.mons.filter(m=>{const r=rowOf(m,rk);return r&&(r.share||0)>=min&&m.stats;});
+  const tiers=new Map(); let n=0;
+  for(const m of mons){
+    let items;
+    if(!sp) items=[[m.stats.spe,null,""]];
+    else{const rows=(SPD.data.mons||{})[m.id]||[]; items=rows.filter(r=>r[1]>=shareMin); if(!items.length&&rows.length)items=[rows[0]];}
+    for(const [v,share,label] of items){const s=Math.floor(v*mult);if(!tiers.has(s))tiers.set(s,[]);tiers.get(s).push({m,share,label});n++;}
+  }
+  const keys=[...tiers.keys()].sort((a,b)=>b-a), mx=keys[0]||1;
+  $("vrTitle").textContent="Pokemon Info: Speed tiers";
+  $("vrSub").textContent=`${mons.length} Pokemon, ${n} entries, ${keys.length} speed tiers`+(sp?` (Smogon ${SPD.data.file.replace(/\.json$/,"")})`:"");
+  $("spdChart").innerHTML=keys.length?keys.map(v=>{const t=Math.max(.03,sp||boost?statTB(v,"spe"):statT(v,"spe")),w=v/mx;
+    const list=tiers.get(v).sort((a,b)=>(b.share||0)-(a.share||0)||(a.m.cur_rank||999)-(b.m.cur_rank||999));
+    return `<div class="spd-row"><span class="v">${v}</span><div class="bar"><i style="width:${w*100}%;background:${SC_GRAD};background-size:${100/t}% 100%"></i></div><div class="mons">`+
+      list.map(x=>{const hit=q&&x.m.name.toLowerCase().includes(q);return `<span class="spd-mon${hit?" hl":q?" dim":""}" onclick="vrOpen('${x.m.id}')" title="${esc(x.m.name)}${x.label?": "+esc(x.label)+`, ${(x.share*100).toFixed(1)}% of its sets`:""}"><img src="/sprites/${x.m.id}.png" alt="" loading="lazy">${esc(x.m.name)}${x.share!=null?` <small>${x.label.replace(/ Spe EVs, (\w+) nature/,(a,b)=>b==="positive"?"+":b==="negative"?"−":"")} · ${Math.round(x.share*100)}%</small>`:""}</span>`;}).join("")+`</div></div>`;}).join("")
+    :`<div class="mv-none">Nothing to show: lower "voted by at least".</div>`;
+  $("spdHint").textContent=sp?"Level 100 Speed for each spread in Smogon's monthly stats (31 IVs assumed; Smogon does not record IVs). Spreads that give the same Speed are merged; the chip shows the Speed EVs (+ / − = Speed-raising / lowering nature) and the share of its sets. Click a Pokemon for its page.":
+    "Base Speed of the Pokemon the voters ranked. Switch to Common spreads for real Speed stats; Boosts multiply every Speed (+1 = x1.5, +2 = x2, paralysis = x0.25).";
+}
+function vrRolesPanel(){
+  const box=$("vrRolesBox"); if(!$("vrRolesOn").checked||!VR.data.roles){box.style.display="none";return;}
+  box.style.display="block"; const cats={};
+  for(const r of VR.data.roles)(cats[r.cat]=cats[r.cat]||[]).push(r);
+  box.innerHTML=`<div class="top"><b>Roles</b> <span style="color:var(--muted)">(ADV OU Teambuilding Compendium; keep Pokemon with</span>
+    <select id="vrRmode"><option value="any">any</option><option value="all">all</option></select><span style="color:var(--muted)">of the checked roles)</span>
+    <button onclick="VR.roles.clear();vrSave();vrRender()">Clear</button></div>`+
+    Object.entries(cats).map(([c,rs])=>`<div class="grp"><b style="color:${ROLE_COL[c]||"var(--muted)"}">${esc(c)}</b>`+rs.map(r=>`<label><input type="checkbox" data-role="${esc(r.label)}" ${VR.roles.has(r.label)?"checked":""}>${esc(r.label)} <small style="color:var(--muted)">${r.members.length}</small> <a href="#" data-rv="${esc(r.label)}" title="Every Pokemon with this role" style="color:var(--accent);text-decoration:none">↗</a></label>`).join("")+`</div>`).join("");
+  $("vrRmode").value=VR.rmode; $("vrRmode").onchange=e=>{VR.rmode=e.target.value;vrSave();vrRender();};
+  box.querySelectorAll("input[data-role]").forEach(i=>i.onchange=()=>{i.checked?VR.roles.add(i.dataset.role):VR.roles.delete(i.dataset.role);vrSave();vrRender();});
+  box.querySelectorAll("a[data-rv]").forEach(a=>a.onclick=e=>{e.preventDefault();roleView(a.dataset.rv);});
+}
+function roleView(label){
+  const r=(VR.data.roles||[]).find(x=>x.label===label); if(!r)return;
+  VR.sel=null; $("vrList").style.display="none"; $("vrMon").style.display="block"; $("monBg").classList.remove("on"); window.scrollTo(0,0);
+  const rk=lastN(), rows=r.members.map(([id,name,types,tier,note])=>{const m=VR.data.mons.find(x=>x.id===id);return {id,name,types,tier,note,rank:m&&m.cur_rank,usage:m&&m.usage||0};})
+    .sort((a,b)=>(a.rank||999)-(b.rank||999)||b.usage-a.usage);
+  $("vrMon").innerHTML=`<div class="mv-top"><button class="back" onclick="vrClose()">All Pokemon</button><div><h2 class="vr-px">${esc(r.label)}</h2>
+    <div style="color:var(--muted);font-size:13px">${esc(r.cat)} · ${r.members.length} Pokemon in the ADV OU Teambuilding Compendium, best ranked first (VR rank now, Smogon usage)</div></div>
+    <button class="back" style="margin-left:auto" onclick="VR.roles=new Set(['${esc(label).replace(/'/g,"\\'")}']);$('vrRolesOn').checked=true;vrSave();vrClose()">Filter the list by this role</button></div>
+    <div class="rv-grid">`+rows.map(x=>`<div class="rv-card${x.tier==="OU"?"":" non"}" onclick="vrOpen('${x.id}')"><img src="/sprites/${x.id}.png" alt="" loading="lazy"><div>
+      <div class="nm">${esc(x.name)}</div><div>${(x.types||[]).map(t=>`<span class="vr-type" style="background:${TYPE_COL[t]||"#888"}">${t}</span>`).join("")}</div>
+      <div class="meta">${x.rank?"VR #"+x.rank:"not ranked"}${x.usage?` · ${(x.usage*100).toFixed(1)}% usage`:""}${x.tier!=="OU"?" · Non-OU":""}${x.note?` · ${esc(x.note)}`:""}</div></div></div>`).join("")+`</div>`;
+}
+// ---------- stats in battle: level 100, from a spread ----------
+const NATURES={Lonely:["atk","def"],Brave:["atk","spe"],Adamant:["atk","spa"],Naughty:["atk","spd"],Bold:["def","atk"],Relaxed:["def","spe"],Impish:["def","spa"],Lax:["def","spd"],
+  Timid:["spe","atk"],Hasty:["spe","def"],Jolly:["spe","spa"],Naive:["spe","spd"],Modest:["spa","atk"],Mild:["spa","def"],Quiet:["spa","spe"],Rash:["spa","spd"],
+  Calm:["spd","atk"],Gentle:["spd","def"],Sassy:["spd","spe"],Careful:["spd","spa"]};
+function battleStats(base,sp){const o={},n=NATURES[sp.nature]||[];
+  for(const k of ["hp","atk","def","spa","spd","spe"]){const b=base[k],iv=sp.ivs[k]??31,ev=sp.evs[k]||0,x=Math.floor((2*b+iv+Math.floor(ev/4)));
+    o[k]=k==="hp"?(b===1?1:x+110):Math.floor((x+5)*(n[0]===k?1.1:n[1]===k?.9:1));}
+  o.bst=["hp","atk","def","spa","spd","spe"].reduce((a,k)=>a+o[k],0); return o;}
+function statTB(v,k){const [lo,hi]=k==="hp"?[220,480]:k==="bst"?[1100,2000]:[100,430];return Math.min(1,Math.max(0,(v-lo)/(hi-lo)));}
+const SP_SRC=[["smogon","Smogon usage"],["sets","gen3ou_sets.txt"],["teams","Your teams"],["samples","Sample teams"]];
+function spLabel(sp,src){const ev=["hp","atk","def","spa","spd","spe"].filter(k=>sp.evs[k]).map(k=>`${sp.evs[k]} ${STAT_LBL[k]}`).join(" / ")||"no EVs",
+  iv=Object.entries(sp.ivs||{}).filter(([k,v])=>v!==31).map(([k,v])=>`${v} ${STAT_LBL[k]}`).join(" / ");
+  return `${sp.nature}: ${ev}${iv?` (IVs ${iv})`:""}${src==="smogon"?` · ${(sp.share*100).toFixed(1)}%`:` · ${sp.n}x${sp.labels&&sp.labels.length?" "+sp.labels.join(", "):""}`}`;}
+function spPick(id){const S=VR.sp&&VR.sp.id===id&&VR.sp.data; if(!S)return null;
+  if(VR.spread){const [src,i]=VR.spread.split(":");if(S[src]&&S[src][+i])return S[src][+i];}
+  for(const [src] of SP_SRC)if(S[src]&&S[src].length){VR.spread=src+":0";return S[src][0];}
+  return {nature:"Serious",evs:{},ivs:{}};}
+function setBMode(on){VR.bmode=on;try{localStorage.setItem("bmode",on?"1":"");}catch(e){}if(VR.sel)mvRender(monOf(VR.sel));}
+try{VR.bmode=!!localStorage.getItem("bmode");}catch(e){}
+function basePanel(m){
+  if(!m.stats)return"";
+  const seg=`<span class="seg"><button class="${VR.bmode?"":"on"}" onclick="setBMode(false)">Base</button><button class="${VR.bmode?"on":""}" onclick="setBMode(true)" title="Level 100 stats with a spread">In battle</button></span>`;
+  if(VR.bmode){
+    if(!VR.sp||VR.sp.id!==m.id){if(!VR.spBusy){VR.spBusy=m.id;api("/api/spreads?id="+encodeURIComponent(m.id)).then(d=>{VR.spBusy=null;VR.sp={id:m.id,data:d};if(VR.sel===m.id)mvRender(m);}).catch(()=>{VR.spBusy=null;});}
+      return `<div class="mv-base"><div class="hd"><span>Stats in battle</span>${seg}</div><div class="mv-none">Loading spreads...</div></div>`;}
+    const S=VR.sp.data, sp=spPick(m.id), st=battleStats(m.stats,sp), n=NATURES[sp.nature]||[];
+    const opts=SP_SRC.filter(([k])=>S[k]&&S[k].length).map(([k,l])=>`<optgroup label="${l}">`+S[k].map((x,i)=>`<option value="${k}:${i}" ${VR.spread===k+":"+i?"selected":""}>${esc(spLabel(x,k))}</option>`).join("")+`</optgroup>`).join("");
+    return `<div class="mv-base"><div class="hd"><span>Stats in battle (level 100)</span>${seg}</div>`+
+      (opts?`<select onchange="VR.spread=this.value;mvRender(monOf('${m.id}'))" title="Spreads from Smogon usage and your set files">${opts}</select>`:`<div class="mv-none" style="padding:2px">No spreads found; neutral nature, no EVs.</div>`)+
+      STATS.map(k=>{let tt;const v=st[k],ev=k==="bst"?"":(sp.evs[k]||0)+(n[0]===k?"+":n[1]===k?"−":"");
+        return `<div class="bs-row${k==="bst"?" tot":""}"><span class="k">${STAT_LBL[k]}</span><span class="v">${v}</span><div class="t"><i style="width:${(tt=Math.max(.04,statTB(v,k)))*100}%;background:${SC_GRAD};background-size:${100/tt}% 100%"></i></div>`+
+          `<span class="d" style="color:${n[0]===k?"#3b82f6":n[1]===k?"#e5484d":"var(--muted)"}" title="EVs (+ / − = nature)">${ev}</span></div>`;}).join("")+`</div>`;
+  }
+  const which=$("vrBase").value, b=baseAvg(which,$("vrRound").value);
+  return `<div class="mv-base"><div class="hd"><span>Base stats ${seg}</span><button onclick="cycleBase()" title="Compare with another average">vs ${BASE_LBL[which].replace("the ","")}${b?` (${b.n})`:""}</button></div>`+
+    STATS.map(k=>{let tt;const v=statOf(m,k),dv=b?Math.round(v-b[k][0]):null;
+      return `<div class="bs-row${k==="bst"?" tot":""}"><span class="k">${STAT_LBL[k]}</span><span class="v">${v}</span><div class="t"><i style="width:${(tt=Math.max(.04,statT(v,k)))*100}%;background:${SC_GRAD};background-size:${100/tt}% 100%"></i></div>`+
+        `<span class="d" style="color:${dv==null?"var(--muted)":dv>=0?"#3b82f6":"#e5484d"}" title="${b?`${BASE_LBL[which]}: ${b[k][0]} (spread ${b[k][1]})`:""}">${dv==null?"":(dv>=0?"+":"")+dv}</span></div>`;}).join("")+`</div>`;
+}
+// ---------- the Pokemon page's sprites: its front sprite facing its own back sprite, as in a Gen 3 battle ----------
+var SPRB=window.SPRB_OVERRIDE||((k,id)=>`/sprites/${k}/${id}.png`);
+function arenaHTML(m){return `<div class="arena" id="arena" aria-label="${esc(m.name)}, front and back sprites">
+  <img class="foe" src="${SPRB("front",m.id)}" alt="" onerror="this.src='/sprites/${m.id}.png'">
+  <img class="me" src="${SPRB("back",m.id)}" alt="" onerror="this.style.visibility='hidden'"></div>`;}
+function arenaStart(){}   // the sprites stay still (the animated battle was too distracting)
+// ---------- Pokemon view ----------
+const SRC=[["smogon","Smogon monthly usage","#e9c46a"],["tour","Tournaments (replays_pro)","#2a9d8f"],["ai","AI vs AI (the bots' games)","#4c8dff"]].filter(x=>!(IS_PUBLIC&&x[0]==="ai")).map(x=>IS_PUBLIC&&x[0]==="tour"?["tour","Tournament replays",x[2]]:x);
+const MV_TABS=[["overview","Viability Rankings"],["sets","Sets"],["mates","Teammates"],["cc","Checks & counters"],["matewr","Teammates by win %"],["worst","Worst matchups"],["battle","In battle"],["learn","Learnable moves"]];
+VR.mtab="overview"; VR.ms=null;
+function wrColor(w){const [bg,fg]=heat(1+(1-Math.min(1,Math.max(0,(w-.3)/.4)))*69);return `background:${bg};color:${fg}`;}
+function monOf(id){return VR.data.mons.find(x=>x.id===id)||(VR.data.extra||{})[id]||{id,name:id,rounds:{},types:[],cur_rel:0};}
+function vrOpen(id){
+  if(!LAB.data)labLoad(()=>{if(VR.sel===id)mvRender(monOf(id));});
+  const m=monOf(id); if(VR.sp&&VR.sp.id!==id){VR.sp=null;VR.spread="";}
+  VR.sel=id; $("vrList").style.display="none"; $("vrMon").style.display="block";
+  monPattern(id);
+  window.scrollTo(0,0); VR.ms=null; mvRender(m); monFetch(id);
+}
+try{VR.player=localStorage.getItem("tourPlayer")||"";}catch(e){VR.player="";}
+function monFetch(id){const m=monOf(id), pl=VR.player||"";
+  api("/api/mon?id="+encodeURIComponent(id)+(pl?"&player="+encodeURIComponent(pl):"")).then(r=>{if(VR.sel!==id||(VR.player||"")!==pl)return;VR.ms=r;mvRender(m);
+    if(r.building&&!r.ready)setTimeout(()=>{if(VR.sel===id)vrOpen(id);},4000);}).catch(e=>toast(e.message));}
+function setPlayer(v){v=(v||"").trim();if(v===(VR.player||""))return;VR.player=v;try{localStorage.setItem("tourPlayer",v);}catch(e){}
+  if(VR.sel){VR.ms=VR.ms&&Object.assign({},VR.ms,{loadingPlayer:true});mvRender(monOf(VR.sel));monFetch(VR.sel);}}
+function playerBox(){
+  if(typeof DATA!=="undefined"&&!(DATA.playerList||[]).length)return "";   // the phone copy without player data
+  if(!VR.players){VR.players=[];api("/api/players").then(d=>{VR.players=d.players||[];const dl=$("plList");if(dl)dl.innerHTML=VR.players.map(([n,c])=>`<option value="${esc(n)}">${c} games</option>`).join("");}).catch(()=>{});}
+  return `<div class="mv-player"><label for="mvPlayer">Tournament player</label><input id="mvPlayer" list="plList" placeholder="everyone" value="${esc(VR.player||"")}"
+    onchange="setPlayer(this.value)" onkeydown="if(event.key==='Enter')setPlayer(this.value)">${VR.player?`<button onclick="setPlayer('')" title="Show every player's games">✕ everyone</button>`:""}
+    <datalist id="plList">${(VR.players||[]).map(([n,c])=>`<option value="${esc(n)}">${c} games</option>`).join("")}</datalist>
+    <span>${VR.player?(VR.ms&&VR.ms.loadingPlayer?"counting...":`only ${esc(VR.player)}'s games${VR.ms&&VR.ms.sources&&VR.ms.sources.tour?` (${(VR.ms.sources.tour.games||0).toLocaleString()})`:""} in the Tournaments numbers`):"filters the Tournaments numbers to one player's games"}</span></div>`;}
+// the page background: the icon tiled with every other column half a step lower, so the icons line up diagonally
+function monPattern(id){
+  const bg=$("monBg"), S=96, img=new Image();
+  img.onload=()=>{
+    const c=document.createElement("canvas"); c.width=2*S; c.height=S; const g=c.getContext("2d"); g.imageSmoothingEnabled=false;
+    g.drawImage(img,0,0,S,S);                       // column 1
+    g.drawImage(img,S,S/2,S,S); g.drawImage(img,S,-S/2,S,S);   // column 2, half a step down (wrapping round the tile)
+    bg.style.backgroundImage=`url(${c.toDataURL()})`; bg.style.backgroundSize=`${2*S}px ${S}px`; bg.classList.add("on");
+  };
+  img.onerror=()=>bg.classList.remove("on");
+  img.src=`/sprites/${id}.png`;
+}
+function vrClose(){VR.sel=null;$("vrMon").style.display="none";$("vrList").style.display="block";$("monBg").classList.remove("on");vrRender();}
+function monLink(id){vrOpen(id);}
+function mvRender(m){
+  const r=VR.ms, mm=r&&r.mon||{}, sm=mm.smogon, tr=mm.tour, ai=mm.ai, rk=lastN(), e=m.rounds[rk];
+  const stat=(v,l)=>`<div class="mv-stat"><b>${v}</b><span>${l}</span></div>`;
+  let h=`<div class="mv-top"><button class="back" onclick="vrClose()">All Pokemon</button>
+    ${arenaHTML(m)}<div><h2 class="vr-px">${esc(m.name)}</h2>${typeTags(m)}${roleChips(m)}</div>${basePanel(m)}
+    <div class="mv-stats">${stat(m.cur_rank?"#"+m.cur_rank:"-","VR rank now")}${stat(sm?(sm.usage*100).toFixed(1)+"%":"-","Smogon usage")}
+    ${stat(tr?`${Math.round(tr.winrate*100)}%`:"-",tr?`${VR.player?esc(VR.player)+"'s ":"tournament "}win rate, ${tr.games} games`:(VR.player?`${esc(VR.player)} never used it`:"no tournament games"))}
+    ${IS_PUBLIC?"":stat(ai?`${Math.round(ai.winrate*100)}%`:"-",ai?`AI win rate, ${ai.games.toLocaleString()} games`:"no AI games")}${monEloChip(m.id)}</div></div>`;
+  h+=playerBox();
+  h+=`<div class="mv-tabs">`+MV_TABS.map(([k,l])=>`<button class="${VR.mtab===k?"on":""}" onclick="VR.mtab='${k}';mvRender(monOf('${m.id}'))">${l}</button>`).join("")+`</div>`;
+  if(VR.mtab==="learn") h+=mvLearn(m);
+  else if(!r){h+=`<div class="mv-col"><div class="mv-none">Loading the numbers...</div></div>`;}
+  else if(!r.ready){h+=`<div class="mv-col"><div class="mv-none">Counting the replays and games for the first time (${esc(r.status||"working")}). This takes up to a minute once; after that it is instant.</div></div>`;}
+  else if(VR.mtab==="overview") h+=mvOverview(m);
+  else if(VR.mtab==="battle") h+=`<div class="mv-cols" style="grid-template-columns:${IS_PUBLIC?"1fr":"1fr 1fr"}">`+SRC.filter(x=>x[0]!=="smogon").map(([k,l,c])=>mvBattle(k,l,c,(mm.beh||{})[k],r.sources&&r.sources[k])).join("")+`</div>`+
+    (r.building?`<p class="mv-note">Updating with the newest games in the background.</p>`:"");
+  else h+=`<div class="mv-cols" style="grid-template-columns:repeat(${SRC.length},minmax(0,1fr))">`+SRC.map(([k,l,c])=>mvCol(k,l,c,mm[k],r.sources&&r.sources[k],m)).join("")+`</div>`+
+    (r.building?`<p class="mv-note">Updating with the newest games in the background.</p>`:"")+(r.built?`<p class="mv-note">Counted ${esc(r.built)}.</p>`:"");
+  $("vrMon").innerHTML=h; arenaStart(m, r&&r.attacks);
+}
+function mvSrcLine(k,info){if(!info)return"";
+  if(k==="smogon")return `${esc(info.file||"no stats file")}${info.battles?`, ${(+info.battles).toLocaleString()} battles`:""}`;
+  if(k==="tour")return info.player?`${esc(info.player)}'s side of ${(info.games||0).toLocaleString()} replays`:`${(info.games||0).toLocaleString()} replays`;
+  return `${(info.games||0).toLocaleString()} team-games, ${(info.replays||0).toLocaleString()} replays read for checks`;}
+function bars(rows,color,fmt){return rows.map(([n,v])=>`<div class="mv-row"><span class="nm" title="${esc(n)}">${esc(n)}</span><div class="mv-bar"><i style="width:${Math.min(100,v*100)}%;background:${color}"></i></div><span class="n">${fmt?fmt(v):Math.round(v*100)+"%"}</span></div>`).join("");}
+function monRows(rows,cols){return rows.map(r=>`<div class="mv-row mon" onclick="monLink('${r[0]}')"><img src="/sprites/${r[0]}.png" alt="" loading="lazy">${cols(r)}</div>`).join("");}
+function mvCol(k,label,color,e,info,m){
+  let b="";
+  const none=t=>`<div class="mv-none">${t}</div>`;
+  const tab=VR.mtab;
+  if(!e) b=none(k==="smogon"?"Not in this month's Smogon stats.":k==="tour"?(VR.player?`${esc(VR.player)} never brought it in these replays.`:"Not seen in the tournament replays."):"No AI games with it yet.");
+  else if(tab==="sets"){
+    if(k==="ai"&&e.sets&&e.sets.length) b+=`<h4>The sets the bots played</h4>`+e.sets.slice(0,4).map(s=>`<div class="mv-set"><div class="meta"><span>${s.games.toLocaleString()} games</span><span class="mv-wr" style="${wrColor(s.winrate)}">${Math.round(s.winrate*100)}% wins</span></div>${esc(s.text)}</div>`).join("");
+    b+=`<h4>Moves${k==="tour"?" (shown in a game)":""}</h4>`+(e.moves.length?bars(e.moves.slice(0,12),color):none("None recorded."));
+    b+=`<h4>Items${k==="tour"?" (revealed)":""}</h4>`+(e.items.length?bars(e.items.slice(0,6),color):none(k==="tour"?"No item was revealed.":"None recorded."));
+    b+=`<h4>Abilities</h4>`+(e.abilities.length?bars(e.abilities.slice(0,3),color):none("None recorded."));
+    if(e.spreads&&e.spreads.length)b+=`<h4>Spreads</h4>`+bars(e.spreads.slice(0,6),color);
+  }
+  else if(tab==="mates"){
+    const rows=(e.teammates||[]).slice(0,15);
+    b=rows.length?`<h4>${k==="smogon"?"Share of its teams":"Share of its games"}</h4>`+monRows(rows,r=>`<span class="nm">${esc(r[1])}</span><div class="mv-bar"><i style="width:${Math.min(100,r[2]*100)}%;background:${color}"></i></div><span class="n">${Math.round(r[2]*100)}%</span>`):none("Not enough games.");
+  }
+  else if(tab==="cc"){
+    const rows=(e.counters||[]).slice(0,15);
+    if(!rows.length) b=none("Not enough encounters yet.");
+    else if(k==="smogon") b=`<h4>Score (KO or forced out), encounters</h4>`+monRows(rows,r=>`<span class="nm">${esc(r[1])}</span><div class="mv-bar"><i style="width:${Math.min(100,r[2]*100)}%;background:var(--heat3)"></i></div><span class="n">${Math.round(r[2]*100)}% <small>${r[3].toLocaleString()}</small></span>`);
+    else b=`<h4>Lost the encounter: KO / forced out</h4>`+monRows(rows,r=>`<span class="nm" title="${Math.round(r[4]*100)}% KOed, ${Math.round(r[5]*100)}% switched or dragged out, ${r[3]} encounters">${esc(r[1])}</span><div class="mv-bar" style="display:flex"><i style="width:${r[4]*100}%;background:var(--heat3)"></i><i style="width:${r[5]*100}%;background:var(--heat2)"></i></div><span class="n">${Math.round(r[2]*100)}% <small>${r[3]}</small></span>`);
+  }
+  else if(tab==="matewr"){
+    if(k==="smogon") b=none("Smogon publishes no win rates.");
+    else{const min=k==="ai"?20:3, rows=(e.teammates||[]).filter(r=>r[4]>=min).sort((a,b)=>b[3]-a[3]).slice(0,15);
+      b=rows.length?`<h4>Win rate with it on the team (games)</h4>`+monRows(rows,r=>`<span class="nm">${esc(r[1])}</span><span class="mv-wr" style="${wrColor(r[3])};text-align:center">${Math.round(r[3]*100)}%</span><span class="n">${r[4].toLocaleString()}</span>`):none(`No teammate with ${min}+ games together yet.`);}
+  }
+  else if(tab==="worst"){
+    if(k==="smogon") b=none("Smogon publishes no win rates.");
+    else{const min=k==="ai"?20:3, rows=(e.vs||[]).filter(r=>r[3]>=min).sort((a,b)=>a[2]-b[2]).slice(0,15);
+      b=rows.length?`<h4>Its win rate when the foe brought (games)</h4>`+monRows(rows,r=>`<span class="nm">${esc(r[1])}</span><span class="mv-wr" style="${wrColor(r[2])};text-align:center">${Math.round(r[2]*100)}%</span><span class="n">${r[3].toLocaleString()}</span>`):none(`No foe with ${min}+ games against it yet.`);}
+  }
+  return `<div class="mv-col"><h3><i style="background:${color}"></i>${label}</h3><div class="src">${mvSrcLine(k,info)}</div>${b}</div>`;
+}
+const CAT_COL={Physical:"#c9452e",Special:"#4a6fd1",Status:"#8a8a8a"};
+function mvLearn(m){
+  if(!VR.learn||VR.learn.id!==m.id){
+    if(!VR.learnBusy||VR.learnBusy!==m.id){VR.learnBusy=m.id;
+      api("/api/learnset?id="+encodeURIComponent(m.id)).then(r=>{VR.learnBusy=null;VR.learn={id:m.id,...r};if(VR.sel===m.id&&VR.mtab==="learn")mvRender(m);});}
+    return `<div class="mv-col"><div class="mv-none">Loading the moves...</div></div>`;}
+  const L=VR.learn, q=(VR.lq||"").toLowerCase().trim();
+  const rows=L.rows.filter(r=>!q||r.name.toLowerCase().includes(q)||r.type.toLowerCase()===q||r.cat.toLowerCase()===q||r.desc.toLowerCase().includes(q));
+  const pct=v=>v==null?"":v<.001?"<0.1%":v>=.0995?Math.round(v*100)+"%":(v*100).toFixed(1)+"%";
+  const HEAD={used:`Known to use (Smogon ${esc((L.file||"").replace(/\.json$/,""))})`,moves:"Moves",useless:"Usually useless moves"};
+  const anyT=L.rows.some(r=>r.tour!=null), anyA=L.rows.some(r=>r.ai!=null);
+  let h=`<table class="mv-learn"><thead><tr><th>Move</th><th>Type</th><th>Cat</th><th class="num">Pow</th><th class="num">Acc</th><th class="num">PP</th><th class="num">Smogon</th>${anyT?'<th class="num">Tournaments</th>':""}${anyA?'<th class="num">AI</th>':""}<th>Effect</th></tr></thead><tbody>`;
+  let g="";
+  for(const r of rows){
+    if(r.group!==g){g=r.group;h+=`<tr class="grp"><td colspan="${8+anyT+anyA}">${HEAD[g]} <span style="color:var(--muted);font-weight:400">${rows.filter(x=>x.group===g).length}</span></td></tr>`;}
+    h+=`<tr class="${g}"><td class="mn">${esc(r.name)}</td><td><span class="vr-type" style="background:${TYPE_COL[r.type]||"#888"}">${r.type}</span></td>
+      <td><span class="cat" style="background:${CAT_COL[r.cat]}">${r.cat}</span></td><td class="num">${r.bp||"—"}</td><td class="num">${r.acc==null?"—":r.acc+"%"}</td><td class="num">${r.pp??""}</td>
+      <td class="num">${r.use?`<span class="use"><i style="width:${Math.max(2,r.use*60)}px"></i>${pct(r.use)}</span>`:""}</td>
+      ${anyT?`<td class="num">${pct(r.tour)}</td>`:""}${anyA?`<td class="num">${pct(r.ai)}</td>`:""}<td class="ds">${esc(r.desc)}</td></tr>`;}
+  h+=`</tbody></table>`;
+  return `<div class="mv-col"><h3>Learnable moves <span style="color:var(--muted);font-weight:400;font-size:13px">${L.rows.length}</span></h3>
+    <div class="src">First the moves it is known to use (share of its sets in Smogon's monthly stats, most used first), then the rest the way Showdown's teambuilder lists them: usable moves A-Z, then its "usually useless" ones. ${IS_PUBLIC?"Tournaments column":"Tournament and AI columns"}: share of its games the move was seen in.</div>
+    <input class="mv-lsearch" placeholder="Filter: name, type, Physical/Special/Status, effect" value="${esc(VR.lq||"")}" oninput="VR.lq=this.value;const p=this.selectionStart;mvRender(monOf(VR.sel));const i=document.querySelector('.mv-lsearch');if(i){i.focus();i.setSelectionRange(p,p);}">${h}</div>`;
+}
+const HOW_LBL={lead:"Led",switch:"Switched in (chosen)",ko:"Came in after a KO",pass:"Baton Passed in",drag:"Dragged in"};
+const OUT_LBL={fainted:"Fainted",switched:"Switched out",passed:"Baton Passed out",dragged:"Dragged out",end:"Still in at the end"};
+function mvBattle(k,label,color,e,info){
+  const none=t=>`<div class="mv-none">${t}</div>`, P=v=>Math.round(v*100)+"%";
+  let b="";
+  if(!e) b=none(k==="tour"?(VR.player?`${esc(VR.player)} never brought it in these replays.`:"Not seen in the tournament replays."):"Not in the bots' saved replays yet.");
+  else{
+    const L=e.split.lead, N=e.split.not;
+    b+=`<h4>As the lead</h4><div class="mv-big"><b>${P(e.lead)}</b> of its ${e.games.toLocaleString()} games it was the lead (${e.lead_games.toLocaleString()})</div>`;
+    if(L&&N){const row=(lbl,a,c,fmt,hi)=>{const better=hi==null?"":(hi?a>c:a<c)?"l":(a===c?"":"n");
+        return `<tr><td>${lbl}</td><td class="${better==="l"?"good":""}">${fmt(a)}</td><td class="${better==="n"?"good":""}">${fmt(c)}</td></tr>`;};
+      b+=`<table class="mv-split"><tr><th></th><th>As lead <small>${L.games}</small></th><th>Not lead <small>${N.games}</small></th></tr>
+        ${row("Win rate",L.winrate,N.winrate,P,true)}${row("KOs per game",L.kos,N.kos,v=>v.toFixed(2),true)}${row("Fainted",L.fainted,N.fainted,P,false)}
+        ${row("Turns on the field",L.turns,N.turns,v=>v.toFixed(1),null)}${row("Times it came in",L.stints,N.stints,v=>v.toFixed(1),null)}</table>`;
+      const mvs=[...new Set([...L.moves,...N.moves].map(x=>x[0]))].slice(0,8), lm=Object.fromEntries(L.moves), nm=Object.fromEntries(N.moves);
+      b+=`<h4>Moves used in a game: as lead / not lead</h4>`+mvs.map(x=>`<div class="mv-row two"><span class="nm">${esc(x)}</span><div class="mv-bar"><i style="width:${(lm[x]||0)*100}%;background:${color}"></i></div><span class="n">${P(lm[x]||0)}</span><div class="mv-bar"><i style="width:${(nm[x]||0)*100}%;background:var(--muted)"></i></div><span class="n">${P(nm[x]||0)}</span></div>`).join("");}
+    if(e.lead_first.length)b+=`<h4>Turn 1 as the lead</h4>`+bars(e.lead_first,color);
+    if(e.lead_combo.length)b+=`<h4>Its first two actions as the lead</h4>`+bars(e.lead_combo,color);
+    if(e.vs_lead.length)b+=`<h4>Opposing leads (its win rate; share, games)</h4>`+monRows(e.vs_lead,r=>`<span class="nm">${esc(r[1])}</span><span class="mv-wr" style="${wrColor(r[4])};text-align:center">${P(r[4])}</span><span class="n">${P(r[2])} <small>${r[3]}</small></span>`);
+    b+=`<h4>How it came onto the field</h4>`+bars(e.how.map(([h,v])=>[HOW_LBL[h]||h,v]),color);
+    if(e.on.length)b+=`<h4>Switches in on, then does</h4>`+e.on.map(r=>`<div class="mv-row mon on" onclick="monLink('${r[0]}')"><img src="/sprites/${r[0]}.png" alt="" loading="lazy"><span class="nm">${esc(r[1])}</span><div class="mv-bar"><i style="width:${Math.min(100,r[2]*100*2)}%;background:${color}"></i></div><span class="n">${P(r[2])} <small>${r[3]}</small></span><span class="then">${r[4].map(([a,v])=>`${esc(a)} <b>${P(v)}</b>`).join(" · ")}</span></div>`).join("");
+    if(e.took.length)b+=`<h4>What it switched into (the foe's action that turn)</h4>`+bars(e.took.map(([m,v])=>[m==="(switched)"?"the foe switched too":m,v]),color);
+    if(e.switch_first.length)b+=`<h4>First action after switching in</h4>`+bars(e.switch_first,color);
+    if(e.switch_combo.length)b+=`<h4>First two actions after switching in</h4>`+bars(e.switch_combo,color);
+    if(e.ko_first.length)b+=`<h4>First action after coming in on a KO</h4>`+bars(e.ko_first,color);
+    b+=`<h4>How it left the field</h4>`+bars(e.out_how.map(([h,v])=>[OUT_LBL[h]||h,v]),color);
+    if(e.out_to.length)b+=`<h4>Switches out to</h4>`+monRows(e.out_to,r=>`<span class="nm">${esc(r[1])}</span><div class="mv-bar"><i style="width:${r[2]*100}%;background:${color}"></i></div><span class="n">${P(r[2])} <small>${r[3]}</small></span>`);
+    if(e.out_vs.length)b+=`<h4>Switches out when facing</h4>`+monRows(e.out_vs,r=>`<span class="nm">${esc(r[1])}</span><div class="mv-bar"><i style="width:${r[2]*100}%;background:var(--heat3)"></i></div><span class="n">${P(r[2])} <small>${r[3]}</small></span>`);
+  }
+  const src=k==="tour"?(VR.player?`read from ${esc(VR.player)}'s side of the tournament replays`:"read from the tournament replays"):"read from the bots' saved replays";
+  return `<div class="mv-col"><h3><i style="background:${color}"></i>${label}</h3><div class="src">${src}${e?`, ${e.games.toLocaleString()} games with it`:""}</div>${b}</div>`;
+}
+function mvOverview(m){
+  const R=VR.data.rounds, rk=lastN(), e=m.rounds[rk];
+  if(!Object.keys(m.rounds).length)return `<div class="mv-col"><div class="mv-none">The players have never ranked it.</div></div>`;
+  const W=900,H=220,L=34,T=12,B=26, xs=i=>L+i/(R.length-1)*(W-L-12), maxR=Math.max(20,...Object.values(m.rounds).map(q=>q.rank)), ys=r=>T+(r-1)/(maxR-1)*(H-T-B);
+  let ch=`<svg viewBox="0 0 ${W} ${H}" width="100%"><text x="4" y="${ys(1)+4}" font-size="11" fill="var(--muted)">#1</text><text x="4" y="${ys(maxR)+4}" font-size="11" fill="var(--muted)">#${maxR}</text>`;
+  let d="",pen=false;
+  R.forEach((r,i)=>{ch+=`<text x="${xs(i)}" y="${H-8}" font-size="11" text-anchor="middle" fill="var(--muted)" class="vr-px">R${r.n}</text>`;const q=m.rounds[r.n];if(!q){pen=false;return;}d+=(pen?"L":"M")+xs(i).toFixed(1)+" "+ys(q.rank).toFixed(1);pen=true;});
+  ch+=`<path d="${d}" fill="none" stroke="var(--accent)" stroke-width="2.6"/>`;
+  R.forEach((r,i)=>{const q=m.rounds[r.n];if(q){const [bg]=heat(q.rank);ch+=`<circle cx="${xs(i)}" cy="${ys(q.rank)}" r="${3.5+q.share*4}" fill="${bg}" stroke="var(--panel)" stroke-width="1.5"><title>R${r.n}: #${q.rank}, average ${q.avg}, ${q.votes} voters</title></circle>`;}});
+  ch+=`</svg>`;
+  let hist="",voters="",missing=[];
+  if(e){const ks=Object.values(e.by),lo=Math.min(...ks),hi=Math.max(...ks),bins={};ks.forEach(k=>bins[k]=(bins[k]||0)+1);
+    const mx=Math.max(...Object.values(bins)),n=hi-lo+1,bw=Math.max(6,Math.min(30,860/n));
+    hist=`<svg viewBox="0 0 ${n*bw+20} 100" width="100%" style="max-height:150px">`+Array.from({length:n},(_,i)=>{const k=lo+i,c=bins[k]||0,hg=c/mx*72;const [bg]=heat(k);
+      return `<rect x="${i*bw+2}" y="${80-hg}" width="${bw-2}" height="${hg}" rx="2" fill="${bg}"><title>rank ${k}: ${c} voter(s)</title></rect>`+((i%Math.ceil(n/14)===0)?`<text x="${i*bw+bw/2}" y="95" font-size="9.5" text-anchor="middle" fill="var(--muted)">${k}</text>`:"");}).join("")+`</svg>`;
+    voters=Object.entries(e.by).sort((a,b)=>a[1]-b[1]).map(([v,k])=>{const [bg,fg]=heat(k);return`<div style="background:${bg};color:${fg}"><span>${esc(v)}</span><b>${k}</b></div>`;}).join("");
+    missing=votersOf(rk).filter(v=>!(v in e.by));}
+  return `<div class="mv-cols" style="grid-template-columns:2fr 1fr"><div class="mv-col"><h3>Rank in every round</h3><div class="src">Dot size = share of voters who ranked it. Current blend: #${m.cur_rank??"-"}, relevance ${(m.cur_rel||0).toFixed(2)}${m.threat?`; team builder threat #${m.threat.pos}`:""}</div>${ch}
+    ${e?`<h4>How the R${rk} voters ranked it (average ${e.avg}, ${e.votes}/${votersOf(rk).length} voters)</h4>${hist}`:`<p class="mv-note">Not ranked in R${rk}.</p>`}</div>
+    <div class="mv-col"><h3>Voters, R${rk}</h3><div class="src">${missing.length?`${missing.length} did not rank it`:""}</div><div class="vr-voters">${voters}</div>${missing.length?`<p class="mv-note">Did not rank it: ${missing.map(esc).join(", ")}</p>`:""}</div></div>`;
+}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&VR.sel&&$("vrMon").style.display==="block")vrClose();});
+</script>
+</body>
+</html>

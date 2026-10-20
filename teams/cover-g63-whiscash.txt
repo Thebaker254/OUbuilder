@@ -1,0 +1,57 @@
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Wish
+- Soft-Boiled
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 144 HP / 152 Atk / 196 Def / 16 SpD
+Adamant Nature
+- Body Slam
+- Earthquake
+- Shadow Ball
+- Self-Destruct
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Spikes
+- Rapid Spin
+- Hidden Power Ghost
+- Earthquake
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Flying
+
+Whiscash @ Leftovers
+Ability: Oblivious
+EVs: 172 HP / 160 Atk / 176 Spe
+Naughty Nature
+- Earthquake
+- Substitute
+- Ice Beam
+- Toxic
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Ice Punch
+- Hidden Power Grass
+- Hypnosis

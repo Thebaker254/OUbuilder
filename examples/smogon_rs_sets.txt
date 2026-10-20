@@ -1,0 +1,4566 @@
+=== Smogon RS dex: OU (251 sets) ===
+
+Calm Mind + Baton Pass OU (Absol) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 40 SpA / 216 Spe
+Timid Nature
+- Calm Mind
+- Thunderbolt
+- Ice Beam
+- Baton Pass
+
+Choice Band OU (Absol) @ Choice Band
+Ability: Pressure
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Shadow Ball
+- Body Slam / Return
+- Quick Attack / Baton Pass
+- Hidden Power [Fighting]
+
+Choice Band OU (Aerodactyl) @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power [Flying] / Hidden Power [Bug] / Hidden Power [Fighting]
+
+SubPunch OU (Aggron) @ Leftovers
+Ability: Sturdy
+EVs: 228 HP / 252 Atk / 28 Spe
+Adamant Nature
+- Substitute
+- Focus Punch
+- Rock Slide
+- Thunder Wave
+
+Choice Band OU (Aggron) @ Choice Band
+Ability: Rock Head
+EVs: 140 HP / 252 Atk / 116 Spe
+Adamant Nature
+- Earthquake
+- Rock Slide
+- Double-Edge
+- Focus Punch / Iron Tail
+
+Calm Mind Sweeper OU (Alakazam) @ Leftovers
+Ability: Synchronize
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid / Modest Nature
+- Calm Mind
+- Psychic
+- Fire Punch
+- Thunder Punch / Ice Punch / Hidden Power [Water] / Recover
+
+Special Trick OU (Alakazam) @ Choice Band / Macho Brace
+Ability: Synchronize
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid / Modest Nature
+- Psychic
+- Substitute / Recover / Calm Mind
+- Fire Punch
+- Trick
+
+Encore OU (Alakazam) @ Leftovers
+Ability: Synchronize
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid / Modest Nature
+- Psychic
+- Calm Mind / Fire Punch
+- Substitute
+- Encore
+
+Physical Trick OU (Alakazam) @ Choice Band
+Ability: Synchronize
+EVs: 252 Atk / 4 SpA / 252 Spe
+Lonely / Hasty Nature
+- Psychic
+- Focus Punch
+- Shadow Ball
+- Trick
+
+Focus Punch OU (Ampharos) @ Leftovers
+Ability: Static
+EVs: 252 HP / 156 Atk / 100 SpA
+Quiet Nature
+- Focus Punch
+- Thunderbolt
+- Reflect / Light Screen / Hidden Power [Grass] / Hidden Power [Ice]
+- Thunder Wave
+
+SubPunch OU (Ampharos) @ Leftovers
+Ability: Static
+EVs: 252 HP / 156 Atk / 100 SpA
+Quiet Nature
+- Focus Punch
+- Thunderbolt
+- Substitute
+- Thunder Wave / Hidden Power [Grass] / Hidden Power [Ice]
+
+Barkanine OU (Arcanine) @ Leftovers
+Ability: Intimidate
+EVs: 252 HP / 252 Atk / 4 Spe
+Adamant / Brave / Naughty Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Howl
+- Hidden Power [Fighting]
+- Extreme Speed
+- Flamethrower / Fire Blast / Overheat
+
+Choice Band OU (Arcanine) @ Choice Band
+Ability: Intimidate
+EVs: 184 HP / 252 Atk / 72 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Extreme Speed
+- Iron Tail
+- Hidden Power [Ghost]
+- Overheat / Double-Edge
+
+Special Sweeper OU (Arcanine) @ Leftovers
+Ability: Intimidate
+EVs: 184 HP / 252 SpA / 72 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power [Grass] / Hidden Power [Ice]
+- Crunch
+- Extreme Speed / Substitute
+
+Rapid Spin OU (Armaldo) @ Leftovers
+Ability: Battle Armor
+EVs: 188 HP / 252 Atk / 68 Def
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Hidden Power [Bug] / Earthquake
+- Rapid Spin
+- Rock Blast / Rock Slide
+- Swords Dance / Rest
+
+Knock Off OU (Armaldo) @ Leftovers
+Ability: Battle Armor
+EVs: 202 HP / 252 Atk / 56 Def
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Hidden Power [Bug] / Earthquake
+- Knock Off
+- Rock Blast / Rock Slide
+- Swords Dance
+
+Choice Band OU (Armaldo) @ Choice Band
+Ability: Battle Armor
+EVs: 202 HP / 252 Atk / 56 Def
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Hidden Power [Bug]
+- Rock Blast / Rock Slide
+- Earthquake
+- Knock Off
+
+RestTalk OU (Articuno) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 114 SpA / 136 SpD / 8 Spe
+Calm Nature
+- Ice Beam
+- Rest
+- Sleep Talk
+- Roar
+
+Heal Bell OU (Articuno) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 114 SpA / 136 SpD / 8 Spe
+Calm Nature
+- Ice Beam
+- Rest
+- Heal Bell
+- Sleep Talk / Reflect / Toxic / Roar
+
+Pressure Stall OU (Articuno) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 114 SpA / 136 SpD / 8 Spe
+Calm Nature
+- Ice Beam
+- Protect / Sleep Talk
+- Substitute
+- Rest
+
+SubPunch OU (Azumarill) @ Leftovers
+Ability: Huge Power
+EVs: 252 HP / 252 Atk / 4 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Substitute
+- Focus Punch
+- Hidden Power [Ghost]
+- Sing / Encore
+
+Standard OU (Blastoise) @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 148 Def / 68 SpA / 40 Spe
+Bold Nature
+- Surf
+- Ice Beam
+- Rapid Spin
+- Roar / Haze
+
+Mixed Sweeper OU (Blaziken) @ Leftovers
+Ability: Blaze
+EVs: 80 HP / 232 Atk / 196 Spe
+Adamant Nature
+- Swords Dance / Focus Punch
+- Sky Uppercut
+- Rock Slide
+- Fire Blast / Overheat
+
+Special Attacker OU (Blaziken) @ Leftovers / Salac Berry
+Ability: Blaze
+EVs: 16 HP / 56 Atk / 240 SpA / 196 Spe
+Rash Nature
+IVs: 30 Spe
+- Fire Blast
+- Thunder Punch
+- Hidden Power [Ice] / Hidden Power [Grass]
+- Sky Uppercut
+
+Reversal OU (Blaziken) @ Salac Berry
+Ability: Blaze
+EVs: 80 HP / 252 Atk / 176 Spe
+Jolly Nature
+- Substitute / Endure
+- Swords Dance / Hidden Power [Ice]
+- Reversal
+- Fire Blast
+
+Choice Band OU (Blaziken) @ Choice Band
+Ability: Blaze
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Adamant Nature
+- Sky Uppercut
+- Rock Slide
+- Focus Punch
+- Fire Blast / Overheat
+
+SubPunch OU (Blaziken) @ Leftovers / Salac Berry
+Ability: Blaze
+EVs: 12 HP / 60 Atk / 184 SpA / 252 Spe
+Lonely / Naughty Nature
+IVs: 30 Spe
+- Substitute
+- Focus Punch
+- Fire Blast
+- Hidden Power [Ice] / Thunder Punch
+
+Utility OU (Blissey) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+- Soft-Boiled
+- Ice Beam / Counter
+- Seismic Toss / Fire Blast / Thunderbolt
+- Thunder Wave / Toxic / Wish / Heal Bell / Sing / Counter
+
+Calm Mind OU (Blissey) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+- Calm Mind
+- Soft-Boiled
+- Ice Beam / Flamethrower
+- Thunderbolt / Hidden Power [Grass]
+
+Spore OU (Breloom) @ Leftovers
+Ability: Effect Spore
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly / Adamant Nature
+- Spore
+- Focus Punch
+- Sky Uppercut
+- Mach Punch
+
+RestTalk OU (Camerupt) @ Leftovers
+Ability: Magma Armor
+EVs: 92 HP / 176 Atk / 240 SpD
+Brave Nature
+- Earthquake
+- Flamethrower / Fire Blast
+- Rest
+- Sleep Talk
+
+Choice Band OU (Camerupt) @ Choice Band
+Ability: Magma Armor
+EVs: 4 HP / 252 Atk / 252 SpA
+Brave Nature
+- Earthquake
+- Overheat / Fire Blast
+- Rock Slide / Hidden Power [Rock]
+- Explosion
+
+Tank OU (Camerupt) @ Leftovers
+Ability: Magma Armor
+EVs: 28 HP / 188 Atk / 136 SpA / 156 SpD
+Brave Nature
+- Earthquake
+- Fire Blast / Flamethrower
+- Toxic
+- Explosion
+
+Utility OU (Celebi) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 124 Def / 40 SpA / 60 SpD / 32 Spe
+Bold Nature
+IVs: 30 Def / 30 SpA
+- Leech Seed
+- Recover
+- Psychic / Substitute / Reflect / Heal Bell
+- Hidden Power [Grass] / Baton Pass
+
+Calm Mind + Baton Pass OU (Celebi) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 76 SpA / 180 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain / Psychic
+- Hidden Power [Fire]
+- Baton Pass
+
+Offensive OU (Celebi) @ Leftovers
+Ability: Natural Cure
+EVs: 76 HP / 252 SpA / 180 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain
+- Hidden Power [Fire]
+- Psychic
+
+Leech Seed + 3 Attacks OU (Celebi) @ Leftovers
+Ability: Natural Cure
+EVs: 252 SpA / 76 SpD / 180 Spe
+Modest / Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Leech Seed
+- Giga Drain
+- Hidden Power [Fire]
+- Psychic
+
+Swords Dance OU (Celebi) @ Leftovers
+Ability: Natural Cure
+EVs: 244 HP / 124 Def / 140 Spe
+Impish Nature
+- Swords Dance
+- Baton Pass
+- Leech Seed / Shadow Ball / Ancient Power / Hidden Power [Fighting]
+- Recover / Hidden Power [Fighting]
+
+Defensive Calm Mind OU (Celebi) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 124 Def / 76 SpA / 36 SpD / 20 Spe
+Bold Nature
+- Calm Mind
+- Leech Seed
+- Psychic
+- Recover
+
+Mixed Attacker OU (Charizard) @ Leftovers
+Ability: Blaze
+EVs: 4 Atk / 252 SpA / 252 Spe
+Hasty / Mild Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power [Grass]
+- Substitute / Dragon Claw
+- Focus Punch / Beat Up
+
+Special Sweeper OU (Clamperl) @ Deep Sea Tooth
+Ability: Shell Armor
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+IVs: 30 SpA
+- Surf
+- Ice Beam
+- Hidden Power [Electric] / Hidden Power [Grass]
+- Toxic / Substitute / Confuse Ray
+
+Staller OU (Clamperl) @ Deep Sea Scale
+Ability: Shell Armor
+EVs: 252 HP / 4 Def / 252 SpD
+Bold Nature
+- Barrier
+- Rest
+- Sleep Talk / Confuse Ray / Surf
+- Toxic
+
+Utility OU (Claydol) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion / Refresh
+
+Belly Drum OU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 224 HP / 252 Atk / 32 Spe
+Adamant Nature
+- Belly Drum
+- Meteor Mash / Thunder Wave / Cosmic Power
+- Soft-Boiled
+- Return
+
+Calm Mind OU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 72 Def / 184 SpA
+Modest Nature
+- Calm Mind
+- Soft-Boiled / Rest
+- Ice Beam
+- Thunderbolt
+
+Counter OU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 72 Atk / 184 Def
+Impish Nature
+- Shadow Ball
+- Return / Seismic Toss
+- Counter
+- Soft-Boiled
+
+Mixed Attacker OU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 244 HP / 144 Atk / 120 SpA
+Quiet / Brave Nature
+- Substitute
+- Focus Punch
+- Flamethrower / Thunderbolt
+- Shadow Ball / Meteor Mash / Ice Beam
+
+Cosmic Power OU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 240 Def / 16 SpD
+Calm Nature
+- Cosmic Power
+- Rest
+- Seismic Toss
+- Encore / Toxic
+
+Anti-Sweeper OU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 240 Def / 16 SpD
+Calm Nature
+- Thunder Wave
+- Encore
+- Seismic Toss
+- Soft-Boiled
+
+Choice Band OU (Clefable) @ Choice Band
+Ability: Cute Charm
+EVs: 64 HP / 252 Atk / 192 Spe
+Adamant Nature
+- Double-Edge / Body Slam / Return
+- Shadow Ball
+- Meteor Mash
+- Brick Break / Focus Punch
+
+Psych Up OU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Psych Up
+- Encore
+- Thunderbolt
+- Ice Beam
+
+Spiker OU (Cloyster) @ Leftovers
+Ability: Shell Armor
+EVs: 72 HP / 8 SpA / 244 SpD / 184 Spe
+Timid Nature
+- Spikes
+- Surf
+- Rapid Spin / Ice Beam
+- Explosion
+
+Physical Attacker OU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 Atk / 92 SpD
+Adamant Nature
+- Rock Slide
+- Earthquake
+- Toxic
+- Recover
+
+Defensive OU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 Def / 92 SpD
+Careful Nature
+- Amnesia
+- Barrier
+- Toxic
+- Rest
+
+Barrier + Mirror Coat OU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 Def / 92 SpD
+Careful Nature
+- Rock Slide
+- Barrier
+- Mirror Coat
+- Recover
+
+Special Attacker OU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 SpA / 92 SpD
+Modest Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Giga Drain
+- Hidden Power [Fire]
+- Toxic / Rock Slide / Earthquake
+- Recover
+
+Choice Band OU (Crobat) @ Choice Band
+Ability: Inner Focus
+EVs: 80 HP / 252 Atk / 176 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Sludge Bomb
+- Aerial Ace
+- Hidden Power [Ground] / Hidden Power [Fighting]
+- Shadow Ball
+
+Sleep Talk OU (Crobat) @ Leftovers
+Ability: Inner Focus
+EVs: 252 HP / 4 Def / 252 Spe
+Jolly Nature
+- Sleep Talk
+- Whirlwind
+
+Choice Band OU (Dodrio) @ Choice Band
+Ability: Early Bird
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Drill Peck
+- Return
+- Quick Attack
+- Hidden Power [Ground] / Hidden Power [Fighting]
+
+Flail OU (Dodrio) @ Liechi Berry
+Ability: Early Bird
+EVs: 248 HP / 252 Atk / 8 Def
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Substitute / Endure
+- Flail
+- Agility
+- Hidden Power [Ghost]
+
+Tank OU (Donphan) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 44 Atk / 188 Def / 24 Spe
+Impish / Adamant Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power [Rock]
+- Rest
+- Rapid Spin / Roar
+
+Choice Band OU (Donphan) @ Choice Band
+Ability: Sturdy
+EVs: 80 HP / 188 Atk / 216 Def / 24 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power [Bug] / Hidden Power [Ghost]
+- Rapid Spin
+
+Standard Dragon Dance OU (Dragonite) @ Leftovers
+Ability: Inner Focus
+EVs: 52 HP / 204 Atk / 68 SpA / 184 Spe
+Lonely Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power [Flying]
+- Earthquake
+- Dragon Dance
+- Thunder / Thunderbolt / Ice Beam
+
+SubPunch OU (Dragonite) @ Leftovers
+Ability: Inner Focus
+EVs: 120 HP / 64 Atk / 252 SpA / 68 SpD / 4 Spe
+Brave / Quiet Nature
+- Substitute
+- Focus Punch
+- Thunderbolt
+- Ice Beam
+
+Mixed Attacker OU (Dragonite) @ Leftovers
+Ability: Inner Focus
+EVs: 178 Atk / 252 SpA / 56 SpD / 24 Spe
+Brave Nature
+- Ice Beam
+- Focus Punch
+- Thunderbolt / Hidden Power [Grass]
+- Flamethrower / Hidden Power [Flying]
+
+Choice Band OU (Dragonite) @ Choice Band
+Ability: Inner Focus
+EVs: 60 HP / 252 Atk / 196 Spe
+Adamant / Lonely Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power [Flying]
+- Earthquake
+- Focus Punch
+- Thunder / Thunderbolt / Ice Beam / Sleep Talk
+
+Offensive Dragon Dance OU (Dragonite) @ Liechi Berry
+Ability: Inner Focus
+EVs: 4 HP / 252 Atk / 180 SpD / 72 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Double-Edge
+- Earthquake
+- Hidden Power [Flying]
+
+Choice Band OU (Dugtrio) @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power [Bug]
+- Aerial Ace
+- Rock Slide / Beat Up / Sunny Day
+
+Staller OU (Dusclops) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 36 Atk / 20 Def / 200 SpD
+Careful Nature
+- Shadow Ball / Night Shade
+- Focus Punch / Seismic Toss
+- Will-O-Wisp
+- Pain Split / Rest
+
+Calm Mind OU (Dusclops) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 200 Def / 56 SpA
+Bold Nature
+- Calm Mind
+- Ice Beam
+- Will-O-Wisp
+- Pain Split / Rest
+
+RestTalk OU (Dusclops) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 36 Atk / 20 Def / 200 SpD
+Careful Nature
+- Shadow Ball / Night Shade
+- Rest
+- Sleep Talk
+- Will-O-Wisp
+
+Mixed Sweeper OU (Electabuzz) @ Leftovers
+Ability: Static
+EVs: 84 Atk / 208 SpA / 216 Spe
+Modest / Mild Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Ice Punch
+- Hidden Power [Grass]
+- Cross Chop / Focus Punch
+
+SubPunch OU (Electabuzz) @ Leftovers
+Ability: Static
+EVs: 172 Atk / 98 SpA / 240 Spe
+Hasty Nature
+- Thunderbolt
+- Substitute
+- Focus Punch
+- Thunder Wave / Ice Punch / Fire Punch
+
+Support OU (Electabuzz) @ Leftovers
+Ability: Static
+EVs: 84 HP / 208 SpA / 216 Spe
+Modest / Bold Nature
+- Thunderbolt
+- Light Screen
+- Counter
+- Toxic / Ice Punch
+
+Explosion OU (Electrode) @ Leftovers / Liechi Berry
+Ability: Static
+EVs: 164 Atk / 168 SpA / 176 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Thunder Wave / Substitute
+- Hidden Power [Grass]
+- Explosion
+
+SubCM OU (Entei) @ Leftovers
+Ability: Pressure
+EVs: 132 HP / 228 SpA / 148 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Substitute
+- Calm Mind
+- Flamethrower / Fire Blast
+- Hidden Power [Grass]
+
+Sunnybeam OU (Entei) @ Leftovers
+Ability: Pressure
+EVs: 120 HP / 240 SpA / 148 Spe
+Timid Nature
+- Sunny Day
+- Calm Mind / Hidden Power [Ice]
+- Flamethrower / Fire Blast
+- Solar Beam
+
+EspyJump OU (Espeon) @ Leftovers
+Ability: Synchronize
+EVs: 200 HP / 236 SpD / 72 Spe
+Timid Nature
+- Psychic
+- Calm Mind
+- Substitute
+- Baton Pass
+
+Sunnybeam OU (Exeggutor) @ Leftovers / Lum Berry
+Ability: Chlorophyll
+EVs: 52 HP / 252 SpA / 204 Spe
+Modest Nature
+IVs: 30 Spe
+- Sleep Powder
+- Sunny Day
+- Solar Beam
+- Hidden Power [Ice] / Hidden Power [Fire]
+
+Stall OU (Exeggutor) @ Leftovers
+Ability: Chlorophyll
+EVs: 96 HP / 252 SpA / 96 SpD / 60 Spe
+Modest / Adamant Nature
+- Psychic
+- Sleep Powder
+- Leech Seed / Giga Drain
+- Explosion
+
+Offensive OU (Flygon) @ Leftovers
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power [Bug]
+- Substitute / Fire Blast
+
+Defensive OU (Flygon) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 196 Def / 28 SpD / 32 Spe
+Impish Nature
+- Protect
+- Earthquake
+- Rock Slide / Fire Blast
+- Toxic
+
+Choice Band OU (Flygon) @ Choice Band
+Ability: Levitate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power [Bug]
+- Gust / Toxic / Fire Blast
+
+Standard OU (Forretress) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power [Bug] / Explosion
+- Earthquake / Explosion
+
+Special Sweeper OU (Gardevoir) @ Leftovers
+Ability: Trace
+EVs: 56 HP / 252 SpA / 200 Spe
+Timid Nature
+- Calm Mind
+- Psychic
+- Thunderbolt / Ice Punch
+- Will-O-Wisp / Destiny Bond
+
+Trapper OU (Gardevoir) @ Leftovers
+Ability: Trace
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Calm Mind
+- Psychic
+- Mean Look
+- Hypnosis
+
+Mono-Attacker OU (Gardevoir) @ Leftovers
+Ability: Trace
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Substitute
+- Calm Mind
+- Psychic
+- Hypnosis
+
+Supporter OU (Gardevoir) @ Leftovers
+Ability: Trace
+EVs: 252 HP / 48 SpA / 176 SpD / 32 Spe
+Calm Nature
+- Psychic
+- Wish
+- Protect
+- Ice Punch / Thunderbolt
+
+Defensive OU (Gengar) @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 44 Def / 8 SpA / 112 SpD / 96 Spe
+Timid Nature
+- Will-O-Wisp
+- Taunt / Explosion
+- Thunderbolt
+- Ice Punch
+
+Offensive OU (Gengar) @ Leftovers
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt / Fire Punch
+- Ice Punch
+- Hidden Power [Grass]
+- Explosion / Hypnosis / Fire Punch
+
+Utility OU (Gengar) @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Hasty Nature
+- Hypnosis / Will-O-Wisp / Mean Look
+- Explosion / Destiny Bond
+- Ice Punch / Taunt / Focus Punch
+- Thunderbolt / Taunt / Will-O-Wisp / Mean Look
+
+Perish Trap OU (Gengar) @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 60 SpD / 200 Spe
+Timid Nature
+- Mean Look
+- Perish Song
+- Taunt / Substitute
+- Destiny Bond / Protect / Hypnosis
+
+Calm Mind OU (Golduck) @ Salac Berry
+Ability: Cloud Nine
+EVs: 4 Def / 252 SpA / 252 Spe
+Modest / Timid Nature
+- Calm Mind
+- Surf / Hydro Pump
+- Ice Beam
+- Endure / Substitute
+
+Choice Band OU (Golem) @ Choice Band
+Ability: Rock Head
+EVs: 200 HP / 220 Atk / 88 Spe
+Adamant Nature
+IVs: 30 Atk / 30 Def / 30 SpD
+- Earthquake
+- Rock Slide / Hidden Power [Rock]
+- Hidden Power [Bug] / Double-Edge
+- Explosion
+
+Bulk Up OU (Granbull) @ Leftovers
+Ability: Intimidate
+EVs: 172 HP / 252 Atk / 16 Def / 12 SpD / 56 Spe
+Adamant Nature
+- Bulk Up
+- Return
+- Earthquake / Shadow Ball
+- Rest
+
+SubPunch OU (Granbull) @ Leftovers
+Ability: Intimidate
+EVs: 196 HP / 252 Atk / 36 Def / 24 SpD
+Adamant / Brave Nature
+- Focus Punch
+- Substitute
+- Return
+- Shadow Ball
+
+Standard OU (Gyarados) @ Leftovers
+Ability: Intimidate
+EVs: 68 HP / 252 Atk / 188 Spe
+Adamant / Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power [Flying] / Hidden Power [Rock]
+- Earthquake
+- Double-Edge / Taunt / Thunder Wave
+
+Rest OU (Gyarados) @ Leftovers
+Ability: Intimidate
+EVs: 216 HP / 16 Atk / 88 SpD / 188 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power [Flying] / Hidden Power [Rock]
+- Earthquake
+- Rest
+
+Offensive OU (Hariyama) @ Leftovers
+Ability: Guts
+EVs: 252 Atk / 228 Def / 28 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Cross Chop / Focus Punch
+- Brick Break / Rock Slide
+- Knock Off
+- Hidden Power [Bug] / Hidden Power [Ghost] / Rock Slide
+
+Defensive Knock Off OU (Hariyama) @ Leftovers
+Ability: Thick Fat
+EVs: 4 Atk / 252 Def / 252 SpD
+Impish Nature
+IVs: 30 SpD / 30 Spe
+- Knock Off
+- Brick Break
+- Rest
+- Hidden Power [Bug]
+
+Standard OU (Heracross) @ Leftovers
+Ability: Guts
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+- Megahorn
+- Rock Slide
+- Focus Punch / Brick Break
+- Swords Dance / Substitute / Hidden Power [Ghost] / Brick Break
+
+SubSalac OU (Heracross) @ Salac Berry
+Ability: Swarm
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+IVs: 30 HP
+- Swords Dance
+- Megahorn
+- Substitute
+- Rock Slide / Focus Punch
+
+Choice Band OU (Heracross) @ Choice Band
+Ability: Swarm
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Megahorn
+- Brick Break / Focus Punch
+- Rock Slide
+- Hidden Power [Ghost] / Focus Punch
+
+Choice Band OU (Hitmonlee) @ Choice Band
+Ability: Limber
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 Def / 30 SpD
+- Brick Break / High Jump Kick
+- Hidden Power [Ghost]
+- Rock Slide
+- Mach Punch / Focus Punch
+
+Bulk Up OU (Hitmontop) @ Leftovers
+Ability: Intimidate
+EVs: 144 HP / 252 Atk / 112 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- High Jump Kick / Brick Break
+- Rock Slide
+- Hidden Power [Ghost] / Mach Punch
+
+Choice Band OU (Hitmontop) @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 Def / 30 SpD
+- High Jump Kick / Brick Break
+- Hidden Power [Ghost]
+- Mach Punch
+- Rock Slide
+
+Endeavor OU (Hitmontop) @ Salac Berry
+Ability: Intimidate
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpD
+- Substitute / Endure
+- Endeavor
+- Mach Punch
+- Hidden Power [Ghost]
+
+Counter OU (Hitmontop) @ Leftovers / Salac Berry
+Ability: Intimidate
+EVs: 252 HP / 136 Atk / 112 Def / 8 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Counter
+- Brick Break / High Jump Kick
+- Hidden Power [Ghost]
+- Endeavor / Mach Punch / Protect
+
+Pursuit OU (Houndoom) @ Leftovers
+Ability: Early Bird
+EVs: 56 HP / 252 SpA / 12 SpD / 188 Spe
+Timid Nature
+- Pursuit
+- Fire Blast / Flamethrower
+- Crunch / Hidden Power [Grass] / Hidden Power [Ice]
+- Will-O-Wisp / Toxic
+
+Superachi Offensive Calm Mind OU (Jirachi) @ Leftovers
+Ability: Serene Grace
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid / Modest Nature
+IVs: 30 Def / 30 SpA
+- Calm Mind
+- Psychic
+- Fire Punch / Ice Punch
+- Hidden Power [Grass] / Thunderbolt
+
+Defensive OU (Jirachi) @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 76 Def / 180 SpD
+Sassy / Calm Nature
+- Wish
+- Protect
+- Fire Punch
+- Body Slam / Toxic
+
+Wish + Calm Mind OU (Jirachi) @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 224 Def / 32 Spe
+Bold Nature
+- Wish
+- Calm Mind
+- Ice Punch / Psychic
+- Thunder / Thunderbolt / Fire Punch
+
+Substitute + Calm Mind OU (Jirachi) @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 80 SpA / 136 Spe
+Modest / Timid Nature
+- Substitute
+- Calm Mind
+- Psychic / Ice Punch
+- Fire Punch / Thunderbolt
+
+Mixed OU (Jirachi) @ Leftovers
+Ability: Serene Grace
+EVs: 136 Atk / 236 SpA / 136 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Dynamic Punch
+- Body Slam / Thunder Wave
+- Fire Punch
+- Hidden Power [Grass]
+
+Standard OU (Jolteon) @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Thunderbolt
+- Hidden Power [Ice] / Hidden Power [Grass]
+- Baton Pass / Thunder Wave
+- Roar / Thunder Wave
+
+SubSeed OU (Jumpluff) @ Leftovers
+Ability: Chlorophyll
+EVs: 188 HP / 104 SpD / 216 Spe
+Jolly Nature
+- Encore
+- Leech Seed
+- Substitute
+- Sleep Powder
+
+Offensive OU (Jumpluff) @ Leftovers
+Ability: Chlorophyll
+EVs: 148 HP / 140 Atk / 220 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power [Flying]
+- Swords Dance / Substitute
+- Leech Seed
+- Sleep Powder
+
+Special Sweeper OU (Jynx) @ Leftovers
+Ability: Oblivious
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Calm Mind
+- Ice Beam
+- Lovely Kiss
+- Substitute
+
+Calm Mind Trapper OU (Jynx) @ Lum Berry / Leftovers
+Ability: Oblivious
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Mean Look
+- Lovely Kiss
+- Calm Mind
+- Ice Beam
+
+Fake Tears OU (Jynx) @ Lum Berry / Leftovers
+Ability: Oblivious
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Lovely Kiss
+- Fake Tears
+- Psychic
+- Ice Beam
+
+Perish Trapper OU (Jynx) @ Leftovers
+Ability: Oblivious
+EVs: 252 HP / 70 SpD / 184 Spe
+Timid Nature
+- Mean Look
+- Perish Song
+- Substitute
+- Lovely Kiss
+
+Swords Dance + Flail OU (Kabutops) @ Salac Berry
+Ability: Battle Armor
+EVs: 12 HP / 252 Atk / 68 Def / 176 Spe
+Jolly Nature
+- Endure
+- Flail
+- Swords Dance
+- Rock Slide
+
+Knock Off OU (Kabutops) @ Leftovers
+Ability: Battle Armor
+EVs: 70 HP / 252 Atk / 188 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Knock Off
+- Rock Slide
+- Hidden Power [Ground]
+- Swords Dance
+
+Choice Band OU (Kabutops) @ Choice Band
+Ability: Battle Armor
+EVs: 70 HP / 252 Atk / 188 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Rock Slide
+- Double-Edge / Return
+- Hidden Power [Ground]
+- Brick Break / Knock Off
+
+Choice Band OU (Kecleon) @ Choice Band
+Ability: Color Change
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Return
+- Shadow Ball
+- Focus Punch / Brick Break
+- Trick
+
+Rain Dance Sweeper OU (Kingdra) @ Lum Berry / Leftovers
+Ability: Swift Swim
+EVs: 104 HP / 252 SpA / 152 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Rain Dance
+- Surf / Hydro Pump
+- Ice Beam
+- Hidden Power [Grass] / Hidden Power [Electric] / Hydro Pump
+
+RestTalk OU (Lanturn) @ Leftovers
+Ability: Volt Absorb
+EVs: 40 HP / 252 SpA / 216 SpD
+Modest Nature
+- Thunderbolt
+- Surf / Ice Beam
+- Rest
+- Sleep Talk
+
+Parafusion OU (Lanturn) @ Leftovers
+Ability: Volt Absorb
+EVs: 40 HP / 252 SpA / 216 SpD
+Modest Nature
+- Thunderbolt
+- Thunder Wave
+- Confuse Ray
+- Surf / Ice Beam
+
+RestTalk OU (Lapras) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 164 Def / 92 SpA
+Bold Nature
+- Ice Beam
+- Thunderbolt / Roar
+- Rest
+- Sleep Talk
+
+Utility OU (Lapras) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 164 Def / 92 SpA
+Bold Nature
+- Ice Beam
+- Thunderbolt
+- Toxic / Heal Bell
+- Roar
+
+Belly Drum OU (Linoone) @ Leftovers / Lum Berry / Salac Berry
+Ability: Pickup
+EVs: 108 HP / 252 Atk / 12 Def / 136 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Belly Drum
+- Extreme Speed
+- Shadow Ball
+- Hidden Power [Ground] / Hidden Power [Fighting] / Substitute
+
+SubFlail OU (Linoone) @ Salac Berry
+Ability: Pickup
+EVs: 120 HP / 252 Atk / 136 Spe
+Adamant Nature
+- Substitute / Endure
+- Belly Drum
+- Flail
+- Shadow Ball
+
+Choice Band OU (Linoone) @ Choice Band
+Ability: Pickup
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Lonely Nature
+IVs: 30 SpA / 30 SpD
+- Return / Extreme Speed
+- Shadow Ball
+- Hidden Power [Ground] / Hidden Power [Fighting]
+- Trick / Flail / Surf
+
+Stall OU (Ludicolo) @ Leftovers
+Ability: Rain Dish
+EVs: 252 HP / 36 SpA / 220 SpD
+Calm Nature
+- Surf / Seismic Toss
+- Leech Seed
+- Toxic
+- Synthesis / Protect
+
+Rain Dance Sweeper OU (Ludicolo) @ Leftovers / Lum Berry
+Ability: Swift Swim
+EVs: 152 HP / 252 SpA / 104 Spe
+Modest Nature
+- Rain Dance
+- Surf / Hydro Pump
+- Ice Beam
+- Leech Seed / Hidden Power [Grass]
+
+Bulk Up OU (Machamp) @ Leftovers
+Ability: Guts
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Cross Chop
+- Rock Slide
+- Hidden Power [Ghost] / Hidden Power [Bug]
+
+Choice Band OU (Machamp) @ Choice Band
+Ability: Guts
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Cross Chop
+- Rock Slide
+- Focus Punch
+- Hidden Power [Ghost] / Hidden Power [Bug]
+
+Mixed Sweeper OU (Magmar) @ Leftovers
+Ability: Flame Body
+EVs: 64 Atk / 252 SpA / 192 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Flamethrower / Fire Blast
+- Cross Chop / Focus Punch
+- Thunder Punch
+- Hidden Power [Grass] / Hidden Power [Ice]
+
+Trapper OU (Magneton) @ Magnet / Leftovers
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest / Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power [Fire] / Hidden Power [Grass]
+- Toxic / Thunder Wave
+- Protect / Substitute
+
+Haze OU (Mantine) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 108 Def / 140 SpD / 8 Spe
+Calm Nature
+- Surf
+- Ice Beam
+- Toxic
+- Haze
+
+RestTalk OU (Mantine) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 108 Def / 140 SpA / 8 Spe
+Calm Nature
+- Rest
+- Sleep Talk
+- Surf
+- Ice Beam / Toxic
+
+Swords Dance OU (Marowak) @ Thick Club
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Swords Dance
+- Bonemerang / Earthquake
+- Rock Slide
+- Focus Punch / Double-Edge
+
+All-Out Attacker OU (Marowak) @ Thick Club
+Ability: Rock Head
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Bonemerang / Earthquake
+- Rock Slide / Hidden Power [Rock]
+- Double-Edge
+- Focus Punch / Sing
+
+Choice Band OU (Medicham) @ Choice Band
+Ability: Pure Power
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+- Brick Break / High Jump Kick
+- Shadow Ball
+- Rock Slide
+- Fake Out / Focus Punch
+
+Bulk Up OU (Medicham) @ Leftovers
+Ability: Pure Power
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Bulk Up
+- Brick Break
+- Shadow Ball / Rock Slide
+- Recover / Rock Slide
+
+All-Out Attacker OU (Medicham) @ Leftovers
+Ability: Pure Power
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Brick Break
+- Focus Punch
+- Substitute / Rock Slide
+- Shadow Ball / Rock Slide
+
+Reversal OU (Medicham) @ Salac Berry
+Ability: Pure Power
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+- Substitute / Endure
+- Reversal
+- Focus Punch / Bulk Up
+- Shadow Ball
+
+Choice Band OU (Metagross) @ Choice Band
+Ability: Clear Body
+EVs: 128 HP / 252 Atk / 128 Spe
+Adamant Nature
+- Meteor Mash
+- Explosion
+- Earthquake
+- Rock Slide / Hidden Power [Bug]
+
+Agility OU (Metagross) @ Lum Berry / Leftovers
+Ability: Clear Body
+EVs: 168 HP / 252 Atk / 88 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+Bulky Attacker OU (Metagross) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 176 Atk / 80 Def
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Protect
+- Explosion
+
+Mixed OU (Metagross) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 SpA / 4 Spe
+Quiet Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Psychic
+- Hidden Power [Fire]
+- Meteor Mash
+- Explosion
+
+Standard OU (Milotic) @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+- Surf
+- Recover
+- Toxic
+- Refresh
+
+Curse OU (Miltank) @ Leftovers
+Ability: Thick Fat
+EVs: 220 HP / 192 Atk / 96 Def
+Impish Nature
+- Curse
+- Body Slam
+- Milk Drink
+- Heal Bell
+
+Psych Up OU (Miltank) @ Leftovers
+Ability: Thick Fat
+EVs: 220 HP / 192 Atk / 96 Def
+Impish Nature
+- Psych Up
+- Body Slam
+- Earthquake
+- Milk Drink
+
+Perish Trapper OU (Misdreavus) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 176 Def / 16 SpD / 64 Spe
+Calm Nature
+- Mean Look
+- Perish Song
+- Taunt / Destiny Bond
+- Protect
+
+Calm Mind OU (Misdreavus) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 176 Def / 16 SpD / 64 Spe
+Calm Nature
+- Calm Mind
+- Psychic / Hidden Power [Ice]
+- Thunderbolt
+- Substitute / Taunt
+
+Imprison OU (Misdreavus) @ Leftovers
+Ability: Levitate
+EVs: 236 HP / 68 Def / 124 SpA / 80 SpD
+Modest Nature
+IVs: 30 Spe
+- Hidden Power [Ice]
+- Thunderbolt
+- Thunder Wave
+- Imprison
+
+Standard OU (Moltres) @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid / Modest Nature
+IVs: 30 Def / 30 SpA
+- Flamethrower / Fire Blast
+- Hidden Power [Grass]
+- Will-O-Wisp
+- Roar / Overheat
+
+SubPunch OU (Muk) @ Leftovers
+Ability: Sticky Hold
+EVs: 252 HP / 196 Atk / 60 SpD
+Adamant / Brave Nature
+- Sludge Bomb
+- Substitute
+- Focus Punch
+- Fire Blast / Hidden Power [Ghost] / Ice Punch
+
+Curse OU (Muk) @ Leftovers
+Ability: Sticky Hold
+EVs: 252 HP / 156 Atk / 100 SpD
+Sassy / Careful Nature
+- Curse
+- Sludge Bomb
+- Fire Blast / Hidden Power [Ghost]
+- Explosion / Rest
+
+Choice Band OU (Muk) @ Choice Band
+Ability: Sticky Hold
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Sludge Bomb
+- Focus Punch
+- Hidden Power [Ghost]
+- Explosion
+
+Choice Band OU (Nidoking) @ Choice Band
+Ability: Poison Point
+EVs: 4 HP / 252 Atk / 252 Spe
+Hasty / Lonely / Naive Nature
+- Earthquake
+- Megahorn
+- Sludge Bomb
+- Ice Beam / Rock Slide
+
+Mixed Sweeper OU (Nidoking) @ Leftovers
+Ability: Poison Point
+EVs: 240 Atk / 120 SpA / 148 Spe
+Lonely Nature
+- Earthquake
+- Megahorn
+- Thunderbolt / Fire Blast
+- Ice Beam
+
+SubPunch OU (Nidoking) @ Leftovers
+Ability: Poison Point
+EVs: 200 HP / 56 Atk / 252 SpA
+Mild / Rash / Quiet Nature
+- Substitute
+- Focus Punch
+- Thunderbolt
+- Ice Beam
+
+Choice Band OU (Nidoqueen) @ Choice Band
+Ability: Poison Point
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Adamant Nature
+- Earthquake
+- Shadow Ball
+- Sludge Bomb
+- Superpower / Ice Beam
+
+Grudge OU (Ninetales) @ Leftovers
+Ability: Flash Fire
+EVs: 100 HP / 252 SpA / 156 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Grudge
+- Hidden Power [Grass] / Substitute
+- Will-O-Wisp
+
+All-out Attacker OU (Ninjask) @ Choice Band / Leftovers
+Ability: Speed Boost
+EVs: 60 HP / 252 Atk / 196 Spe
+Adamant / Jolly Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Silver Wind
+- Aerial Ace
+- Hidden Power [Rock]
+- Shadow Ball / Swords Dance
+
+Rain Dance Sweeper OU (Omastar) @ Leftovers / Lum Berry
+Ability: Swift Swim
+EVs: 116 HP / 252 SpA / 140 Spe
+Modest / Timid Nature
+IVs: 30 SpA
+- Rain Dance
+- Hydro Pump / Surf
+- Ice Beam
+- Hidden Power [Electric] / Hidden Power [Grass]
+
+Spikes OU (Omastar) @ Leftovers
+Ability: Shell Armor
+EVs: 252 HP / 200 Def / 56 SpA
+Bold Nature
+- Spikes
+- Surf
+- Ice Beam
+- Thief / Toxic / Protect
+
+Standard OU (Porygon2) @ Leftovers
+Ability: Trace
+EVs: 252 HP / 200 Def / 56 SpD
+Bold Nature
+- Recover
+- Ice Beam
+- Thunderbolt / Thunder / Toxic
+- Thunder Wave / Toxic
+
+Curse + Rest OU (Quagsire) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 216 Def / 40 SpD
+Relaxed Nature
+- Rest
+- Curse
+- Earthquake
+- Ice Beam
+
+Calm Mind Sweeper OU (Raikou) @ Leftovers
+Ability: Pressure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Calm Mind
+- Thunderbolt
+- Hidden Power [Grass] / Hidden Power [Ice]
+- Substitute / Roar
+
+Rest + Calm Mind OU (Raikou) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 120 SpA / 136 Spe
+Modest Nature
+- Rest
+- Calm Mind
+- Thunderbolt
+- Sleep Talk / Hidden Power [Grass] / Hidden Power [Ice]
+
+Pure RestTalk OU (Raikou) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 120 SpA / 136 Spe
+Modest Nature
+- Rest
+- Sleep Talk
+- Thunderbolt
+- Roar / Hidden Power [Grass] / Hidden Power [Ice]
+
+Offensive OU (Regice) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 104 Atk / 152 SpA
+Quiet Nature
+- Ice Beam
+- Thunderbolt / Thunder
+- Explosion
+- Thunder Wave / Hidden Power [Fire]
+
+Physical Attacker OU (Regirock) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant / Impish Nature
+- Rock Slide / Hidden Power [Rock]
+- Focus Punch
+- Thunder Wave / Counter
+- Explosion
+
+Curse OU (Regirock) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 180 Atk / 76 SpD
+Adamant Nature
+- Curse
+- Rock Slide / Hidden Power [Rock]
+- Earthquake
+- Explosion / Rest
+
+Choice Band OU (Regirock) @ Choice Band
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Hidden Power [Rock]
+- Superpower
+- Earthquake
+- Explosion
+
+Swagger + Psych Up OU (Regirock) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant / Impish Nature
+- Swagger
+- Psych Up
+- Superpower
+- Rock Slide / Hidden Power [Rock]
+
+Mixed Wall OU (Registeel) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 212 SpD / 44 Spe
+Careful Nature
+- Thunder Wave
+- Seismic Toss
+- Counter / Toxic
+- Explosion
+
+Choice Band OU (Rhydon) @ Choice Band
+Ability: Rock Head
+EVs: 252 HP / 252 Atk / 4 Spe
+Adamant Nature
+- Megahorn
+- Earthquake
+- Rock Slide / Rock Blast / Hidden Power [Rock]
+- Focus Punch / Double-Edge
+
+Substitute OU (Rhydon) @ Leftovers
+Ability: Lightning Rod
+EVs: 212 HP / 122 Atk / 176 Spe
+Adamant Nature
+- Earthquake
+- Swords Dance / Megahorn
+- Rock Slide / Rock Blast
+- Substitute
+
+Physically Defensive OU (Sableye) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Recover
+- Knock Off
+- Seismic Toss
+- Psych Up
+
+Mixed OU (Salamence) @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash / Naive Nature
+IVs: 30 Def / 30 SpA
+- Dragon Claw / Rock Slide
+- Brick Break
+- Hidden Power [Grass] / Wish
+- Fire Blast
+
+Choice Band OU (Salamence) @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power [Flying]
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Dragon Dance OU (Salamence) @ Leftovers
+Ability: Intimidate
+EVs: 116 HP / 252 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power [Flying]
+- Rock Slide
+- Earthquake
+
+SubSeed OU (Sceptile) @ Leftovers
+Ability: Overgrow
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Leaf Blade
+- Leech Seed
+- Substitute
+- Hidden Power [Ice] / Hidden Power [Fire]
+
+Endeavor + SubPetaya OU (Sceptile) @ Petaya Berry
+Ability: Overgrow
+EVs: 28 HP / 252 SpA / 228 Spe
+Timid Nature
+IVs: 30 Spe
+- Leaf Blade
+- Hidden Power [Ice] / Hidden Power [Fire]
+- Endeavor
+- Substitute
+
+Swords Dance Mixed Sweeper OU (Sceptile) @ Leftovers
+Ability: Overgrow
+EVs: 252 Atk / 36 SpA / 220 Spe
+Hasty Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Swords Dance
+- Leaf Blade / Thunder Punch
+- Hidden Power [Flying]
+- Brick Break
+
+All-Out Mixed Sweeper OU (Sceptile) @ Leftovers
+Ability: Overgrow
+EVs: 32 Atk / 252 SpA / 224 Spe
+Hasty Nature
+IVs: 30 Spe
+- Leaf Blade
+- Thunder Punch
+- Hidden Power [Ice]
+- Focus Punch
+
+200 Metagame OU (Sceptile) @ Leftovers
+Ability: Overgrow
+EVs: 36 HP / 252 SpA / 220 Spe
+Timid Nature
+IVs: 30 Spe
+- Leaf Blade
+- Leech Seed
+- Hidden Power [Ice] / Hidden Power [Fire] / Protect
+- Toxic
+
+Swords Dance OU (Scizor) @ Leftovers / Liechi Berry
+Ability: Swarm
+EVs: 108 HP / 252 Atk / 148 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Swords Dance
+- Silver Wind
+- Hidden Power [Rock]
+- Agility
+
+Reversal OU (Scizor) @ Liechi Berry
+Ability: Swarm
+EVs: 108 HP / 252 Atk / 148 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Agility
+- Endure
+- Reversal
+- Hidden Power [Ghost] / Swords Dance
+
+Choice Band OU (Scizor) @ Choice Band
+Ability: Swarm
+EVs: 30 HP / 252 Atk / 228 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Silver Wind
+- Hidden Power [Rock] / Hidden Power [Ground]
+- Steel Wing
+- Quick Attack / Double-Edge
+
+SunnyBeam OU (Shiftry) @ Leftovers
+Ability: Chlorophyll
+EVs: 136 HP / 92 Atk / 252 SpA / 28 Spe
+Rash / Mild Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Explosion / Brick Break
+- Sunny Day
+- Solar Beam
+- Hidden Power [Fire] / Hidden Power [Ice] / Brick Break
+
+Standard OU (Skarmory) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck / Toxic
+- Protect / Toxic / Taunt / Thief
+
+Offensive Spikes OU (Skarmory) @ Leftovers
+Ability: Keen Eye
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Spikes
+- Drill Peck
+- Hidden Power [Ground]
+- Taunt
+
+Choice Band OU (Slaking) @ Choice Band
+Ability: Truant
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Return / Double-Edge
+- Earthquake
+- Shadow Ball
+- Focus Punch
+
+Defensive OU (Slowbro) @ Leftovers
+Ability: Own Tempo
+EVs: 252 HP / 176 Def / 28 SpA / 52 SpD
+Bold Nature
+- Surf
+- Psychic / Ice Beam
+- Rest
+- Calm Mind / Thunder Wave
+
+SubPunch OU (Slowbro) @ Leftovers
+Ability: Own Tempo
+EVs: 252 HP / 96 Atk / 160 SpA
+Relaxed Nature
+- Substitute
+- Focus Punch
+- Surf
+- Psychic / Ice Beam
+
+Curse OU (Slowbro) @ Leftovers
+Ability: Own Tempo
+EVs: 252 HP / 176 Atk / 80 SpD
+Brave / Adamant Nature
+- Curse
+- Earthquake
+- Ice Beam / Shadow Ball
+- Rest / Surf
+
+Standard Spikes Lead OU (Smeargle) @ Salac Berry / Leftovers / Lum Berry
+Ability: Own Tempo
+EVs: 68 HP / 188 SpD / 252 Spe
+Jolly Nature
+- Spore
+- Spikes
+- Whirlwind / Encore / Will-O-Wisp / Thunder Wave / Substitute
+- Destiny Bond / Explosion / Endeavor / Transform / Baton Pass
+
+Offensive Curse OU (Snorlax) @ Leftovers
+Ability: Immunity
+EVs: 204 HP / 224 Atk / 60 Def / 8 SpD / 12 Spe
+Adamant Nature
+- Curse
+- Body Slam / Return / Double-Edge / Earthquake / Focus Punch
+- Shadow Ball
+- Earthquake / Self-Destruct / Focus Punch
+
+CurseRestLax OU (Snorlax) @ Leftovers
+Ability: Immunity
+EVs: 144 HP / 96 Atk / 132 Def / 136 SpD
+Careful Nature
+- Curse
+- Rest
+- Return / Body Slam
+- Shadow Ball / Earthquake / Hidden Power [Bug] / Hidden Power [Steel]
+
+Utility Lax OU (Snorlax) @ Leftovers
+Ability: Immunity
+EVs: 92 HP / 116 Atk / 144 Def / 144 SpD / 12 Spe
+Adamant Nature
+- Self-Destruct
+- Body Slam / Return
+- Shadow Ball
+- Focus Punch / Earthquake
+
+Offensive OU (Starmie) @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Rapid Spin / Psychic / Recover
+
+Defensive OU (Starmie) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 40 SpA / 216 Spe
+Timid Nature
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave / Psychic / Thunderbolt / Ice Beam
+
+Standard Wall OU (Steelix) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 36 Atk / 220 SpD
+Impish Nature
+- Earthquake
+- Toxic / Hidden Power [Rock]
+- Roar
+- Rest / Explosion
+
+Choice Band OU (Steelix) @ Choice Band
+Ability: Rock Head
+EVs: 144 HP / 228 Atk / 136 SpD
+Adamant / Impish Nature
+- Earthquake
+- Iron Tail / Hidden Power [Steel]
+- Double-Edge / Hidden Power [Rock] / Rock Slide
+- Explosion
+
+Defensive OU (Suicune) @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar / Ice Beam / Sleep Talk
+
+Offensive OU (Suicune) @ Leftovers
+Ability: Pressure
+EVs: 28 HP / 252 SpA / 228 Spe
+Modest Nature
+- Calm Mind
+- Hydro Pump / Surf
+- Ice Beam
+- Roar / Hidden Power [Grass] / Toxic / Rest
+
+Substitute OU (Suicune) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 104 SpA / 152 Spe
+Modest Nature
+- Substitute
+- Calm Mind
+- Surf / Hydro Pump
+- Ice Beam / Rain Dance / Toxic
+
+Modest RestTalk OU (Suicune) @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 SpA / 16 Spe
+Modest Nature
+- Calm Mind
+- Surf
+- Rest
+- Sleep Talk
+
+Standard Defensive OU (Swampert) @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 216 Def / 44 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Protect
+- Hydro Pump / Roar / Refresh
+
+Surf Defensive OU (Swampert) @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+- Surf
+- Toxic / Roar
+- Protect
+- Refresh / Roar
+
+Standard Offensive OU (Swampert) @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 236 SpA / 32 Spe
+Quiet Nature
+- Hydro Pump
+- Ice Beam
+- Earthquake
+- Focus Punch / Curse / Refresh
+
+Substitute + Salac Berry OU (Swampert) @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+- Substitute
+- Endeavor
+- Hydro Pump / Surf
+- Roar / Ice Beam
+
+Choice Band OU (Swellow) @ Choice Band
+Ability: Guts
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Aerial Ace
+- Return / Double-Edge
+- Hidden Power [Fighting] / Hidden Power [Ground]
+- Facade / Sleep Talk
+
+Endeavor OU (Swellow) @ Liechi Berry / Petaya Berry
+Ability: Guts
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Substitute
+- Endeavor
+- Baton Pass
+- Return / Quick Attack
+
+Choice Band OU (Tauros) @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 Def / 30 SpD
+- Return
+- Earthquake
+- Hidden Power [Ghost]
+- Double-Edge
+
+Special Sweeper OU (Typhlosion) @ Petaya Berry
+Ability: Blaze
+EVs: 60 HP / 252 SpA / 12 SpD / 184 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Substitute
+- Sunny Day
+- Flamethrower
+- Hidden Power [Grass] / Thunder Punch
+
+Mixed Attacker OU (Typhlosion) @ Leftovers
+Ability: Blaze
+EVs: 32 HP / 16 Atk / 252 SpA / 208 Spe
+Rash / Mild Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast / Flamethrower
+- Focus Punch
+- Thunder Punch / Substitute
+- Hidden Power [Grass] / Hidden Power [Ice]
+
+Fast Dragon Dance OU (Tyranitar) @ Lum Berry
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Naive Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power [Bug] / Hidden Power [Grass] / Ice Beam
+
+Bulky Dragon Dance OU (Tyranitar) @ Leftovers / Lum Berry
+Ability: Sand Stream
+EVs: 248 HP / 80 Atk / 180 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power [Bug] / Taunt
+
+Bulky Physical Attacker OU (Tyranitar) @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power [Bug]
+- Focus Punch / Roar
+
+Pursuit OU (Tyranitar) @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest / Quiet Nature
+- Pursuit
+- Crunch
+- Fire Blast / Ice Beam
+- Roar / Hidden Power [Grass] / Ice Beam / Brick Break
+
+Mixed OU (Tyranitar) @ Lum Berry / Leftovers
+Ability: Sand Stream
+EVs: 4 Atk / 252 SpA / 252 Spe
+Hasty / Naive Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power [Grass]
+- Ice Beam / Rock Slide / Crunch
+- Brick Break / Focus Punch
+
+Choice Band OU (Tyranitar) @ Choice Band
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power [Bug]
+
+Mean Look + Baton Pass OU (Umbreon) @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 32 Def / 224 Spe
+Bold / Calm Nature
+- Mean Look
+- Baton Pass
+- Taunt
+- Wish / Moonlight
+
+Curse + Baton Pass OU (Umbreon) @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 120 Def / 136 SpD
+Careful / Calm Nature
+- Curse
+- Baton Pass
+- Taunt
+- Moonlight
+
+WishPasser OU (Umbreon) @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 120 Def / 136 SpD
+Sassy Nature
+IVs: 0 Spe
+- Wish
+- Protect
+- Baton Pass
+- Toxic / Substitute
+
+Mean Look + Toxic OU (Umbreon) @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 32 Def / 224 Spe
+Careful Nature
+- Mean Look
+- Toxic
+- Taunt / Protect
+- Moonlight / Wish
+
+Choice Band OU (Ursaring) @ Choice Band
+Ability: Guts
+EVs: 160 HP / 252 Atk / 96 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Return
+- Earthquake
+- Hidden Power [Ghost]
+- Focus Punch / Sleep Talk
+
+Swords Dance OU (Ursaring) @ Leftovers
+Ability: Guts
+EVs: 160 HP / 252 Atk / 96 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Swords Dance
+- Return
+- Hidden Power [Ghost]
+- Focus Punch / Earthquake
+
+Bulk Up OU (Ursaring) @ Leftovers
+Ability: Guts
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Return
+- Hidden Power [Ghost]
+- Earthquake / Focus Punch
+
+Substitute + WishPass OU (Vaporeon) @ Leftovers
+Ability: Water Absorb
+EVs: 248 HP / 228 Def / 32 SpD
+Bold Nature
+- Surf
+- Substitute
+- Wish
+- Baton Pass
+
+Wall OU (Vaporeon) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 228 Def / 28 SpD
+Bold Nature
+- Surf
+- Wish
+- Protect
+- Toxic / Ice Beam
+
+Phazer OU (Vaporeon) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 228 Def / 28 SpD
+Bold Nature
+- Surf
+- Haze / Roar
+- Wish
+- Ice Beam / Protect / Toxic
+
+Acid Armor + Baton Pass OU (Vaporeon) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 228 Def / 28 SpD
+Bold / Calm Nature
+- Acid Armor
+- Baton Pass
+- Roar
+- Substitute / Wish
+
+Disabler OU (Venusaur) @ Leftovers
+Ability: Overgrow
+EVs: 252 HP / 84 Def / 148 SpD / 24 Spe
+Careful Nature
+- Sleep Powder
+- Leech Seed
+- Sludge Bomb
+- Synthesis
+
+Physical Attacker OU (Venusaur) @ Leftovers
+Ability: Overgrow
+EVs: 208 HP / 192 Atk / 108 Spe
+Adamant Nature
+- Curse / Swords Dance
+- Sludge Bomb
+- Earthquake
+- Sleep Powder / Hidden Power [Ghost]
+
+Special Attacker OU (Venusaur) @ Leftovers
+Ability: Overgrow
+EVs: 252 HP / 64 Def / 80 SpA / 56 SpD / 56 Spe
+Calm Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Razor Leaf
+- Hidden Power [Fire]
+- Leech Seed
+- Sleep Powder
+
+Defensive OU (Weezing) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 252 Def / 4 Spe
+Impish / Bold Nature
+- Sludge Bomb / Flamethrower
+- Haze
+- Will-O-Wisp
+- Pain Split / Rest
+
+Offensive OU (Weezing) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 176 Atk / 68 SpA / 12 Spe
+Brave Nature
+- Sludge Bomb
+- Flamethrower / Fire Blast
+- Haze / Will-O-Wisp
+- Explosion
+
+Swords Dance OU (Zangoose) @ Leftovers / Liechi Berry
+Ability: Immunity
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Swords Dance
+- Return
+- Shadow Ball
+- Brick Break / Hidden Power [Ground] / Quick Attack
+
+Counter OU (Zangoose) @ Leftovers
+Ability: Immunity
+EVs: 28 HP / 252 Atk / 228 Spe
+Jolly Nature
+- Counter
+- Taunt
+- Return
+- Shadow Ball
+
+Flail OU (Zangoose) @ Liechi Berry / Salac Berry
+Ability: Immunity
+EVs: 252 Atk / 40 SpA / 216 Spe
+Lonely / Naughty Nature
+- Substitute / Endure
+- Flail
+- Shadow Ball
+- Swords Dance / Fire Blast / Focus Punch
+
+Choice Band OU (Zangoose) @ Choice Band
+Ability: Immunity
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Return
+- Focus Punch
+- Shadow Ball
+- Brick Break / Hidden Power [Ground]
+
+Standard Offensive OU (Zapdos) @ Leftovers
+Ability: Pressure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power [Grass] / Hidden Power [Ice]
+- Thunder Wave / Toxic
+- Roar / Baton Pass / Protect / Toxic
+
+Rest OU (Zapdos) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 252 SpD / 4 Spe
+Calm Nature
+- Thunderbolt
+- Rest
+- Toxic
+- Roar / Rain Dance / Light Screen
+
+Mixed OU (Zapdos) @ Leftovers
+Ability: Pressure
+EVs: 120 Atk / 252 SpA / 136 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Drill Peck
+- Hidden Power [Grass] / Hidden Power [Fighting]
+- Agility / Toxic / Thunder Wave
+
+=== Smogon RS dex: UU (158 sets) ===
+
+Swords Dance + Baton Pass UU (Absol) @ Leftovers / Salac Berry
+Ability: Pressure
+EVs: 252 HP / 32 Atk / 224 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Swords Dance
+- Shadow Ball / Substitute
+- Hidden Power [Fighting] / Taunt
+- Baton Pass
+
+Standard UU (Aggron) @ Leftovers
+Ability: Sturdy
+EVs: 228 HP / 252 Atk / 28 SpA
+Brave Nature
+- Rock Slide
+- Ice Beam
+- Substitute
+- Focus Punch
+
+Staller UU (Altaria) @ Leftovers
+Ability: Natural Cure
+EVs: 248 HP / 44 Def / 216 SpD
+Calm Nature
+- Toxic / Hidden Power [Grass]
+- Fire Blast / Flamethrower
+- Haze / Perish Song / Sing
+- Rest
+
+Dragon Dance UU (Altaria) @ Leftovers
+Ability: Natural Cure
+EVs: 188 HP / 252 Atk / 44 Def / 24 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power [Flying]
+- Earthquake
+- Rest / Fire Blast / Flamethrower
+
+Cleric UU (Ampharos) @ Leftovers
+Ability: Static
+EVs: 252 HP / 88 Def / 32 SpA / 120 SpD / 16 Spe
+Modest Nature
+IVs: 30 Spe
+- Thunderbolt
+- Hidden Power [Ice]
+- Toxic / Thunder Wave
+- Heal Bell
+
+Wallbreaker UU (Arcanine) @ Leftovers / No Item
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power [Grass]
+- Toxic / Thief
+- Extreme Speed
+
+Sunny Day UU (Arcanine) @ Charcoal
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power [Grass]
+- Sunny Day
+- Extreme Speed
+
+Mixed Attacker UU (Arcanine) @ Leftovers
+Ability: Intimidate
+EVs: 80 Atk / 252 SpA / 176 Spe
+Naive Nature
+IVs: 30 SpA / 30 SpD
+- Fire Blast
+- Hidden Power [Ground]
+- Crunch
+- Extreme Speed
+
+SubPunch UU (Azumarill) @ Leftovers
+Ability: Huge Power
+EVs: 252 HP / 252 Atk / 4 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Substitute
+- Focus Punch
+- Hidden Power [Ghost]
+- Sing / Encore
+
+Choice Band UU (Azumarill) @ Choice Band
+Ability: Huge Power
+EVs: 240 HP / 244 Atk / 24 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Focus Punch
+- Return
+- Hidden Power [Ghost]
+- Iron Tail / Hydro Pump
+
+Support UU (Banette) @ Leftovers
+Ability: Insomnia
+EVs: 112 HP / 252 Atk / 144 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Hidden Power [Fighting]
+- Knock Off
+- Shadow Ball
+- Will-O-Wisp
+
+Choice Band UU (Banette) @ Choice Band
+Ability: Insomnia
+EVs: 112 HP / 252 Atk / 144 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Shadow Ball
+- Hidden Power [Fighting]
+- Will-O-Wisp / Toxic
+- Destiny Bond / Hyper Beam
+
+Salac + Destiny Bond UU (Banette) @ Salac Berry
+Ability: Insomnia
+EVs: 32 HP / 252 Atk / 224 Spe
+Adamant / Jolly Nature
+- Destiny Bond
+- Endure / Hidden Power [Fighting]
+- Shadow Ball
+- Will-O-Wisp
+
+Standard UU (Blastoise) @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 148 Def / 68 SpA / 40 Spe
+Bold Nature
+- Surf
+- Ice Beam
+- Sleep Talk / Rapid Spin / Toxic
+- Rest
+
+Destiny Bond UU (Cacturne) @ Salac Berry
+Ability: Sand Veil
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpD
+- Endure
+- Destiny Bond
+- Focus Punch
+- Hidden Power [Ghost]
+
+RestTalk UU (Camerupt) @ Leftovers
+Ability: Magma Armor
+EVs: 92 HP / 176 Atk / 240 SpD
+Brave Nature
+- Earthquake
+- Flamethrower / Fire Blast
+- Rest
+- Sleep Talk
+
+Choice Band UU (Camerupt) @ Choice Band
+Ability: Magma Armor
+EVs: 4 HP / 252 Atk / 252 SpA
+Brave Nature
+- Earthquake
+- Overheat / Fire Blast
+- Rock Slide / Hidden Power [Rock]
+- Explosion
+
+Tank UU (Camerupt) @ Leftovers
+Ability: Magma Armor
+EVs: 28 HP / 188 Atk / 136 SpA / 156 SpD
+Brave Nature
+- Earthquake
+- Fire Blast / Flamethrower
+- Toxic
+- Explosion
+
+Belly Drum UU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 224 HP / 252 Atk / 32 Spe
+Adamant Nature
+- Belly Drum
+- Meteor Mash / Thunder Wave / Cosmic Power
+- Soft-Boiled
+- Return
+
+Calm Mind + BoltBeam UU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 72 Def / 184 SpA
+Modest Nature
+- Calm Mind
+- Ice Beam
+- Soft-Boiled / Rest
+- Thunderbolt
+
+Counter UU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 72 Atk / 184 Def
+Impish Nature
+- Shadow Ball
+- Return / Seismic Toss
+- Counter
+- Soft-Boiled
+
+Cosmic Power Staller UU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 240 Def / 16 SpD
+Calm Nature
+- Cosmic Power
+- Rest
+- Seismic Toss
+- Encore / Toxic
+
+Choice Band UU (Clefable) @ Choice Band
+Ability: Cute Charm
+EVs: 64 HP / 252 Atk / 192 Spe
+Adamant Nature
+- Double-Edge / Body Slam / Return
+- Shadow Ball
+- Meteor Mash
+- Brick Break / Focus Punch
+
+Physically based UU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 Atk / 92 SpD
+Adamant Nature
+- Rock Slide
+- Earthquake
+- Toxic
+- Recover
+
+Staller UU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 Def / 92 SpD
+Careful Nature
+- Amnesia
+- Barrier
+- Toxic
+- Rest
+
+Barrier + Mirror Coat UU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 Def / 92 SpD
+Careful Nature
+- Rock Slide
+- Barrier
+- Mirror Coat
+- Recover
+
+Specially based UU (Cradily) @ Leftovers
+Ability: Suction Cups
+EVs: 252 HP / 164 SpA / 92 SpD
+Modest Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Giga Drain
+- Hidden Power [Fire]
+- Toxic / Rock Slide / Earthquake
+- Recover
+
+Paraflinch UU (Dunsparce) @ Leftovers
+Ability: Serene Grace
+EVs: 204 HP / 136 Atk / 64 Def / 104 SpD
+Adamant Nature
+- Headbutt
+- Thunder Wave / Body Slam
+- Shadow Ball
+- Rock Slide
+
+Special Sweeper UU (Electabuzz) @ Leftovers
+Ability: Static
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest / Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Ice Punch
+- Hidden Power [Grass]
+- Thief / Substitute / Toxic
+
+SubPunch UU (Electabuzz) @ Leftovers
+Ability: Static
+EVs: 172 Atk / 98 SpA / 240 Spe
+Hasty Nature
+- Thunderbolt
+- Substitute
+- Thunder Wave / Ice Punch / Fire Punch
+- Focus Punch
+
+Support UU (Electabuzz) @ Leftovers
+Ability: Static
+EVs: 84 HP / 208 SpA / 216 Spe
+Modest / Bold Nature
+- Thunderbolt
+- Light Screen
+- Counter
+- Toxic / Ice Punch
+
+Substitute UU (Electrode) @ Petaya Berry / Magnet / Leftovers / Liechi Berry
+Ability: Static
+EVs: 12 HP / 32 Atk / 116 Def / 252 SpA / 96 Spe
+Rash / Mild / Naive Nature
+IVs: 30 Spe
+- Thunderbolt
+- Substitute
+- Explosion
+- Hidden Power [Ice] / Toxic
+
+Mixed Attacker UU (Exploud) @ Leftovers
+Ability: Soundproof
+EVs: 220 HP / 180 Atk / 108 Spe
+Adamant Nature
+- Return
+- Shadow Ball / Earthquake
+- Substitute / Earthquake
+- Flamethrower / Fire Blast / Overheat
+
+Choice Band UU (Fearow) @ Choice Band
+Ability: Keen Eye
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Quick Attack
+- Drill Peck
+- Return
+- Hidden Power [Ground]
+
+Baton Pass UU (Fearow) @ Leftovers / Liechi Berry
+Ability: Keen Eye
+EVs: 252 HP / 252 Atk / 4 Def
+Adamant / Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Baton Pass
+- Agility / Substitute
+- Return
+- Hidden Power [Ground]
+
+Physical Sweeper UU (Feraligatr) @ Leftovers
+Ability: Torrent
+EVs: 170 HP / 252 Atk / 88 Spe
+Adamant / Brave Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power [Flying] / Rock Slide
+- Swords Dance
+- Hydro Pump
+
+SubPunch UU (Feraligatr) @ Leftovers
+Ability: Torrent
+EVs: 136 HP / 116 Atk / 136 Def / 120 SpA
+Brave Nature
+- Substitute
+- Focus Punch
+- Surf
+- Rest / Ice Beam
+
+Calm Mind + Baton Pass UU (Girafarig) @ Leftovers
+Ability: Early Bird
+EVs: 252 HP / 96 Def / 160 SpD
+Bold Nature
+- Psychic
+- Thunderbolt
+- Calm Mind
+- Baton Pass
+
+WishPasser UU (Girafarig) @ Leftovers
+Ability: Early Bird
+EVs: 252 HP / 96 Def / 160 SpD
+Bold Nature
+- Calm Mind / Agility
+- Wish
+- Substitute
+- Baton Pass
+
+Spikes UU (Glalie) @ Leftovers
+Ability: Inner Focus
+EVs: 252 HP / 4 Atk / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpA
+- Spikes
+- Explosion
+- Earthquake
+- Hidden Power [Grass]
+
+Swords Dance UU (Gligar) @ Leftovers
+Ability: Hyper Cutter
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Swords Dance
+- Earthquake
+- Hidden Power [Flying]
+- Quick Attack / Iron Tail
+
+Choice Band UU (Gligar) @ Choice Band
+Ability: Hyper Cutter
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power [Flying]
+- Iron Tail
+- Quick Attack
+
+Calm Mind UU (Golduck) @ Leftovers
+Ability: Cloud Nine
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid / Modest Nature
+IVs: 30 Def / 30 SpA
+- Calm Mind
+- Hydro Pump
+- Psychic
+- Hidden Power [Grass] / Surf
+
+RestTalk UU (Golem) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 240 Atk / 16 Def
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power [Rock] / Rock Slide
+- Rest
+- Sleep Talk
+
+Choice Band UU (Golem) @ Choice Band
+Ability: Rock Head
+EVs: 252 HP / 252 Atk / 4 Spe
+Adamant / Impish Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide / Hidden Power [Rock]
+- Hidden Power [Bug] / Double-Edge
+- Explosion
+
+Rain Dance Sweeper UU (Gorebyss) @ Leftovers
+Ability: Swift Swim
+EVs: 56 HP / 252 SpA / 200 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Rain Dance
+- Surf / Hydro Pump
+- Ice Beam
+- Hidden Power [Grass] / Hidden Power [Electric]
+
+Baton Pass UU (Gorebyss) @ Leftovers
+Ability: Swift Swim
+EVs: 252 HP / 136 Def / 60 SpD / 60 Spe
+Bold Nature
+- Baton Pass
+- Surf
+- Agility
+- Amnesia / Iron Defense / Ice Beam
+
+Offensive Utility UU (Granbull) @ Leftovers
+Ability: Intimidate
+EVs: 252 HP / 40 Atk / 216 Def
+Adamant Nature
+- Return / Body Slam
+- Focus Punch / Earthquake
+- Shadow Ball
+- Heal Bell / Rest
+
+Bulk Up UU (Granbull) @ Leftovers
+Ability: Intimidate
+EVs: 252 HP / 40 Atk / 216 Def
+Adamant Nature
+- Bulk Up
+- Return / Body Slam
+- Earthquake
+- Shadow Ball / Rest
+
+Choice Band UU (Granbull) @ Choice Band
+Ability: Intimidate
+EVs: 156 HP / 252 Atk / 100 Spe
+Adamant Nature
+- Body Slam / Return / Focus Punch
+- Double-Edge / Return
+- Earthquake
+- Shadow Ball
+
+Special Sweeper UU (Grumpig) @ Leftovers
+Ability: Thick Fat
+EVs: 200 HP / 220 SpA / 88 Spe
+Calm / Modest Nature
+- Calm Mind
+- Psychic
+- Hidden Power [Dark] / Fire Punch / Ice Punch
+- Substitute / Rest
+
+Trick + Choice Band UU (Grumpig) @ Choice Band
+Ability: Thick Fat
+EVs: 200 HP / 220 SpA / 88 Spe
+Calm / Modest Nature
+- Calm Mind
+- Psychic
+- Hidden Power [Dark] / Fire Punch / Ice Punch
+- Trick
+
+Choice Band UU (Hitmonlee) @ Choice Band
+Ability: Limber
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 Def / 30 SpD
+- Brick Break / High Jump Kick
+- Hidden Power [Ghost]
+- Earthquake / Rock Slide
+- Mach Punch / Focus Punch / Rock Slide
+
+Reversal UU (Hitmonlee) @ Salac Berry
+Ability: Limber
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Endure / Substitute
+- Bulk Up / Focus Punch
+- Reversal
+- Hidden Power [Ghost]
+
+Rapid Spin UU (Hitmontop) @ Leftovers
+Ability: Intimidate
+EVs: 252 HP / 116 Atk / 136 Def / 4 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Brick Break
+- Hidden Power [Ghost]
+- Earthquake / Rock Slide / Toxic
+- Rapid Spin
+
+Support UU (Hypno) @ Leftovers
+Ability: Insomnia
+EVs: 252 HP / 192 Def / 64 Spe
+Bold Nature
+- Seismic Toss / Psychic
+- Thunder Wave / Toxic
+- Wish
+- Reflect / Protect / Counter
+
+Baton Pass UU (Hypno) @ Leftovers
+Ability: Insomnia
+EVs: 252 HP / 192 Def / 64 Spe
+Bold Nature
+- Calm Mind
+- Substitute
+- Baton Pass
+- Psychic
+
+SubSeed UU (Jumpluff) @ Leftovers
+Ability: Chlorophyll
+EVs: 252 HP / 40 Def / 216 Spe
+Jolly Nature
+- Substitute
+- Leech Seed
+- Encore
+- Sleep Powder
+
+Swords Dance UU (Jumpluff) @ Leftovers
+Ability: Chlorophyll
+EVs: 40 HP / 252 Atk / 216 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Swords Dance
+- Hidden Power [Flying]
+- Encore
+- Sleep Powder
+
+Swords Dance + Flail UU (Kabutops) @ Salac Berry
+Ability: Battle Armor
+EVs: 12 HP / 252 Atk / 68 Def / 176 Spe
+Jolly Nature
+- Endure
+- Flail
+- Swords Dance
+- Rock Slide
+
+Knock Off UU (Kabutops) @ Leftovers
+Ability: Battle Armor
+EVs: 70 HP / 252 Atk / 188 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Hidden Power [Ground]
+- Rock Slide
+- Knock Off
+- Swords Dance
+
+Rain Dance Sweeper UU (Kabutops) @ Leftovers / Lum Berry
+Ability: Swift Swim
+EVs: 156 HP / 252 Atk / 92 SpA / 8 Spe
+Naughty Nature
+- Rain Dance
+- Swords Dance
+- Rock Slide
+- Surf
+
+Choice Band UU (Kabutops) @ Choice Band
+Ability: Battle Armor
+EVs: 70 HP / 252 Atk / 188 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Double-Edge / Return
+- Rock Slide
+- Hidden Power [Ground]
+- Brick Break / Knock Off
+
+Physical Attacker UU (Kangaskhan) @ Leftovers
+Ability: Early Bird
+EVs: 212 HP / 252 Atk / 44 Spe
+Adamant Nature
+- Return / Double-Edge
+- Shadow Ball
+- Rest / Wish
+- Earthquake
+
+Choice Band UU (Kangaskhan) @ Choice Band
+Ability: Early Bird
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+- Return / Double-Edge
+- Earthquake
+- Shadow Ball
+- Focus Punch / Fake Out
+
+Wish Staller UU (Kangaskhan) @ Leftovers
+Ability: Early Bird
+EVs: 252 HP / 128 Def / 128 SpD
+Adamant Nature
+- Protect / Counter
+- Wish
+- Toxic
+- Return / Double-Edge
+
+SubPunch UU (Kangaskhan) @ Leftovers
+Ability: Early Bird
+EVs: 212 HP / 252 Atk / 44 Def
+Adamant Nature
+- Substitute
+- Focus Punch
+- Return
+- Shadow Ball
+
+Reversal UU (Kangaskhan) @ Salac Berry
+Ability: Early Bird
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+- Endure / Substitute
+- Reversal
+- Return
+- Shadow Ball
+
+RestTalk UU (Lanturn) @ Leftovers
+Ability: Volt Absorb
+EVs: 40 HP / 252 SpA / 218 SpD
+Modest / Calm Nature
+- Rest
+- Sleep Talk
+- Thunderbolt / Thunder
+- Surf
+
+Parafusion UU (Lanturn) @ Leftovers
+Ability: Volt Absorb
+EVs: 40 HP / 252 SpA / 218 SpD
+Modest / Calm Nature
+- Thunderbolt
+- Confuse Ray
+- Thunder Wave
+- Surf
+
+Offensive Utility UU (Lapras) @ Leftovers
+Ability: Water Absorb
+EVs: 120 Def / 252 SpA / 136 Spe
+Modest Nature
+- Hydro Pump / Surf
+- Ice Beam
+- Thunderbolt
+- Heal Bell / Roar
+
+Curse UU (Lapras) @ Leftovers
+Ability: Shell Armor
+EVs: 252 HP / 80 Def / 176 SpD
+Sassy Nature
+- Curse
+- Return
+- Surf
+- Rest
+
+Belly Drum UU (Linoone) @ Leftovers / Lum Berry / Salac Berry
+Ability: Pickup
+EVs: 108 HP / 252 Atk / 12 Def / 136 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Belly Drum
+- Extreme Speed
+- Shadow Ball
+- Hidden Power [Ground] / Hidden Power [Fighting] / Substitute
+
+Substitute + Flail UU (Linoone) @ Salac Berry
+Ability: Pickup
+EVs: 120 HP / 252 Atk / 136 Spe
+Adamant Nature
+- Substitute / Endure
+- Belly Drum
+- Flail
+- Shadow Ball
+
+Choice Band UU (Linoone) @ Choice Band
+Ability: Pickup
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Lonely Nature
+IVs: 30 SpA / 30 SpD
+- Return / Extreme Speed
+- Shadow Ball
+- Hidden Power [Ground] / Hidden Power [Fighting]
+- Trick / Flail / Surf
+
+Calm Mind + Baton Pass UU (Lunatone) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 240 Def / 16 Spe
+Modest Nature
+- Baton Pass
+- Calm Mind
+- Hypnosis
+- Psychic / Ice Beam
+
+Special Attacker UU (Lunatone) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 240 Def / 16 Spe
+Modest Nature
+- Hypnosis
+- Psychic
+- Ice Beam
+- Calm Mind
+
+Mixed Attacker UU (Magmar) @ Charcoal
+Ability: Flame Body
+EVs: 64 Atk / 252 SpA / 192 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Thunder Punch
+- Hidden Power [Grass]
+- Focus Punch
+
+Special Sweeper UU (Manectric) @ Petaya Berry
+Ability: Static
+EVs: 44 HP / 248 SpA / 216 Spe
+Timid Nature
+IVs: 30 Spe
+- Thunderbolt
+- Substitute
+- Crunch
+- Hidden Power [Ice] / Hidden Power [Grass]
+
+Hazer UU (Mantine) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 108 Def / 140 SpD / 8 Spe
+Calm Nature
+- Surf
+- Ice Beam
+- Haze
+- Toxic
+
+RestTalk UU (Mantine) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 108 Def / 140 SpA / 8 Spe
+Calm Nature
+- Rest
+- Sleep Talk
+- Surf
+- Ice Beam / Toxic
+
+Rain Dance Sweeper UU (Mantine) @ Leftovers
+Ability: Swift Swim
+EVs: 252 HP / 236 SpA / 20 Spe
+Modest Nature
+- Rain Dance
+- Surf
+- Ice Beam
+- Toxic / Hidden Power [Grass]
+
+Standard UU (Meganium) @ Leftovers
+Ability: Overgrow
+EVs: 252 HP / 132 Def / 72 SpA / 52 SpD
+Bold / Calm Nature
+- Leech Seed
+- Synthesis
+- Counter / Reflect / Hidden Power [Grass]
+- Light Screen / Hidden Power [Grass]
+
+Defensive Utility UU (Misdreavus) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 84 Def / 172 SpD
+Calm Nature
+IVs: 30 Spe
+- Thunderbolt / Psychic
+- Hidden Power [Ice]
+- Thunder Wave / Toxic
+- Pain Split / Rest
+
+Calm Mind + Baton Pass UU (Mr. Mime) @ Leftovers
+Ability: Soundproof
+EVs: 252 HP / 60 SpA / 196 SpD
+Calm Nature
+- Calm Mind
+- Psychic
+- Baton Pass
+- Encore / Substitute / Barrier / Thunderbolt
+
+Trickster UU (Mr. Mime) @ Choice Band
+Ability: Soundproof
+EVs: 252 HP / 40 SpA / 196 SpD / 20 Spe
+Calm Nature
+- Calm Mind
+- Psychic
+- Torment
+- Trick
+
+Encore + Baton Pass UU (Mr. Mime) @ Leftovers
+Ability: Soundproof
+EVs: 252 HP / 60 SpA / 196 SpD
+Calm Nature
+- Psychic
+- Encore
+- Substitute
+- Baton Pass
+
+Calm Mind Sweeper UU (Mr. Mime) @ Leftovers
+Ability: Soundproof
+EVs: 252 HP / 60 SpA / 196 SpD
+Calm Nature
+- Hypnosis
+- Calm Mind / Substitute
+- Psychic
+- Thunderbolt / Baton Pass
+
+Standard UU (Muk) @ Leftovers
+Ability: Sticky Hold
+EVs: 252 HP / 252 Atk / 4 SpD
+Brave Nature
+IVs: 30 Def / 30 SpD
+- Sludge Bomb
+- Ice Punch
+- Explosion
+- Hidden Power [Ghost] / Hidden Power [Grass]
+
+SubPunch UU (Muk) @ Leftovers
+Ability: Sticky Hold
+EVs: 252 HP / 196 Atk / 60 SpD
+Adamant / Brave Nature
+IVs: 30 Def / 30 SpD
+- Sludge Bomb
+- Substitute
+- Focus Punch
+- Hidden Power [Ghost] / Ice Punch
+
+Curse UU (Muk) @ Leftovers
+Ability: Sticky Hold
+EVs: 252 HP / 156 Atk / 100 SpD
+Sassy / Careful Nature
+- Curse
+- Sludge Bomb
+- Fire Blast / Hidden Power [Ghost]
+- Explosion / Rest
+
+Choice Band UU (Muk) @ Choice Band
+Ability: Sticky Hold
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Sludge Bomb
+- Focus Punch
+- Hidden Power [Ghost]
+- Explosion
+
+Standard UU (Nidoking) @ Leftovers
+Ability: Poison Point
+EVs: 4 HP / 252 Atk / 252 Spe
+Hasty / Naive Nature
+- Earthquake
+- Megahorn
+- Shadow Ball
+- Ice Beam
+
+Choice Band UU (Nidoking) @ Choice Band
+Ability: Poison Point
+EVs: 4 HP / 252 Atk / 252 Spe
+Hasty / Lonely / Naive Nature
+- Earthquake
+- Megahorn
+- Sludge Bomb
+- Ice Beam / Rock Slide
+
+Standard UU (Nidoqueen) @ Leftovers
+Ability: Poison Point
+EVs: 128 HP / 252 Atk / 56 SpA / 72 Spe
+Lonely / Naughty Nature
+- Earthquake
+- Shadow Ball
+- Sludge Bomb
+- Ice Beam
+
+Choice Band UU (Nidoqueen) @ Choice Band
+Ability: Poison Point
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Adamant Nature
+- Earthquake
+- Shadow Ball
+- Sludge Bomb
+- Superpower / Ice Beam
+
+Grudge UU (Ninetales) @ Leftovers
+Ability: Flash Fire
+EVs: 100 HP / 252 SpA / 156 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Grudge
+- Hidden Power [Grass] / Substitute
+- Will-O-Wisp
+
+Swords Dance UU (Ninjask) @ Soft Sand
+Ability: Speed Boost
+EVs: 68 HP / 252 Atk / 188 Def
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Swords Dance
+- Silver Wind
+- Aerial Ace
+- Hidden Power [Ground]
+
+Defensive Spikes UU (Omastar) @ Leftovers
+Ability: Shell Armor
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+- Spikes
+- Surf
+- Toxic / Ice Beam
+- Protect / Hidden Power [Grass] / Ice Beam
+
+Offensive Spikes UU (Omastar) @ Leftovers / No Item
+Ability: Swift Swim
+EVs: 252 HP / 12 Def / 28 SpA / 216 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Spikes
+- Surf
+- Ice Beam / Thief
+- Hidden Power [Grass]
+
+Rain Dance Sweeper UU (Omastar) @ Mystic Water / Leftovers / Lum Berry
+Ability: Swift Swim
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Rain Dance
+- Hydro Pump
+- Ice Beam
+- Hidden Power [Grass] / Spikes
+
+Choice Band UU (Persian) @ Choice Band
+Ability: Limber
+EVs: 80 HP / 252 Atk / 176 Spe
+Jolly / Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Return / Double-Edge
+- Hidden Power [Ground] / Hidden Power [Fighting]
+- Shadow Ball
+- Fake Out / Iron Tail
+
+Liechi Berry UU (Persian) @ Liechi Berry
+Ability: Limber
+EVs: 80 HP / 252 Atk / 176 Spe
+Jolly Nature
+- Substitute
+- Return
+- Shadow Ball / Iron Tail
+- Hypnosis
+
+Swords Dance UU (Pinsir) @ Leftovers / Salac Berry
+Ability: Hyper Cutter
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Swords Dance
+- Earthquake
+- Hidden Power [Bug]
+- Rock Slide
+
+Choice Band UU (Pinsir) @ Choice Band
+Ability: Hyper Cutter
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power [Bug]
+- Rock Slide
+- Return / Focus Punch
+
+Swords Dance + Flail UU (Pinsir) @ Salac Berry
+Ability: Hyper Cutter
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+- Swords Dance
+- Endure / Substitute
+- Flail
+- Earthquake / Hidden Power [Bug]
+
+Special Attacker + Hypnosis UU (Politoed) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 156 SpA / 100 Spe
+Bold / Modest Nature
+IVs: 30 Def / 30 SpA
+- Surf
+- Hypnosis
+- Ice Beam
+- Hidden Power [Grass] / Counter
+
+Belly Drum UU (Poliwrath) @ Salac Berry
+Ability: Water Absorb
+EVs: 28 HP / 252 Atk / 24 Def / 204 Spe
+Jolly / Adamant Nature
+IVs: 30 Def / 30 SpD
+- Substitute
+- Belly Drum
+- Brick Break
+- Hidden Power [Ghost] / Hidden Power [Rock] / Return
+
+SubPunch UU (Poliwrath) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant / Brave Nature
+IVs: 30 Def / 30 SpD
+- Substitute
+- Hypnosis / Bulk Up
+- Focus Punch
+- Hidden Power [Ghost] / Hidden Power [Rock] / Ice Beam
+
+Choice Band UU (Poliwrath) @ Choice Band
+Ability: Water Absorb
+EVs: 72 HP / 252 Atk / 184 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Brick Break
+- Focus Punch
+- Rock Tomb / Ice Beam
+- Hidden Power [Ghost]
+
+Choice Band UU (Primeape) @ Choice Band
+Ability: Vital Spirit
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 Def / 30 SpD
+- Cross Chop
+- Focus Punch / Earthquake
+- Rock Slide
+- Hidden Power [Ghost] / Hidden Power [Flying]
+
+Bulk Up UU (Primeape) @ Leftovers
+Ability: Vital Spirit
+EVs: 32 HP / 252 Atk / 224 Spe
+Jolly Nature
+- Bulk Up
+- Cross Chop
+- Substitute
+- Rock Slide / Earthquake / Hidden Power [Ghost]
+
+Reversal UU (Primeape) @ Salac Berry
+Ability: Vital Spirit
+EVs: 80 HP / 252 Atk / 176 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Substitute / Endure
+- Reversal
+- Focus Punch / Bulk Up
+- Hidden Power [Ghost]
+
+Curse UU (Quagsire) @ Leftovers / Chesto Berry
+Ability: Water Absorb
+EVs: 252 HP / 64 Atk / 192 SpD
+Brave / Sassy Nature
+- Curse
+- Earthquake
+- Ice Beam / Surf / Hidden Power [Rock]
+- Rest
+
+Counter UU (Quagsire) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 68 Atk / 100 Def / 88 SpD
+Relaxed Nature
+- Counter
+- Earthquake
+- Toxic / Haze
+- Surf / Ice Beam
+
+Spiker UU (Qwilfish) @ Leftovers / Salac Berry
+Ability: Poison Point
+EVs: 252 HP / 24 SpD / 232 Spe
+Jolly / Hasty Nature
+- Substitute / Hydro Pump
+- Sludge Bomb
+- Destiny Bond / Self-Destruct
+- Spikes
+
+Swords Dance UU (Qwilfish) @ Leftovers
+Ability: Poison Point
+EVs: 4 HP / 252 Atk / 252 Spe
+Hasty Nature
+- Swords Dance
+- Sludge Bomb
+- Hydro Pump
+- Self-Destruct
+
+Uber Choice Band UU (Qwilfish) @ Choice Band
+Ability: Swift Swim
+EVs: 200 HP / 252 Atk / 56 Spe
+Lonely / Naughty Nature
+- Sludge Bomb
+- Shadow Ball
+- Hydro Pump / Ice Beam
+- Self-Destruct
+
+Flail UU (Qwilfish) @ Salac Berry
+Ability: Poison Point
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Endure
+- Flail
+- Shadow Ball / Destiny Bond
+- Swords Dance
+
+Encore UU (Raichu) @ Leftovers
+Ability: Static
+EVs: 68 Atk / 200 SpA / 240 Spe
+Mild / Rash Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Encore
+- Hidden Power [Grass] / Substitute
+- Focus Punch
+
+Special Sweeper with Focus Punch UU (Raichu) @ Leftovers
+Ability: Static
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid / Modest Nature
+IVs: 30 Atk / 30 Def
+- Thunderbolt
+- Focus Punch / Substitute
+- Surf
+- Hidden Power [Ice] / Hidden Power [Grass]
+
+Wish UU (Raichu) @ Leftovers
+Ability: Static
+EVs: 108 HP / 252 SpA / 148 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power [Grass] / Hidden Power [Ice]
+- Thunder Wave / Substitute
+- Wish
+
+Reversal UU (Raichu) @ Salac Berry
+Ability: Static
+EVs: 252 Atk / 120 SpA / 136 Spe
+Lonely Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power [Grass] / Hidden Power [Ice]
+- Substitute
+- Reversal
+
+Baton Pass UU (Rapidash) @ Leftovers / Salac Berry / Petaya Berry
+Ability: Flash Fire
+EVs: 252 HP / 112 SpA / 144 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Baton Pass
+- Substitute / Agility
+- Fire Blast
+- Hidden Power [Grass] / Hidden Power [Ice]
+
+SunnyBeam UU (Rapidash) @ Leftovers
+Ability: Flash Fire
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+- Sunny Day
+- Solar Beam
+- Flamethrower / Fire Blast
+- Hypnosis / Hidden Power [Ice]
+
+Mixed Attacker UU (Rapidash) @ Leftovers
+Ability: Flash Fire
+EVs: 252 Atk / 110 SpA / 148 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Hypnosis
+- Overheat
+- Iron Tail
+- Hidden Power [Rock] / Hidden Power [Fighting]
+
+Swords Dance UU (Sandslash) @ Leftovers
+Ability: Sand Veil
+EVs: 128 HP / 252 Atk / 128 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide / Rapid Spin
+- Hidden Power [Bug] / Rapid Spin
+- Swords Dance
+
+Choice Band UU (Sandslash) @ Choice Band
+Ability: Sand Veil
+EVs: 128 HP / 252 Atk / 128 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power [Bug]
+- Return / Rapid Spin
+
+Counter UU (Sandslash) @ Leftovers
+Ability: Sand Veil
+EVs: 252 HP / 72 Atk / 36 SpD / 148 Spe
+Adamant Nature
+- Swords Dance
+- Earthquake
+- Counter
+- Rock Slide / Hidden Power [Bug] / Hidden Power [Ghost]
+
+Choice Band UU (Scyther) @ Choice Band
+Ability: Swarm
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Hidden Power [Bug] / Silver Wind
+- Aerial Ace / Hidden Power [Flying]
+- Double-Edge / Hidden Power [Ground]
+- Quick Attack
+
+Salac Reversal UU (Scyther) @ Salac Berry
+Ability: Swarm
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power [Flying] / Hidden Power [Bug]
+- Reversal
+- Substitute / Endure
+- Swords Dance
+
+Swords Dance UU (Scyther) @ Leftovers / Lum Berry
+Ability: Swarm
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Swords Dance
+- Silver Wind / Hidden Power [Bug]
+- Aerial Ace / Hidden Power [Flying]
+- Hidden Power [Ground] / Quick Attack
+
+Sharknado UU (Sharpedo) @ Salac Berry
+Ability: Rough Skin
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Hydro Pump
+- Ice Beam
+- Crunch
+- Endure
+
+Choice Band UU (Shiftry) @ Choice Band
+Ability: Early Bird
+EVs: 60 HP / 252 Atk / 196 Spe
+Adamant Nature
+- Brick Break
+- Shadow Ball
+- Quick Attack / Fake Out
+- Explosion
+
+Swords Dance UU (Shiftry) @ Leftovers
+Ability: Early Bird
+EVs: 60 HP / 252 Atk / 196 Spe
+Adamant Nature
+- Brick Break
+- Shadow Ball
+- Swords Dance
+- Explosion
+
+Staller UU (Shuckle) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 228 Def / 28 SpD
+Careful Nature
+- Toxic
+- Encore
+- Protect
+- Wrap
+
+Rollout UU (Shuckle) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 252 Atk / 4 SpD
+Careful Nature
+- Defense Curl
+- Rollout
+- Rest
+- Toxic
+
+Calm Mind UU (Slowking) @ Leftovers
+Ability: Own Tempo
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+- Surf
+- Psychic
+- Calm Mind
+- Rest
+
+Physical Attacker UU (Sneasel) @ Liechi Berry
+Ability: Inner Focus
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Shadow Ball
+- Brick Break
+- Double-Edge
+- Swords Dance
+
+Reflect UU (Solrock) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 76 Atk / 176 Def / 4 Spe
+Impish Nature
+- Reflect
+- Earthquake
+- Rock Slide
+- Explosion
+
+Choice Band UU (Solrock) @ Choice Band
+Ability: Levitate
+EVs: 248 HP / 252 Atk / 8 Spe
+Adamant Nature
+- Rock Slide
+- Earthquake
+- Explosion
+- Shadow Ball
+
+Baton Pass UU (Solrock) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Def / 116 SpD / 16 Spe
+Bold Nature
+- Calm Mind
+- Baton Pass
+- Psychic
+- Substitute
+
+Calm Mind UU (Stantler) @ Leftovers
+Ability: Intimidate
+EVs: 96 HP / 252 SpA / 160 Spe
+Timid Nature
+- Hypnosis
+- Calm Mind
+- Thunderbolt
+- Psychic / Hidden Power [Ice]
+
+Swagger + Psych Up UU (Stantler) @ Leftovers
+Ability: Intimidate
+EVs: 188 HP / 68 Def / 252 Spe
+Jolly Nature
+- Swagger
+- Psych Up
+- Return
+- Shadow Ball / Earthquake
+
+Choice Band UU (Stantler) @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Return
+- Shadow Ball
+- Earthquake
+- Thunderbolt / Double-Edge
+
+Druidcruel UU (Tentacruel) @ Leftovers
+Ability: Clear Body
+EVs: 232 Atk / 92 SpA / 184 Spe
+Hasty Nature
+- Hydro Pump / Surf
+- Sludge Bomb
+- Substitute
+- Swords Dance
+
+Special Sweeper UU (Tentacruel) @ Leftovers
+Ability: Liquid Ooze
+EVs: 72 HP / 252 SpA / 184 Spe
+Timid Nature
+- Surf / Hydro Pump
+- Ice Beam
+- Giga Drain
+- Substitute / Hidden Power [Electric]
+
+Mirror Coat UU (Tentacruel) @ Leftovers
+Ability: Liquid Ooze
+EVs: 252 HP / 80 Def / 176 Spe
+Timid Nature
+- Barrier
+- Giga Drain / Toxic
+- Hydro Pump
+- Mirror Coat
+
+Utility UU (Tentacruel) @ Leftovers
+Ability: Liquid Ooze
+EVs: 252 HP / 120 SpD / 136 Spe
+Calm Nature
+- Rapid Spin / Haze
+- Surf / Hydro Pump
+- Toxic
+- Ice Beam / Giga Drain
+
+Swords Dance UU (Victreebel) @ Leftovers
+Ability: Chlorophyll
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Swords Dance
+- Sludge Bomb
+- Hidden Power [Ground]
+- Sleep Powder
+
+SunnyBeam UU (Vileplume) @ Leftovers / Lum Berry
+Ability: Chlorophyll
+EVs: 120 HP / 252 SpA / 136 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Sunny Day
+- Sleep Powder
+- Solar Beam
+- Hidden Power [Fire] / Hidden Power [Ice]
+
+Swords Dance UU (Vileplume) @ Leftovers
+Ability: Chlorophyll
+EVs: 224 HP / 252 Atk / 32 Spe
+Adamant Nature
+- Sleep Powder
+- Swords Dance
+- Sludge Bomb
+- Moonlight
+
+Cleric UU (Vileplume) @ Leftovers
+Ability: Chlorophyll
+EVs: 252 HP / 224 SpD / 32 Spe
+Careful / Calm Nature
+- Aromatherapy
+- Sleep Powder
+- Sludge Bomb / Hidden Power [Grass]
+- Leech Seed / Moonlight
+
+Standard UU (Walrein) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 116 Def / 140 SpA
+Modest Nature
+- Ice Beam
+- Earthquake / Surf
+- Surf / Hidden Power [Grass]
+- Toxic / Encore
+
+Curse UU (Walrein) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 4 SpA / 252 SpD
+Sassy Nature
+- Curse
+- Earthquake
+- Ice Beam
+- Rest
+
+Baton Pass UU (Xatu) @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 184 Def / 74 SpA
+Quiet / Modest Nature
+- Baton Pass
+- Calm Mind
+- Wish
+- Psychic
+
+Support UU (Xatu) @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 32 SpA / 224 Spe
+Timid Nature
+- Reflect
+- Calm Mind
+- Psychic
+- Wish
+
+Thief UU (Xatu) @ Lum Berry
+Ability: Synchronize
+EVs: 252 HP / 32 SpA / 224 Spe
+Timid Nature
+- Calm Mind / Hidden Power [Dark]
+- Thief
+- Psychic
+- Wish
+
+=== Smogon RS dex: RU (75 sets) ===
+
+Swords Dance RU (Absol) @ Lum Berry
+Ability: Pressure
+EVs: 40 HP / 252 Atk / 216 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Swords Dance
+- Return / Double-Edge
+- Hidden Power [Ground]
+- Shadow Ball
+
+Thunder Wave RU (Aggron) @ Leftovers
+Ability: Rock Head
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant / Jolly Nature
+- Rock Slide
+- Thunder Wave
+- Earthquake / Focus Punch
+- Substitute / Double-Edge
+
+Choice Band RU (Aggron) @ Choice Band
+Ability: Rock Head
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant / Jolly Nature
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Focus Punch / Brick Break / Hidden Power [Flying]
+
+Choice Band RU (Azumarill) @ Choice Band
+Ability: Huge Power
+EVs: 172 HP / 252 Atk / 84 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Double-Edge
+- Brick Break
+- Hidden Power [Ghost]
+- Return / Focus Punch / Body Slam / Iron Tail
+
+Bulky Utility RU (Azumarill) @ Leftovers
+Ability: Huge Power
+EVs: 176 HP / 192 Atk / 80 Def / 60 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Return
+- Brick Break / Focus Punch
+- Hidden Power [Ghost] / Protect
+- Refresh / Toxic
+
+Offensive Utility RU (Banette) @ Leftovers
+Ability: Insomnia
+EVs: 116 HP / 252 Atk / 140 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Shadow Ball
+- Hidden Power [Fighting]
+- Will-O-Wisp / Thunder Wave
+- Taunt / Substitute / Destiny Bond / Thunder Wave
+
+Salac Berry RU (Banette) @ Salac Berry
+Ability: Insomnia
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Shadow Ball
+- Hidden Power [Fighting]
+- Destiny Bond
+- Endure / Substitute
+
+Choice Band RU (Banette) @ Choice Band
+Ability: Insomnia
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Shadow Ball
+- Hidden Power [Fighting]
+- Double-Edge
+- Body Slam
+
+Offensive Spikes RU (Cacturne) @ Salac Berry
+Ability: Sand Veil
+EVs: 252 HP / 4 SpD / 252 Spe
+Timid Nature
+- Spikes
+- Endure
+- Destiny Bond
+- Hidden Power [Dark] / Hidden Power [Grass]
+
+Bulky Spikes RU (Cacturne) @ Leftovers
+Ability: Sand Veil
+EVs: 252 HP / 80 Def / 176 Spe
+Bold Nature
+- Spikes
+- Giga Drain
+- Hidden Power [Dark]
+- Counter / Encore / Leech Seed / Toxic
+
+Physically Defensive RU (Camerupt) @ Leftovers
+Ability: Magma Armor
+EVs: 252 HP / 252 Def / 4 SpA
+Relaxed Nature
+- Earthquake
+- Fire Blast / Flamethrower
+- Toxic / Rock Slide
+- Protect / Explosion
+
+Offensive RU (Camerupt) @ Leftovers / Choice Band
+Ability: Magma Armor
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Earthquake
+- Fire Blast / Overheat
+- Rock Slide
+- Substitute / Explosion
+
+Support RU (Chimecho) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 188 Def / 20 SpD / 48 Spe
+Bold Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Psychic
+- Heal Bell
+- Calm Mind / Toxic / Reflect
+- Hidden Power [Fire] / Icy Wind
+
+Support RU (Clefable) @ Leftovers
+Ability: Cute Charm
+EVs: 252 HP / 200 Def / 56 SpD
+Bold / Calm Nature
+- Seismic Toss
+- Soft-Boiled
+- Thunder Wave / Toxic / Wish
+- Encore / Wish / Hidden Power [Grass] / Counter
+
+Lead RU (Exploud) @ Leftovers
+Ability: Soundproof
+EVs: 28 HP / 204 Atk / 92 Def / 172 SpD / 12 Spe
+Brave / Adamant Nature
+- Double-Edge
+- Fire Blast / Earthquake
+- Counter
+- Protect / Shadow Ball / Hidden Power [Grass] / Toxic
+
+Choice Band RU (Golbat) @ Choice Band
+Ability: Inner Focus
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Sludge Bomb
+- Aerial Ace
+- Hidden Power [Ground]
+- Quick Attack / Giga Drain
+
+Offensive Utility RU (Haunter) @ Leftovers / Lum Berry
+Ability: Levitate
+EVs: 160 HP / 92 Def / 32 SpA / 224 Spe
+Timid Nature
+- Thunderbolt
+- Psychic / Hidden Power [Fire]
+- Will-O-Wisp
+- Taunt
+
+Pinch Berry RU (Haunter) @ Salac Berry / Petaya Berry
+Ability: Levitate
+EVs: 4 HP / 252 SpA / 252 Spe
+Hasty / Timid Nature
+- Thunderbolt
+- Psychic
+- Explosion / Destiny Bond / Hidden Power [Fire]
+- Endure / Substitute
+
+All-out Attacker RU (Hitmonchan) @ Leftovers / Choice Band
+Ability: Keen Eye
+EVs: 88 HP / 252 Atk / 168 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Sky Uppercut
+- Mach Punch
+- Hidden Power [Ghost] / Hidden Power [Flying] / Rock Slide
+- Rock Slide / Earthquake / Bulk Up
+
+Rain Dance Sweeper RU (Huntail) @ Lum Berry / Mystic Water / Leftovers
+Ability: Swift Swim
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest / Timid Nature
+IVs: 30 SpA
+- Rain Dance
+- Hydro Pump / Surf
+- Ice Beam
+- Hidden Power [Electric]
+
+Swords Dance RU (Kabutops) @ Leftovers / Lum Berry / Salac Berry
+Ability: Swift Swim
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Swords Dance
+- Rock Slide
+- Hidden Power [Ground] / Hidden Power [Flying]
+- Substitute / Mud Shot / Endure
+
+Choice Band RU (Kabutops) @ Choice Band
+Ability: Swift Swim
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Rock Slide
+- Hidden Power [Ground] / Hidden Power [Flying]
+- Double-Edge / Mud Shot
+- Rapid Spin / Knock Off / Giga Drain
+
+Special Wallbreaker RU (Magmar) @ Petaya Berry / Charcoal
+Ability: Flame Body
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 SpA / 30 Spe
+- Fire Blast
+- Thunder Punch
+- Hidden Power [Water]
+- Substitute / Toxic
+
+Rain Dance Sweeper RU (Mantine) @ Lum Berry / Mystic Water
+Ability: Swift Swim
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest / Timid Nature
+IVs: 30 SpA
+- Rain Dance
+- Hydro Pump / Surf
+- Ice Beam
+- Hidden Power [Electric]
+
+Defensive RU (Mantine) @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Surf
+- Toxic
+- Rest / Protect
+- Haze / Sleep Talk / Hidden Power [Psychic]
+
+Swords Dance RU (Meganium) @ Leftovers / Lum Berry / Salac Berry
+Ability: Overgrow
+EVs: 76 HP / 252 Atk / 180 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Swords Dance
+- Earthquake
+- Hidden Power [Flying] / Hidden Power [Rock]
+- Synthesis / Substitute / Ancient Power
+
+Defensive RU (Meganium) @ Leftovers
+Ability: Overgrow
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Leech Seed
+- Razor Leaf
+- Body Slam / Hidden Power [Fire] / Counter
+- Synthesis
+
+Defensive RU (Metang) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 60 Def / 196 SpD
+Relaxed Nature
+- Earthquake
+- Psychic
+- Toxic
+- Protect / Explosion
+
+Special Attacker RU (Metang) @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 32 Def / 216 SpA / 8 SpD
+Quiet / Modest Nature
+- Psychic
+- Thunder Punch
+- Earthquake / Hidden Power [Fire]
+- Toxic / Explosion / Pursuit
+
+Offensive Utility RU (Mr. Mime) @ Lum Berry
+Ability: Soundproof
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Psychic
+- Thunderbolt
+- Fire Punch / Taunt
+- Thunder Wave / Encore / Toxic
+
+Calm Mind RU (Mr. Mime) @ Lum Berry / Leftovers / Salac Berry
+Ability: Soundproof
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Calm Mind
+- Psychic
+- Thunderbolt / Fire Punch / Ice Punch
+- Fire Punch / Substitute / Encore
+
+Lead RU (Ninetales) @ Lum Berry / Charcoal
+Ability: Flash Fire
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 SpA / 30 Spe
+- Fire Blast
+- Hidden Power [Water]
+- Will-O-Wisp
+- Grudge / Overheat
+
+Lead RU (Octillery) @ Leftovers
+Ability: Suction Cups
+EVs: 244 HP / 12 Def / 252 SpA
+Modest Nature
+IVs: 30 SpA
+- Surf
+- Fire Blast
+- Hidden Power [Electric]
+- Thunder Wave
+
+Choice Band RU (Persian) @ Choice Band
+Ability: Limber
+EVs: 68 HP / 252 Atk / 188 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Double-Edge
+- Hidden Power [Ground]
+- Shadow Ball
+- Return / Fake Out / Hyper Beam
+
+All-out Attacker RU (Pidgeot) @ Choice Band / Silk Scarf
+Ability: Keen Eye
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Double-Edge
+- Quick Attack
+- Aerial Ace / Hidden Power [Flying]
+- Hidden Power [Ground] / Return / Toxic / Facade
+
+Special Wallbreaker RU (Pikachu) @ Light Ball
+Ability: Static
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Volt Tackle
+- Hidden Power [Ice] / Hidden Power [Grass]
+- Substitute
+- Toxic / Thunder Wave / Encore
+
+Spikes RU (Pineco) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Atk / 252 Def
+Impish Nature
+- Spikes
+- Explosion
+- Rapid Spin / Earthquake
+- Toxic / Earthquake
+
+Offensive RU (Politoed) @ Leftovers / Lum Berry
+Ability: Damp
+EVs: 136 HP / 4 Def / 252 SpA / 20 SpD / 96 Spe
+Modest Nature
+IVs: 30 SpA
+- Surf / Hydro Pump
+- Ice Beam
+- Hidden Power [Electric]
+- Counter / Toxic / Substitute / Psychic
+
+Defensive RU (Politoed) @ Leftovers
+Ability: Damp
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+- Surf
+- Seismic Toss
+- Toxic
+- Rest / Protect
+
+Offensive Bulk Up RU (Poliwrath) @ Leftovers / Lum Berry
+Ability: Damp
+EVs: 252 HP / 160 Atk / 96 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Brick Break
+- Hidden Power [Ghost] / Hidden Power [Rock] / Hidden Power [Flying]
+- Earthquake / Substitute
+
+Bulk Up + Rest RU (Poliwrath) @ Leftovers / Chesto Berry
+Ability: Damp
+EVs: 252 HP / 88 Def / 168 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Brick Break
+- Hidden Power [Ghost]
+- Rest
+
+Belly Drum RU (Poliwrath) @ Salac Berry
+Ability: Damp
+EVs: 28 HP / 252 Atk / 20 Def / 208 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Belly Drum
+- Substitute
+- Brick Break
+- Hidden Power [Flying] / Hidden Power [Rock]
+
+Special Attacker RU (Poliwrath) @ Leftovers
+Ability: Damp
+EVs: 160 HP / 252 SpA / 96 Spe
+Modest Nature
+IVs: 30 SpA
+- Surf / Hydro Pump
+- Ice Beam
+- Hidden Power [Electric]
+- Toxic / Counter / Psychic / Focus Punch
+
+Defensive RU (Poliwrath) @ Leftovers
+Ability: Damp
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Surf
+- Seismic Toss
+- Rest
+- Sleep Talk / Toxic
+
+All-Out Attacker RU (Primeape) @ Choice Band / Lum Berry
+Ability: Vital Spirit
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpD
+- Cross Chop
+- Hidden Power [Ghost] / Hidden Power [Flying]
+- Rock Slide
+- Earthquake / Toxic
+
+Bulk Up RU (Primeape) @ Lum Berry / Leftovers / Salac Berry
+Ability: Vital Spirit
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Cross Chop
+- Hidden Power [Ghost] / Hidden Power [Flying]
+- Earthquake / Rock Slide / Substitute
+
+Dragon Dance RU (Pupitar) @ Leftovers / Liechi Berry
+Ability: Shed Skin
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Earthquake
+- Rock Slide
+- Hidden Power [Bug] / Substitute / Endure / Protect
+
+Substitute RU (Raichu) @ Leftovers / Petaya Berry
+Ability: Static
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Thunderbolt
+- Substitute
+- Hidden Power [Ice] / Hidden Power [Grass] / Toxic
+- Toxic / Surf / Encore / Protect
+
+Offensive Utility RU (Raichu) @ Leftovers / Lum Berry
+Ability: Static
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Thunderbolt
+- Hidden Power [Ice] / Hidden Power [Grass]
+- Surf / Encore
+- Thunder Wave / Toxic / Encore
+
+Wish RU (Raichu) @ Leftovers
+Ability: Static
+EVs: 252 HP / 240 SpD / 16 Spe
+Calm / Timid Nature
+- Thunderbolt
+- Wish
+- Protect
+- Encore / Toxic / Thunder Wave / Seismic Toss
+
+Mixed Attacker RU (Rapidash) @ Silk Scarf / Choice Band
+Ability: Flash Fire
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naive Nature
+IVs: 30 SpA / 30 SpD
+- Double-Edge
+- Overheat / Fire Blast
+- Hidden Power [Ground] / Hidden Power [Grass]
+- Quick Attack
+
+Sunny Day RU (Rapidash) @ Lum Berry / Charcoal
+Ability: Flash Fire
+EVs: 4 Atk / 252 SpA / 252 Spe
+Naive / Timid Nature
+IVs: 30 SpA / 30 SpD
+- Sunny Day
+- Fire Blast
+- Solar Beam
+- Hidden Power [Ground] / Hidden Power [Electric]
+
+SubToxic RU (Rapidash) @ Leftovers
+Ability: Flash Fire
+EVs: 8 HP / 248 SpA / 252 Spe
+Timid Nature
+- Flamethrower / Fire Blast
+- Substitute
+- Toxic
+- Protect / Hidden Power [Electric] / Hidden Power [Grass]
+
+Physical Wall RU (Relicanth) @ Leftovers
+Ability: Swift Swim
+EVs: 252 HP / 156 Def / 100 SpD
+Impish Nature
+- Rock Slide / Hidden Power [Rock]
+- Earthquake
+- Toxic / Rest
+- Protect / Sleep Talk
+
+Defensive Spikes RU (Roselia) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+- Spikes
+- Giga Drain / Hidden Power [Grass]
+- Stun Spore / Hidden Power [Fire] / Aromatherapy
+- Synthesis
+
+Wall RU (Sableye) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Seismic Toss / Night Shade
+- Toxic
+- Knock Off / Shadow Ball
+- Recover
+
+Choice Band RU (Sharpedo) @ Choice Band
+Ability: Rough Skin
+EVs: 252 Atk / 4 SpA / 252 Spe
+Hasty Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power [Flying]
+- Crunch
+- Hyper Beam / Double-Edge
+
+Sunny Day RU (Shiftry) @ Lum Berry / Leftovers
+Ability: Chlorophyll
+EVs: 248 SpA / 32 SpD / 228 Spe
+Mild / Modest Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Sunny Day
+- Solar Beam
+- Hidden Power [Fire]
+- Explosion / Extrasensory
+
+Swords Dance RU (Shiftry) @ Lum Berry / Silk Scarf
+Ability: Chlorophyll
+EVs: 252 Atk / 32 SpD / 224 Spe
+Adamant / Jolly Nature
+- Swords Dance
+- Brick Break
+- Shadow Ball
+- Double-Edge / Explosion / Hidden Power [Flying]
+
+Mixed Wall RU (Shuckle) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Toxic
+- Encore
+- Wrap
+- Rest
+
+Swords Dance RU (Sneasel) @ Lum Berry
+Ability: Inner Focus
+EVs: 68 HP / 252 Atk / 188 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Swords Dance
+- Double-Edge / Return
+- Hidden Power [Ground]
+- Shadow Ball
+
+Wallbreaker RU (Stantler) @ Silk Scarf / Leftovers / Choice Band
+Ability: Intimidate
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly / Adamant Nature
+- Double-Edge / Return
+- Earthquake
+- Shadow Ball
+- Thunder Wave / Substitute / Return / Toxic
+
+Tank RU (Swalot) @ Leftovers
+Ability: Sticky Hold
+EVs: 232 HP / 140 Atk / 136 SpD
+Careful / Sassy Nature
+IVs: 30 SpA / 30 SpD
+- Sludge Bomb
+- Hidden Power [Ground]
+- Shadow Ball / Giga Drain
+- Counter / Explosion
+
+Tank RU (Torkoal) @ Leftovers
+Ability: White Smoke
+EVs: 252 HP / 32 Def / 148 SpA / 76 SpD
+Relaxed Nature
+IVs: 30 Def / 30 SpA
+- Flamethrower / Fire Blast
+- Explosion / Protect
+- Toxic
+- Hidden Power [Grass] / Rock Slide
+
+Defensive RU (Victreebel) @ Leftovers
+Ability: Chlorophyll
+EVs: 252 HP / 176 Def / 60 SpD / 20 Spe
+Impish Nature
+IVs: 30 SpA / 30 SpD
+- Sludge Bomb
+- Hidden Power [Ground] / Hidden Power [Grass]
+- Stun Spore / Sleep Powder / Swords Dance / Encore
+- Synthesis
+
+Swords Dance RU (Victreebel) @ Lum Berry / Leftovers / Salac Berry
+Ability: Chlorophyll
+EVs: 252 Atk / 40 SpD / 216 Spe
+Adamant / Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Swords Dance
+- Sludge Bomb
+- Hidden Power [Ground]
+- Sleep Powder / Encore / Substitute
+
+Special Sunny Day RU (Victreebel) @ Lum Berry
+Ability: Chlorophyll
+EVs: 252 SpA / 36 SpD / 220 Spe
+Modest / Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Sunny Day
+- Solar Beam
+- Hidden Power [Fire]
+- Sleep Powder / Encore / Synthesis
+
+Mixed Sunny Day RU (Victreebel) @ Soft Sand
+Ability: Chlorophyll
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naughty Nature
+IVs: 30 SpA / 30 SpD
+- Sunny Day
+- Solar Beam
+- Hidden Power [Ground]
+- Sludge Bomb
+
+Choice Band RU (Victreebel) @ Choice Band
+Ability: Chlorophyll
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant / Jolly Nature
+IVs: 30 SpA / 30 SpD
+- Sludge Bomb
+- Hidden Power [Ground]
+- Double-Edge
+- Body Slam
+
+Wallbreaker RU (Wailord) @ Leftovers
+Ability: Water Veil
+EVs: 252 SpA / 172 SpD / 84 Spe
+Modest Nature
+IVs: 30 SpA
+- Hydro Pump / Surf
+- Ice Beam
+- Hidden Power [Electric]
+- Self-Destruct
+
+Substitute RU (Whiscash) @ Leftovers
+Ability: Oblivious
+EVs: 172 HP / 160 Atk / 176 Spe
+Naughty Nature
+- Earthquake
+- Substitute
+- Ice Beam
+- Toxic / Rock Slide
+
+Defensive RU (Whiscash) @ Leftovers
+Ability: Oblivious
+EVs: 252 HP / 4 Atk / 252 Def
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Toxic / Rest
+- Protect / Sleep Talk
+
+Support RU (Xatu) @ Leftovers
+Ability: Early Bird
+EVs: 252 HP / 4 SpA / 252 Spe
+Timid Nature
+- Psychic / Night Shade
+- Thunder Wave / Toxic
+- Reflect / Wish / Haze
+- Rest
+
+Calm Mind RU (Xatu) @ Leftovers / Lum Berry / No Item / Salac Berry
+Ability: Synchronize
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Calm Mind
+- Psychic
+- Hidden Power [Fire] / Thief
+- Substitute / Rest / Thunder Wave / Endure
+
+Choice Band RU (Xatu) @ Choice Band
+Ability: Synchronize
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly / Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Drill Peck
+- Hidden Power [Ground]
+- Shadow Ball
+- Quick Attack

@@ -1,0 +1,1035 @@
+{
+ "info": {
+  "metagame": "gen3ou",
+  "cutoff": 1500,
+  "number of battles": 99999
+ },
+ "data": {
+  "Skarmory": {
+   "usage": 0.38,
+   "Raw count": 38000,
+   "Abilities": {
+    "Keen Eye": 38000.0
+   },
+   "Items": {
+    "Leftovers": 30400.0,
+    "Choice Band": 7600.0
+   },
+   "Spreads": {
+    "Impish:252/0/252/0/0/4": 22800.0,
+    "Impish:248/0/252/0/0/4": 15200.0
+   },
+   "Moves": {
+    "Spikes": 34200.0,
+    "Drill Peck": 30400.0,
+    "Whirlwind": 26600.0,
+    "Rest": 19000.0,
+    "Toxic": 11400.0,
+    "Sleep Talk": 7600.0
+   },
+   "Teammates": {
+    "Blissey": 100,
+    "Zapdos": 88,
+    "Tyranitar": 76,
+    "Gengar": 64,
+    "Celebi": 52
+   },
+   "Checks and Counters": {
+    "Metagross": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Zapdos": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Gengar": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Blissey": {
+   "usage": 0.35,
+   "Raw count": 35000,
+   "Abilities": {
+    "Natural Cure": 35000.0
+   },
+   "Items": {
+    "Leftovers": 28000.0,
+    "Choice Band": 7000.0
+   },
+   "Spreads": {
+    "Bold:0/0/252/0/252/4": 21000.0,
+    "Bold:0/0/248/0/252/4": 14000.0
+   },
+   "Moves": {
+    "Seismic Toss": 31500.0,
+    "Softboiled": 31500.0,
+    "Thunder Wave": 21000.0,
+    "Flamethrower": 17500.0,
+    "Toxic": 10500.0,
+    "Ice Beam": 7000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Tyranitar": 88,
+    "Heracross": 76,
+    "Dugtrio": 64
+   },
+   "Checks and Counters": {
+    "Heracross": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Tyranitar": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Snorlax": {
+   "usage": 0.34,
+   "Raw count": 34000,
+   "Abilities": {
+    "Immunity": 34000.0
+   },
+   "Items": {
+    "Leftovers": 27200.0,
+    "Choice Band": 6800.0
+   },
+   "Spreads": {
+    "Careful:96/252/0/0/160/0": 20400.0,
+    "Careful:96/248/0/0/160/0": 13600.0
+   },
+   "Moves": {
+    "Curse": 27200.0,
+    "Return": 27200.0,
+    "Rest": 20400.0,
+    "Sleep Talk": 17000.0,
+    "Earthquake": 17000.0,
+    "Shadow Ball": 10200.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Celebi": 88,
+    "Gengar": 76
+   },
+   "Checks and Counters": {
+    "Heracross": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Gengar": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Salamence": {
+   "usage": 0.33,
+   "Raw count": 33000,
+   "Abilities": {
+    "Intimidate": 33000.0
+   },
+   "Items": {
+    "Leftovers": 26400.0,
+    "Choice Band": 6600.0
+   },
+   "Spreads": {
+    "Adamant:0/252/0/0/4/252": 19800.0,
+    "Adamant:0/248/0/0/4/252": 13200.0
+   },
+   "Moves": {
+    "Dragon Dance": 23100.0,
+    "Brick Break": 19800.0,
+    "Earthquake": 26400.0,
+    "Rock Slide": 19800.0,
+    "Fire Blast": 16500.0,
+    "Dragon Claw": 9900.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Blissey": 88,
+    "Celebi": 76
+   },
+   "Checks and Counters": {
+    "Skarmory": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Jirachi": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Registeel": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Tyranitar": {
+   "usage": 0.4,
+   "Raw count": 40000,
+   "Abilities": {
+    "Sand Stream": 40000.0
+   },
+   "Items": {
+    "Leftovers": 32000.0,
+    "Choice Band": 8000.0
+   },
+   "Spreads": {
+    "Adamant:0/252/0/0/4/252": 24000.0,
+    "Adamant:0/248/0/0/4/252": 16000.0
+   },
+   "Moves": {
+    "Pursuit": 36000.0,
+    "Rock Slide": 32000.0,
+    "Earthquake": 24000.0,
+    "Fire Blast": 20000.0,
+    "Focus Punch": 16000.0,
+    "Dragon Dance": 12000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Blissey": 88,
+    "Zapdos": 76
+   },
+   "Checks and Counters": {
+    "Heracross": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Swampert": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Metagross": {
+   "usage": 0.3,
+   "Raw count": 30000,
+   "Abilities": {
+    "Clear Body": 30000.0
+   },
+   "Items": {
+    "Leftovers": 24000.0,
+    "Choice Band": 6000.0
+   },
+   "Spreads": {
+    "Adamant:0/252/4/0/0/252": 18000.0,
+    "Adamant:0/248/4/0/0/252": 12000.0
+   },
+   "Moves": {
+    "Meteor Mash": 28500.0,
+    "Earthquake": 25500.0,
+    "Explosion": 21000.0,
+    "Psychic": 15000.0,
+    "Rock Slide": 9000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Blissey": 88,
+    "Zapdos": 76
+   },
+   "Checks and Counters": {
+    "Suicune": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Swampert": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Blissey": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Gengar": {
+   "usage": 0.3,
+   "Raw count": 30000,
+   "Abilities": {
+    "Levitate": 30000.0
+   },
+   "Items": {
+    "Leftovers": 24000.0,
+    "Choice Band": 6000.0
+   },
+   "Spreads": {
+    "Timid:0/0/0/252/4/252": 18000.0,
+    "Timid:0/0/0/248/4/252": 12000.0
+   },
+   "Moves": {
+    "Thunderbolt": 18000.0,
+    "Ice Punch": 21000.0,
+    "Fire Punch": 18000.0,
+    "Explosion": 24000.0,
+    "Shadow Ball": 18000.0,
+    "Hypnosis": 15000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Blissey": 76
+   },
+   "Checks and Counters": {
+    "Tyranitar": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Heracross": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Zapdos": {
+   "usage": 0.3,
+   "Raw count": 30000,
+   "Abilities": {
+    "Pressure": 30000.0
+   },
+   "Items": {
+    "Leftovers": 24000.0,
+    "Choice Band": 6000.0
+   },
+   "Spreads": {
+    "Timid:0/0/4/252/0/252": 18000.0,
+    "Timid:0/0/4/248/0/252": 12000.0
+   },
+   "Moves": {
+    "Thunderbolt": 28500.0,
+    "Hidden Power Ice": 21000.0,
+    "Rest": 18000.0,
+    "Sleep Talk": 15000.0,
+    "Thunder Wave": 12000.0,
+    "Toxic": 9000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Tyranitar": 88,
+    "Blissey": 76
+   },
+   "Checks and Counters": {
+    "Raikou": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Magneton": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Registeel": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Swampert": {
+   "usage": 0.27,
+   "Raw count": 27000,
+   "Abilities": {
+    "Torrent": 27000.0
+   },
+   "Items": {
+    "Leftovers": 21600.0,
+    "Choice Band": 5400.0
+   },
+   "Spreads": {
+    "Relaxed:252/0/200/0/56/0": 16200.0,
+    "Relaxed:248/0/200/0/56/0": 10800.0
+   },
+   "Moves": {
+    "Surf": 24300.0,
+    "Earthquake": 24300.0,
+    "Ice Beam": 16200.0,
+    "Rest": 10800.0,
+    "Sleep Talk": 8100.0,
+    "Toxic": 8100.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Zapdos": 88,
+    "Celebi": 76
+   },
+   "Checks and Counters": {
+    "Celebi": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Exeggutor": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Suicune": {
+   "usage": 0.3,
+   "Raw count": 30000,
+   "Abilities": {
+    "Pressure": 30000.0
+   },
+   "Items": {
+    "Leftovers": 24000.0,
+    "Choice Band": 6000.0
+   },
+   "Spreads": {
+    "Bold:252/0/252/0/0/4": 18000.0,
+    "Bold:248/0/252/0/0/4": 12000.0
+   },
+   "Moves": {
+    "Surf": 27000.0,
+    "Ice Beam": 21000.0,
+    "Calm Mind": 24000.0,
+    "Rest": 24000.0,
+    "Sleep Talk": 21000.0,
+    "Roar": 6000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Metagross": 76
+   },
+   "Checks and Counters": {
+    "Raikou": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Celebi": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Zapdos": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Celebi": {
+   "usage": 0.22,
+   "Raw count": 22000,
+   "Abilities": {
+    "Natural Cure": 22000.0
+   },
+   "Items": {
+    "Leftovers": 17600.0,
+    "Choice Band": 4400.0
+   },
+   "Spreads": {
+    "Calm:252/0/0/0/252/4": 13200.0,
+    "Calm:248/0/0/0/252/4": 8800.0
+   },
+   "Moves": {
+    "Psychic": 15399.999999999998,
+    "Leech Seed": 11000.0,
+    "Recover": 17600.0,
+    "Hidden Power Fire": 11000.0,
+    "Baton Pass": 8800.0,
+    "Calm Mind": 8800.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Swampert": 76
+   },
+   "Checks and Counters": {
+    "Tyranitar": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Heracross": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Gengar": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Jirachi": {
+   "usage": 0.2,
+   "Raw count": 20000,
+   "Abilities": {
+    "Serene Grace": 20000.0
+   },
+   "Items": {
+    "Leftovers": 16000.0,
+    "Choice Band": 4000.0
+   },
+   "Spreads": {
+    "Careful:252/0/0/0/252/4": 12000.0,
+    "Careful:248/0/0/0/252/4": 8000.0
+   },
+   "Moves": {
+    "Wish": 16000.0,
+    "Protect": 16000.0,
+    "Ice Punch": 12000.0,
+    "Fire Punch": 12000.0,
+    "Psychic": 8000.0,
+    "Calm Mind": 6000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Tyranitar": 88,
+    "Salamence": 76
+   },
+   "Checks and Counters": {
+    "Heracross": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Tyranitar": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Starmie": {
+   "usage": 0.25,
+   "Raw count": 25000,
+   "Abilities": {
+    "Natural Cure": 25000.0
+   },
+   "Items": {
+    "Leftovers": 20000.0,
+    "Choice Band": 5000.0
+   },
+   "Spreads": {
+    "Timid:0/0/0/252/4/252": 15000.0,
+    "Timid:0/0/0/248/4/252": 10000.0
+   },
+   "Moves": {
+    "Surf": 22500.0,
+    "Thunderbolt": 15000.0,
+    "Ice Beam": 17500.0,
+    "Rapid Spin": 20000.0,
+    "Recover": 20000.0,
+    "Psychic": 12500.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Blissey": 76
+   },
+   "Checks and Counters": {
+    "Zapdos": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Raikou": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Celebi": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Heracross": {
+   "usage": 0.2,
+   "Raw count": 20000,
+   "Abilities": {
+    "Guts": 20000.0
+   },
+   "Items": {
+    "Choice Band": 20000.0
+   },
+   "Spreads": {
+    "Adamant:0/252/0/0/4/252": 12000.0,
+    "Adamant:0/248/0/0/4/252": 8000.0
+   },
+   "Moves": {
+    "Megahorn": 19000.0,
+    "Brick Break": 14000.0,
+    "Rock Slide": 12000.0,
+    "Earthquake": 12000.0,
+    "Focus Punch": 8000.0,
+    "Swords Dance": 6000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Blissey": 88,
+    "Celebi": 76
+   },
+   "Checks and Counters": {
+    "Skarmory": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Zapdos": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Jirachi": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Dugtrio": {
+   "usage": 0.22,
+   "Raw count": 22000,
+   "Abilities": {
+    "Arena Trap": 22000.0
+   },
+   "Items": {
+    "Leftovers": 17600.0,
+    "Choice Band": 4400.0
+   },
+   "Spreads": {
+    "Jolly:0/252/0/0/4/252": 13200.0,
+    "Jolly:0/248/0/0/4/252": 8800.0
+   },
+   "Moves": {
+    "Earthquake": 21780.0,
+    "Rock Slide": 17600.0,
+    "Aerial Ace": 15399.999999999998,
+    "Substitute": 8800.0
+   },
+   "Teammates": {
+    "Blissey": 100,
+    "Skarmory": 88,
+    "Gengar": 76
+   },
+   "Checks and Counters": {
+    "Skarmory": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Gengar": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Zapdos": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Magneton": {
+   "usage": 0.15,
+   "Raw count": 15000,
+   "Abilities": {
+    "Magnet Pull": 15000.0
+   },
+   "Items": {
+    "Leftovers": 12000.0,
+    "Choice Band": 3000.0
+   },
+   "Spreads": {
+    "Modest:0/0/0/252/4/252": 9000.0,
+    "Modest:0/0/0/248/4/252": 6000.0
+   },
+   "Moves": {
+    "Thunderbolt": 13500.0,
+    "Hidden Power Fire": 9000.0,
+    "Toxic": 6000.0,
+    "Thunder Wave": 6000.0,
+    "Substitute": 4500.0,
+    "Explosion": 4500.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Blissey": 76
+   },
+   "Checks and Counters": {
+    "Swampert": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Claydol": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Forretress": {
+   "usage": 0.18,
+   "Raw count": 18000,
+   "Abilities": {
+    "Sturdy": 18000.0
+   },
+   "Items": {
+    "Leftovers": 14400.0,
+    "Choice Band": 3600.0
+   },
+   "Spreads": {
+    "Relaxed:252/0/200/0/56/0": 10800.0,
+    "Relaxed:248/0/200/0/56/0": 7200.0
+   },
+   "Moves": {
+    "Spikes": 16200.0,
+    "Rapid Spin": 14400.0,
+    "Explosion": 14400.0,
+    "Toxic": 5400.0,
+    "Hidden Power Bug": 3600.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Blissey": 88,
+    "Gengar": 76
+   },
+   "Checks and Counters": {
+    "Tyranitar": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Heracross": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Registeel": {
+   "usage": 0.06,
+   "Raw count": 6000,
+   "Abilities": {
+    "Clear Body": 6000.0
+   },
+   "Items": {
+    "Leftovers": 4800.0,
+    "Choice Band": 1200.0
+   },
+   "Spreads": {
+    "Careful:252/0/4/0/252/0": 3600.0,
+    "Careful:248/0/4/0/252/0": 2400.0
+   },
+   "Moves": {
+    "Seismic Toss": 4800.0,
+    "Toxic": 4800.0,
+    "Rest": 4200.0,
+    "Sleep Talk": 3600.0,
+    "Curse": 2400.0,
+    "Thunder Wave": 2400.0
+   },
+   "Teammates": {
+    "Blissey": 100,
+    "Skarmory": 88,
+    "Snorlax": 76
+   },
+   "Checks and Counters": {
+    "Heracross": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Tyranitar": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Milotic": {
+   "usage": 0.15,
+   "Raw count": 15000,
+   "Abilities": {
+    "Marvel Scale": 15000.0
+   },
+   "Items": {
+    "Leftovers": 12000.0,
+    "Choice Band": 3000.0
+   },
+   "Spreads": {
+    "Bold:252/0/252/0/0/4": 9000.0,
+    "Bold:248/0/252/0/0/4": 6000.0
+   },
+   "Moves": {
+    "Surf": 13500.0,
+    "Ice Beam": 10500.0,
+    "Recover": 12000.0,
+    "Toxic": 7500.0,
+    "Rest": 4500.0,
+    "Sleep Talk": 3000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Celebi": 76
+   },
+   "Checks and Counters": {
+    "Zapdos": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Raikou": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Celebi": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Gyarados": {
+   "usage": 0.14,
+   "Raw count": 14000,
+   "Abilities": {
+    "Intimidate": 14000.000000000002
+   },
+   "Items": {
+    "Leftovers": 11200.000000000002,
+    "Choice Band": 2800.0000000000005
+   },
+   "Spreads": {
+    "Adamant:0/252/0/0/4/252": 8400.0,
+    "Adamant:0/248/0/0/4/252": 5600.000000000001
+   },
+   "Moves": {
+    "Dragon Dance": 12600.000000000002,
+    "Earthquake": 11200.000000000002,
+    "Hydro Pump": 7000.000000000001,
+    "Hidden Power Flying": 7000.000000000001,
+    "Rest": 4200.0,
+    "Sleep Talk": 4200.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Blissey": 88,
+    "Snorlax": 76
+   },
+   "Checks and Counters": {
+    "Zapdos": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Raikou": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Magneton": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Raikou": {
+   "usage": 0.1,
+   "Raw count": 10000,
+   "Abilities": {
+    "Pressure": 10000.0
+   },
+   "Items": {
+    "Leftovers": 8000.0,
+    "Choice Band": 2000.0
+   },
+   "Spreads": {
+    "Timid:0/0/4/252/0/252": 6000.0,
+    "Timid:0/0/4/248/0/252": 4000.0
+   },
+   "Moves": {
+    "Thunderbolt": 9500.0,
+    "Calm Mind": 7000.0,
+    "Hidden Power Ice": 6000.0,
+    "Rest": 6000.0,
+    "Sleep Talk": 5000.0,
+    "Roar": 2000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Tyranitar": 88,
+    "Snorlax": 76
+   },
+   "Checks and Counters": {
+    "Swampert": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Claydol": [
+     200.0,
+     0.7,
+     0.03
+    ]
+   }
+  },
+  "Claydol": {
+   "usage": 0.12,
+   "Raw count": 12000,
+   "Abilities": {
+    "Levitate": 12000.0
+   },
+   "Items": {
+    "Leftovers": 9600.0,
+    "Choice Band": 2400.0
+   },
+   "Spreads": {
+    "Bold:252/0/252/0/0/4": 7200.0,
+    "Bold:248/0/252/0/0/4": 4800.0
+   },
+   "Moves": {
+    "Earthquake": 9600.0,
+    "Rapid Spin": 10800.0,
+    "Explosion": 6000.0,
+    "Ice Beam": 6000.0,
+    "Psychic": 4800.0,
+    "Toxic": 3600.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Blissey": 88,
+    "Zapdos": 76
+   },
+   "Checks and Counters": {
+    "Gengar": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Tyranitar": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Heracross": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Exeggutor": {
+   "usage": 0.15,
+   "Raw count": 15000,
+   "Abilities": {
+    "Chlorophyll": 15000.0
+   },
+   "Items": {
+    "Leftovers": 12000.0,
+    "Choice Band": 3000.0
+   },
+   "Spreads": {
+    "Modest:0/0/0/252/4/252": 9000.0,
+    "Modest:0/0/0/248/4/252": 6000.0
+   },
+   "Moves": {
+    "Sleep Powder": 12000.0,
+    "Psychic": 12000.0,
+    "Explosion": 10500.0,
+    "Giga Drain": 7500.0,
+    "Hidden Power Fire": 6000.0,
+    "Substitute": 6000.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Blissey": 76
+   },
+   "Checks and Counters": {
+    "Tyranitar": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Heracross": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Gengar": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  },
+  "Lanturn": {
+   "usage": 0.03,
+   "Raw count": 3000,
+   "Abilities": {
+    "Volt Absorb": 3000.0
+   },
+   "Items": {
+    "Leftovers": 2400.0,
+    "Choice Band": 600.0
+   },
+   "Spreads": {
+    "Modest:40/0/0/252/216/0": 1800.0,
+    "Modest:40/0/0/248/216/0": 1200.0
+   },
+   "Moves": {
+    "Thunderbolt": 2850.0,
+    "Surf": 2850.0,
+    "Rest": 2700.0,
+    "Sleep Talk": 2700.0
+   },
+   "Teammates": {
+    "Skarmory": 100,
+    "Snorlax": 88,
+    "Celebi": 76
+   },
+   "Checks and Counters": {
+    "Celebi": [
+     200.0,
+     0.75,
+     0.03
+    ],
+    "Exeggutor": [
+     200.0,
+     0.7,
+     0.03
+    ],
+    "Magneton": [
+     200.0,
+     0.65,
+     0.03
+    ]
+   }
+  }
+ }
+}

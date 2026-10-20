@@ -1,0 +1,171 @@
+ADV OU TEAMBUILDING COMPENDIUM
+
+The idea of this .txt is to provide a list of what Pokémon does what in the ADV OU metagame. This will help in finding Pokémon that fit their teams when looking for specific roles, as well as help build more diverse teams by not always using the same Pokémon to fill the same role. Each Pokémon on this list are here based on their viability in the OU metagame and their performance of generic or specific roles that benefit a team.
+
+Spikes:​
+Spikers:
+[OU] :skarmory::forretress::cloyster:
+[Non-OU] :smeargle::glalie::roselia:
+
+Spinners:
+[OU] :claydol::starmie::forretress::cloyster:
+[Non-OU] :armaldo::donphan:
+
+Spin-blockers:
+[OU] :gengar:
+[Non-OU] :misdreavus::dusclops::sableye::banette:
+
+Teambuilding Core Pokemon:​
+Physical attackers:
+[OU] :tyranitar::metagross::salamence: :dugtrio::aerodactyl::snorlax::flygon::heracross::medicham::breloom::gyarados:
+[Non-OU] :regirock::hariyama::machamp::armaldo::donphan::slaking::marowak::blaziken::miltank::dragonite::tauros::dodrio:
+
+Choice Band:
+[OU] :tyranitar::metagross::salamence::dugtrio::aerodactyl::flygon::heracross::medicham: :zapdos:*:snorlax:*
+[Non-OU] :regirock::hariyama::machamp::slaking::dragonite::tauros::dodrio:
+
+Special attackers:
+[OU] :tyranitar::blissey::zapdos::gengar::jirachi::suicune::celebi::starmie::charizard::jolteon::moltres::raikou:
+[Non-OU] :regice::jynx::kingdra::venusaur::porygon2::ludicolo::houndoom::alakazam::blaziken::sceptile:
+
+Mixed attackers:
+[OU] :tyranitar::metagross::swampert::zapdos::salamence::jirachi::charizard::flygon:
+[Non-OU] :blaziken::dragonite::sceptile:
+
+Physical walls:
+[OU] :skarmory::swampert::jirachi::suicune::forretress::milotic::registeel:
+[Non-OU] :vaporeon::regirock::armaldo::quagsire::weezing::steelix:
+
+Special walls:
+[OU] :blissey::zapdos::jirachi::celebi::snorlax::registeel:
+[Non-OU] :regice::ludicolo:
+
+Mixed walls:
+[OU] :jirachi::celebi::milotic::registeel:
+[Non-OU] :vaporeon::regirock::venusaur::umbreon::porygon2::dusclops:
+
+Rock Resists:
+[OU] :metagross::swampert::jirachi::claydol::flygon::registeel: :magneton:*:breloom:*
+[Non-OU] :hariyama::machamp::donphan::quagsire::steelix::marowak::rhydon:
+
+Bulky Water:
+[OU] :swampert::suicune::starmie::milotic::gyarados:
+[Non-OU] :vaporeon::quagsire::lapras:
+
+Common Rest Users:
+[OU] :skarmory::zapdos::swampert::suicune::claydol::snorlax::moltres::registeel:
+[Non-OU] :hariyama::machamp::misdreavus::donphan::dusclops::quagsire::steelix::houndoom:*
+Setup Sweepers:​
+Swords Dance:
+[OU] :celebi::heracross::breloom:
+[Non-OU] :armaldo::venusaur::marowak::blaziken::scizor::ursaring::zangoose::rhydon: :sceptile:*
+
+Dragon Dance:
+[OU] :tyranitar::salamence::gyarados::charizard: *
+[Non-OU] :dragonite:
+
+Calm Mind:
+[OU] :blissey::jirachi::celebi::suicune::raikou:
+[Non-OU] :alakazam:
+
+Agility:
+[OU] :metagross::zapdos:
+[Non-OU] :scizor:
+
+Curse:
+[OU] :swampert::snorlax::registeel:
+[Non-OU] :regirock::umbreon::quagsire::miltank:
+
+Berry sweeper:
+[OU] :tyranitar::metagross::swampert::aerodactyl::charizard::heracross::medicham:
+[Non-OU] :blaziken::sceptile:
+
+Rain Sweeper:
+[Non-OU] :kingdra::ludicolo: :gorebyss:*:Omastar:*
+
+Baton Pass:​
+Baton Passers:
+[OU] :zapdos::celebi::jolteon:
+[Non-OU] :vaporeon::smeargle::umbreon::espeon: :lunatone:*:scizor:*
+
+Stat Receiver:
+[OU] :tyranitar::metagross::swampert::zapdos::jirachi::salamence::suicune::aerodactyl::charizard::heracross::raikou:
+[Non-OU] :kingdra::alakazam: :sceptile:*:swellow:*
+
+Substitute Receiver:
+[OU] :tyranitar:( :metagross: choice band):salamence::aerodactyl::charizard::heracross::medicham::gyarados::raikou:
+[Non-OU] :armaldo::marowak::alakazam:
+
+Status:​
+Will-o-Wisp:
+[OU] :gengar::moltres:
+[Non-OU] :houndoom::dusclops::weezing::gardevoir::banette:
+
+Thunder Wave/Paralysis:
+[OU] :blissey::zapdos:(:jirachi:body slam):starmie: (:snorlax:body slam) (:Forretress: zap cannon):magneton::registeel::jolteon:(:breloom: stun spore):gyarados:
+[Non-OU] :regirock::regice::porygon2::dragonite::miltank:
+
+Toxic:
+[OU] :tyranitar::skarmory::blissey::metagross::swampert::zapdos::jirachi::salamence::suicune::charizard::forretress::magneton::milotic::flygon::jolteon::moltres::registeel:
+[Non-OU] :vaporeon::regice::umbreon::porygon2::houndoom::dusclops::quagsire::weezing::steelix::articuno:
+
+Sleep:
+[OU] :blissey:(sing):gengar:(hypnosis):milotic:(hypnosis):breloom:(spore)
+[Non-OU] :smeargle:(spore):jynx:(lovely kiss):venusaur:(sleep powder):jumpluff: (sleep powder):gardevoir:(hypnosis)
+
+Status Absorbers:​
+Will-O-Wisp:
+[OU] :blissey:(natural cure):starmie:(natural cure) :celebi:(natural cure):heracross:(guts):charizard: (fire typing):moltres: (fire typing) :swampert: (refresh) :salamence: (refresh) :milotic: (refresh) :claydol: (refresh)
+[Non-OU] :machamp:(guts):hariyama:(guts):swellow:(guts):houndoom:(fire typing)(flash fire) :blaziken: (fire typing) :camerupt: (fire typing)
+
+Thunder Wave:
+[OU] :flygon:(ground typing):dugtrio:(ground typing):swampert:(ground typing) :claydol: (ground typing) :blissey: (natural cure):celebi: (natural cure):starmie:(natural cure) :salamence: (refresh) :milotic:(refresh)
+[Non-OU] :steelix:(ground typing):donphan:(ground typing) :quagsire: (ground typing) :marowak:(ground typing) :camerupt: (ground typing):rhydon:(ground typing)
+
+Toxic:
+[OU] :gengar:(poison typing):skarmory:(steel typing):metagross:(steel typing):jirachi:(steel typing):forretress:(steel typing) :registeel: (steel typing) :blissey:(natural cure):celebi:(natural cure):starmie:(natural cure):snorlax:(immunity):heracross:(guts) :swampert: (refresh) :salamence: (refresh) :milotic: (refresh) :claydol: (refresh)
+[Non-OU] :hariyama:(guts):machamp:(guts):swellow:(guts):venusaur:(poison typing):weezing:(poison typing):steelix:(steel typing):houndoom: (rest) (early bird):zangoose: (immunity)
+
+Supporters:​
+Wish:
+[OU] :blissey::jirachi::salamence::jolteon:
+[Non-OU] :vaporeon::umbreon:
+
+Heal bell/Aromatherapy:
+[OU] :blissey::celebi:
+[Non-OU] :miltank::dragonite::articuno::lapras::roselia:
+
+Phazers:
+[OU] :tyranitar:(roar):skarmory:(roar):swampert: (roar):zapdos:(roar):salamence:(roar):suicune:(roar):jolteon:(roar):gyarados:(roar) :raikou: (roar):celebi: (perish song)
+[Non-OU] :steelix:(roar):hariyama:(whirlwind):articuno:(roar) :donphan: (roar):vaporeon:(haze)(roar) :quagsire: (haze):weezing:(haze):misdreavus: (perish song)
+
+Taunt Users:
+[OU] :tyranitar::skarmory::gengar::gyarados:
+[Non-OU] :smeargle::umbreon::misdreavus::weezing: :glalie::zangoose:
+
+Item Removal:
+[OU] :skarmory: (thief) :heracross: (thief)
+[Non-OU] :hariyama: (knock off) :armaldo: (knock off) :sableye: (knock off) :alakazam: (knock off) :banette: (knock off)
+
+Defensive Support:
+[OU] :metagross: (light screen) (reflect) :jirachi:(light screen) (reflect) :celebi:(light screen) (reflect) :claydol:(light screen) (reflect) :starmie:(light screen) (reflect) :forretress:(light screen) (reflect) :blissey:(light screen) :zapdos:(light screen) :milotic:(light screen) :suicune: (reflect) :magneton: (reflect)
+
+Leech Seed:
+[OU] :celebi::breloom:
+[Non-OU] :venusaur::ludicolo::Sceptile::jumpluff::roselia:
+
+Weather:
+[OU] :tyranitar:(sand stream) :dugtrio: (sunny day) :charizard: (sunny day) :moltres: (sunny day) :suicune: (rain dance) :magneton: (sunny day/rain dance) :claydol: (sunny day)
+[Non-OU] :kingdra:(rain dance):ludicolo:(rain dance)
+
+Trappers:
+[OU] :gengar:(mean look):dugtrio:(arena trap):magneton:(magnet pull):tyranitar:(pursuit):metagross: (pursuit) :aerodactyl: (pursuit)*
+[Non-OU] :porygon2:(can trace arena trap/magnet pull) :gardevoir: (can trace arena trap/magnet pull) :jynx: (mean look):misdreavus:(mean look):dusclops: (mean look):umbreon:(mean look)(pursuit):houndoom:(pursuit)
+
+Explosion/Self-Destruct:
+[OU] :metagross::gengar::claydol::snorlax::forretress::registeel::cloyster:
+[Non-OU] :regirock::regice::smeargle::glalie::weezing::steelix::camerupt:
+
+Endeavor:
+[OU] :swampert:
+[Non-OU] :smeargle::sceptile::swellow::aggron:

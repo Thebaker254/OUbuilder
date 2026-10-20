@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OU Roguelike</title>
+<style>
+:root{--bg:#10131c;--panel:#181d2a;--panel2:#1f2536;--line:#2c3550;--text:#e8ebf4;--mute:#8e98b5;--accent:#ffb43a;--good:#4fd18b;--bad:#ff6b6b;--blue:#6aa5ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,Segoe UI,Roboto,sans-serif}
+button{font:inherit;cursor:pointer}
+header{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:12px 18px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header h1{font-size:17px;margin:0;letter-spacing:.04em;color:var(--accent)}
+.stat{display:flex;flex-direction:column;line-height:1.1}.stat b{font:600 18px ui-monospace,Consolas,monospace}.stat span{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
+.grow{flex:1}
+.btn{background:var(--panel2);border:1px solid var(--line);color:var(--text);padding:6px 12px;border-radius:8px}
+.btn:hover:not(:disabled){border-color:var(--accent)}.btn:disabled{opacity:.4;cursor:default}
+main{max-width:1280px;margin:0 auto;padding:16px 18px 40px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);margin:0 0 8px}
+.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:16px}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.mon{background:var(--panel2);border:2px solid var(--line);border-radius:10px;padding:8px;min-height:120px}
+.mon.over{border-color:var(--accent);background:#2a2d3a}
+.mon .top{display:flex;gap:8px;align-items:center}
+.mon img{width:56px;height:56px;image-rendering:pixelated;object-fit:contain}
+.mon .nm{font-weight:600}.mon .cost{margin-left:auto;font:600 13px ui-monospace,monospace;color:var(--accent)}
+.types{display:flex;gap:4px;margin-top:2px}
+.ty{font-size:10px;padding:1px 6px;border-radius:9px;color:#fff;text-transform:uppercase;letter-spacing:.05em}
+.slots{display:flex;flex-direction:column;gap:3px;margin-top:6px}
+.chip{display:flex;align-items:center;gap:6px;border-left:4px solid var(--line);background:#141826;border-radius:5px;padding:3px 7px;font-size:13px;cursor:grab;user-select:none}
+.chip small{color:var(--mute);margin-left:auto;font:11px ui-monospace,monospace;white-space:nowrap}
+.chip.empty{border-left-color:transparent;border:1px dashed var(--line);color:var(--mute);cursor:default;justify-content:center}
+.chip.held{outline:1px solid var(--accent)}.chip.held::before{content:"\2605";color:var(--accent)}
+.chip.stored{opacity:.55}
+.zone{min-height:54px;border:2px dashed var(--line);border-radius:10px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.zone.over{border-color:var(--accent);background:#2a2d3a}
+.zone .chip{flex:0 1 auto}
+.sell{display:flex;align-items:center;justify-content:center;min-height:72px;font-weight:600;color:var(--bad);border-color:#5b2f3a}
+.sell.over{background:#3a2028;border-color:var(--bad)}
+.shop-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:7px 9px;display:flex;flex-direction:column;gap:4px;min-width:130px;flex:1}
+.card .nm{font-weight:600;font-size:13px}.card .meta{font-size:11px;color:var(--mute)}
+.card img{width:48px;height:48px;image-rendering:pixelated;object-fit:contain;align-self:center}
+.buy{margin-top:auto;background:var(--accent);color:#1a1200;border:0;border-radius:7px;padding:4px 8px;font-weight:700}
+.buy:disabled{background:#4a4f63;color:#9aa;cursor:default}
+.battlebar{text-align:center;padding:18px 12px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.battlebar .next{font-size:16px;margin-bottom:10px}.battlebar .next b{color:var(--accent)}
+.go{font-size:22px;font-weight:800;letter-spacing:.06em;padding:14px 56px;border:0;border-radius:12px;background:linear-gradient(#ffcb5c,#ff9f1a);color:#2a1700}
+.go:disabled{opacity:.5}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#222a40;border:1px solid var(--accent);padding:9px 16px;border-radius:10px;z-index:30;max-width:90vw}
+.toast.err{border-color:var(--bad);color:#ffd6d6}
+.overlay{position:fixed;inset:0;background:rgba(8,10,16,.88);z-index:20;display:flex;align-items:center;justify-content:center;padding:16px}
+.big{max-width:880px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.starters{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.starters .card{max-width:200px;align-items:center;text-align:center}
+.starters img{width:80px;height:80px}
+/* replay */
+.field{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.side{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:150px}
+.side h3{margin:0 0 4px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.side .sp{height:96px;display:flex;align-items:center;justify-content:center}
+.side .sp img{max-height:96px;image-rendering:pixelated}
+.hpbar{height:10px;background:#0c0f18;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.hpbar i{display:block;height:100%;width:100%;background:var(--good);transition:width .5s ease,background .3s}
+.pips{display:flex;gap:4px;margin-top:6px}.pips span{width:11px;height:11px;border-radius:50%;background:var(--good)}.pips span.f{background:#3a3f55}.pips span.u{background:#232838}
+.badge{font-size:10px;padding:1px 5px;border-radius:5px;background:#3d4766;margin-left:6px;text-transform:uppercase}
+.rlog{height:230px;overflow-y:auto;background:#0e111a;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:12px;font:13px/1.5 ui-monospace,Consolas,monospace}
+.rlog div.t{color:var(--accent);margin-top:6px;font-weight:700}.rlog div.m{color:#cfd6ee}.rlog div.d{color:var(--mute)}.rlog div.g{color:var(--good)}.rlog div.b{color:var(--bad)}
+.controls{display:flex;gap:6px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.controls .lbl{color:var(--mute);font-size:12px;margin-right:4px}
+.sp-btn.on{border-color:var(--accent);color:var(--accent)}
+.banner{font-size:28px;font-weight:800;text-align:center;margin:14px 0 6px}
+.win{color:var(--good)}.lose{color:var(--bad)}
+.spin{width:44px;height:44px;border:5px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:s 1s linear infinite;margin:0 auto 12px}
+@keyframes s{to{transform:rotate(360deg)}}
+.hint{color:var(--mute);font-size:12px;margin:2px 0 8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>OU ROGUELIKE</h1>
+  <div class="stat"><b id="money">$0</b><span>Money</span></div>
+  <div class="stat"><b id="wave">1</b><span>Wave</span></div>
+  <div class="stat"><b id="lives">&mdash;</b><span>Lives</span></div>
+  <div class="stat"><b id="wins">0</b><span>Wins</span></div>
+  <div class="grow"></div>
+  <button class="btn" id="newrun">New run</button>
+</header>
+<main id="main"></main>
+<div id="overlay"></div>
+<div id="toast" class="toast" style="display:none"></div>
+<script>
+"use strict";
+const TOKEN="__TOKEN__";
+const TYPE_COLORS={Normal:"#8a8a78",Fire:"#e8602a",Water:"#4a82e6",Electric:"#d9b012",Grass:"#4fa53a",Ice:"#58bcc4",Fighting:"#b02a24",Poison:"#8a3a8a",Ground:"#c8a448",Flying:"#8a76d6",Psychic:"#e8487a",Bug:"#8a9a14",Rock:"#9a8424",Ghost:"#614a86",Dragon:"#5a28e6",Dark:"#5a4a3c",Steel:"#8a8aa4"};
+const CAT={Physical:"PHY",Special:"SPC",Status:"OTH"};
+let S=null, replayActive=false, polling=null;
+
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+function spriteId(name){
+  let n=name.toLowerCase();
+  if(n==="nidoran-m")return "nidoranm"; if(n==="nidoran-f")return "nidoranf";
+  return n.replace(/[^a-z0-9-]/g,"").replace(/^-+|-+$/g,"");
+}
+function sprite(name,back){
+  const i=el("img");i.alt=name;i.loading="lazy";
+  i.src="https://play.pokemonshowdown.com/sprites/"+(back?"gen3-back/":"gen3/")+spriteId(name)+".png";
+  i.onerror=()=>{i.style.visibility="hidden"};
+  return i;
+}
+function typeChips(types){const d=el("div","types");(types||[]).forEach(t=>{const s=el("span","ty",t);s.style.background=TYPE_COLORS[t]||"#666";d.appendChild(s)});return d}
+function toast(msg,err){const t=document.getElementById("toast");t.textContent=msg;t.className="toast"+(err?" err":"");t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display="none",err?5000:2600)}
+
+async function api(path,body){
+  const opt={headers:{"X-Token":TOKEN}};
+  if(body!==undefined){opt.method="POST";opt.body=JSON.stringify(body);opt.headers["Content-Type"]="application/json"}
+  const r=await fetch("/api/"+path,opt);const j=await r.json();
+  if(!r.ok)throw new Error(j.error||"error");
+  return j;
+}
+async function act(name,body){
+  try{const prev=S&&S.messages?S.messages.length:0;S=await api(name,body||{});
+      const fresh=(S.messages||[]).slice(-1)[0];if(fresh&&["give"].includes(name))toast(fresh);
+      render();
+  }catch(e){toast(e.message,true)}
+}
+
+/* ---------- drag and drop ---------- */
+function dragSource(node,payload){
+  node.draggable=true;
+  node.addEventListener("dragstart",e=>{e.dataTransfer.setData("text/plain",JSON.stringify(payload));e.dataTransfer.effectAllowed="move"});
+}
+function dropTarget(node,handler){
+  node.addEventListener("dragover",e=>{e.preventDefault();node.classList.add("over")});
+  node.addEventListener("dragleave",()=>node.classList.remove("over"));
+  node.addEventListener("drop",e=>{e.preventDefault();node.classList.remove("over");
+    let p;try{p=JSON.parse(e.dataTransfer.getData("text/plain"))}catch(_){return}
+    handler(p)});
+}
+
+/* ---------- pieces ---------- */
+function moveChip(m,payload){
+  const c=el("div","chip");c.style.borderLeftColor=TYPE_COLORS[m.type]||"#666";
+  c.appendChild(el("span","",m.name));
+  c.appendChild(el("small","",CAT[m.category]+(m.bp?" "+m.bp:"")+" · "+m.pp+"pp"));
+  c.title=m.type+" · "+m.category+(m.bp?" · power "+m.bp:"")+" · "+m.pp+" PP";
+  if(payload)dragSource(c,payload);
+  return c;
+}
+function itemChip(it,payload,held,stored){
+  const c=el("div","chip"+(held?" held":"")+(stored?" stored":""));
+  c.appendChild(el("span","",it.name));
+  c.title=it.desc+(stored?"  (click to hold this one instead)":"");
+  if(payload)dragSource(c,payload);
+  return c;
+}
+function monCard(m){
+  const d=el("div","mon");
+  const top=el("div","top");top.appendChild(sprite(m.showdown));
+  const info=el("div");info.appendChild(el("div","nm",m.name));info.appendChild(typeChips(m.types));top.appendChild(info);
+  top.appendChild(el("div","cost","$"+m.cost));
+  dragSource(top,{kind:"mon",uid:m.uid});
+  d.appendChild(top);
+  const slots=el("div","slots");
+  for(let i=0;i<S.limits.moves;i++){
+    const mv=m.moves[i];
+    if(mv)slots.appendChild(moveChip(mv,{kind:"move",uid:mv.uid,mon:m.uid}));
+    else slots.appendChild(el("div","chip empty","empty move slot"));
+  }
+  d.appendChild(slots);
+  if(m.items.length){
+    const its=el("div","slots");
+    m.items.forEach((it,i)=>{
+      const c=itemChip(it,{kind:"item",uid:it.uid,mon:m.uid},i===0,i>0);
+      if(i>0)c.addEventListener("click",()=>act("hold",{mon:m.uid,uid:it.uid}));
+      its.appendChild(c);
+    });
+    d.appendChild(its);
+  }
+  dropTarget(d,async p=>{
+    if(S.phase!=="prepare")return;
+    if(p.kind!=="move"&&p.kind!=="item")return;
+    if(p.mon===m.uid)return;
+    try{
+      if(p.mon!==undefined){S=await api("take",{kind:p.kind,uid:p.uid,mon:p.mon})}
+      S=await api("give",{kind:p.kind,uid:p.uid,mon:m.uid});
+      const fresh=(S.messages||[]).slice(-1)[0];if(p.kind==="move"&&fresh)toast(fresh);
+      render();
+    }catch(e){toast(e.message,true);S=await api("state");render()}
+  });
+  return d;
+}
+function shopCard(kind,e,afford,extra){
+  const c=el("div","card");
+  if(kind==="mon"){c.appendChild(sprite(e.showdown));c.appendChild(el("div","nm",e.name));c.appendChild(typeChips(e.types))}
+  else if(kind==="move"){c.appendChild(moveChip(e));}
+  else{c.appendChild(el("div","nm",e.name));c.appendChild(el("div","meta",e.desc))}
+  const b=el("button","buy","Buy $"+e.price);b.disabled=!afford||(extra&&extra.full);
+  if(extra&&extra.full&&afford)b.title="Team is full";
+  b.addEventListener("click",()=>act("buy",{kind,uid:e.uid}));
+  c.appendChild(b);return c;
+}
+
+/* ---------- screens ---------- */
+function renderHeader(){
+  document.getElementById("money").textContent="$"+S.money;
+  document.getElementById("wave").textContent=S.wave;
+  document.getElementById("wins").textContent=S.wins;
+  document.getElementById("lives").textContent=S.phase==="starter"?"—":"♥".repeat(Math.max(0,S.lives))+"♡".repeat(Math.max(0,3-S.lives));
+}
+function render(){
+  renderHeader();
+  const main=document.getElementById("main");main.textContent="";
+  const ov=document.getElementById("overlay");
+  if(S.phase==="battling"){showBusy();startPolling();return}
+  if(S.phase==="result"){if(!replayActive)startReplay();return}
+  if(!replayActive)ov.textContent="";
+  stopPolling();
+  if(S.error)toast(S.error,true);
+  if(S.phase==="starter"){
+    const p=el("div","panel");p.appendChild(el("h2","","Choose your first Pokémon"));
+    p.appendChild(el("div","hint","It costs its price out of your starting $"+S.money+". You also get 1 item and 2 moves."));
+    const row=el("div","starters");
+    S.starters.forEach(s=>{
+      const c=el("div","card");c.appendChild(sprite(s.showdown));c.appendChild(el("div","nm",s.name));c.appendChild(typeChips(s.types));
+      const b=el("button","buy","Take · $"+s.cost);b.addEventListener("click",()=>act("starter",{index:s.index}));c.appendChild(b);row.appendChild(c)});
+    p.appendChild(row);main.appendChild(p);return;
+  }
+  if(S.phase==="over"){
+    const p=el("div","panel");p.appendChild(el("div","banner lose","Run over"));
+    p.appendChild(el("div","hint","You won "+S.wins+" of "+S.battles+" battles."));
+    const b=el("button","go","New run");b.addEventListener("click",()=>act("new"));const w=el("div");w.style.textAlign="center";w.appendChild(b);p.appendChild(w);main.appendChild(p);return;
+  }
+  const lay=el("div","layout");
+  const left=el("div"), right=el("div");
+  const tp=el("div","panel");tp.appendChild(el("h2","","Your team ("+S.team.length+"/"+S.limits.team+") — drag moves and items onto a Pokémon"));
+  const tm=el("div","team");S.team.forEach(m=>tm.appendChild(monCard(m)));tp.appendChild(tm);left.appendChild(tp);
+  const bb=el("div","battlebar");
+  const nx=el("div","next");
+  nx.appendChild(document.createTextNode("Next battle: wave "+S.wave+" · area "));nx.appendChild(el("b","",S.area));
+  nx.appendChild(document.createTextNode(" · enemy team worth $"+S.enemy_budget+(S.boss?" · BOSS":"")));
+  bb.appendChild(nx);
+  const go=el("button","go","Battle!");go.addEventListener("click",()=>act("battle"));bb.appendChild(go);left.appendChild(bb);
+
+  const ip=el("div","panel");ip.appendChild(el("h2","","Inventory"));
+  const im=el("div","zone");S.inv_moves.forEach(m=>im.appendChild(moveChip(m,{kind:"move",uid:m.uid})));
+  if(!S.inv_moves.length)im.appendChild(el("span","hint","moves"));
+  const ii=el("div","zone");ii.style.marginTop="8px";S.inv_items.forEach(i=>ii.appendChild(itemChip(i,{kind:"item",uid:i.uid})));
+  if(!S.inv_items.length)ii.appendChild(el("span","hint","items"));
+  [im,ii].forEach(z=>dropTarget(z,async p=>{
+    if(p.mon===undefined||(p.kind!=="move"&&p.kind!=="item"))return;
+    try{S=await api("take",{kind:p.kind,uid:p.uid,mon:p.mon});render()}catch(e){toast(e.message,true)}}));
+  ip.appendChild(im);ip.appendChild(ii);right.appendChild(ip);
+
+  const sp=el("div","panel");sp.appendChild(el("h2","","Sell box (+$"+S.limits.sell+" each)"));
+  const sz=el("div","zone sell","Drop a Pokémon, move or item here");
+  dropTarget(sz,async p=>{
+    try{
+      const body={kind:p.kind,uid:p.uid};if(p.mon!==undefined)body.mon=p.mon;
+      S=await api("sell",body);render();
+    }catch(e){toast(e.message,true)}});
+  sp.appendChild(sz);right.appendChild(sp);
+
+  const sh=el("div","panel");sh.appendChild(el("h2","","Shop"));
+  if(!S.shop.mons.length&&!S.shop.moves.length&&!S.shop.items.length)sh.appendChild(el("div","hint","The shop opens after your first battle."));
+  const full=S.team.length>=S.limits.team;
+  [["mon","Pokémon",S.shop.mons],["move","Moves",S.shop.moves],["item","Items",S.shop.items]].forEach(([k,label,list])=>{
+    if(!list.length)return;sh.appendChild(el("div","hint",label));
+    const r=el("div","shop-row");list.forEach(e=>r.appendChild(shopCard(k,e,S.money>=e.price,k==="mon"?{full}:null)));sh.appendChild(r)});
+  right.appendChild(sh);
+  lay.appendChild(left);lay.appendChild(right);main.appendChild(lay);
+}
+
+function showBusy(){
+  const ov=document.getElementById("overlay");ov.textContent="";
+  const o=el("div","overlay");const b=el("div","big");b.style.textAlign="center";
+  b.appendChild(el("div","spin"));b.appendChild(el("div","","The battle is being played on the Showdown server…"));
+  o.appendChild(b);ov.appendChild(o);
+}
+function startPolling(){if(polling)return;polling=setInterval(async()=>{try{S=await api("state");if(S.phase!=="battling"){stopPolling();render()}}catch(_){}},1200)}
+function stopPolling(){if(polling){clearInterval(polling);polling=null}}
+
+/* ---------- replay viewer: plays the battle log line by line. There is deliberately no way to skip ahead or scrub. ---------- */
+const SPEEDS=[0.5,1,2,4];
+function startReplay(){
+  replayActive=true;
+  api("replay").then(r=>runReplay(r.log||[])).catch(e=>{replayActive=false;toast(e.message,true)});
+}
+function runReplay(log){
+  const ov=document.getElementById("overlay");ov.textContent="";
+  const o=el("div","overlay"),box=el("div","big");o.appendChild(box);ov.appendChild(o);
+  box.appendChild(el("h2","","Battle replay"));
+  const field=el("div","field");box.appendChild(field);
+  const sides={p1:mkSide("Opponent"),p2:mkSide("You")};
+  let meSide="p1";                     // set when the |player| lines are read
+  const order=["foe","me"];
+  const ui={};
+  function mkSide(title){
+    const d=el("div","side");d.appendChild(el("h3","",title));
+    const sp=el("div","sp");const nm=el("div","nm","—");const bar=el("div","hpbar");const fill=el("i");bar.appendChild(fill);
+    const st=el("span","badge");st.style.display="none";nm.appendChild(st);
+    const pips=el("div","pips");d.appendChild(sp);d.appendChild(nm);d.appendChild(bar);d.appendChild(pips);
+    return {root:d,sp,nm,fill,st,pips,title,active:null,team:[],pend:0};
+  }
+  const log_=el("div","rlog");
+  const controls=el("div","controls");
+  let paused=false,speed=1;try{const s=parseFloat(localStorage.getItem("rogueSpeed"));if(SPEEDS.includes(s))speed=s}catch(_){}
+  const pause=el("button","btn","Pause");
+  let timer=null;
+  pause.addEventListener("click",()=>{paused=!paused;pause.textContent=paused?"Play":"Pause";if(!paused){clearTimeout(timer);tick()}});
+  controls.appendChild(pause);controls.appendChild(el("span","lbl","  Speed"));
+  const sbtns=SPEEDS.map(s=>{const b=el("button","btn sp-btn",s+"×");b.addEventListener("click",()=>{speed=s;try{localStorage.setItem("rogueSpeed",String(s))}catch(_){}mark()});controls.appendChild(b);return b});
+  function mark(){sbtns.forEach((b,i)=>b.classList.toggle("on",SPEEDS[i]===speed))}mark();
+  const turn=el("span","lbl","");turn.style.marginLeft="auto";controls.appendChild(turn);
+  box.appendChild(log_);box.appendChild(controls);
+  const done=el("div");box.appendChild(done);
+
+  function sideOf(id){return id.startsWith("p1")?"p1":"p2"}
+  function view(s){return s===meSide?sides.p2:sides.p1}   // my side is always drawn as "You"
+  function layoutSides(){
+    field.textContent="";field.appendChild(sides.p1.root);field.appendChild(sides.p2.root);
+  }
+  layoutSides();
+  function setHp(side,pct){
+    const v=view(side);if(!v.active)return;v.active.hp=pct;
+    v.fill.style.width=Math.max(0,pct)+"%";v.fill.style.background=pct>50?"var(--good)":pct>20?"#e6c229":"var(--bad)";
+  }
+  function pips(v){v.pips.textContent="";for(let i=0;i<6;i++){const s=el("span",i<v.team.length?(v.team[i].f?"f":""):"u");v.pips.appendChild(s)}}
+  function setStatus(v,s){v.st.style.display=s?"inline":"none";v.st.textContent=s||"";if(v.active)v.active.status=s||""}
+  function nameOf(id){return id.split(": ").slice(1).join(": ")||id}
+  function line(text,cls){const d=el("div",cls||"m",text);log_.appendChild(d);log_.scrollTop=log_.scrollHeight}
+  function pctOf(hp){if(!hp||hp.indexOf("fnt")>=0)return 0;const m=hp.match(/^(\d+)\/(\d+)/);return m?Math.round(100*m[1]/m[2]):100}
+  function whose(id){return sideOf(id)===meSide?"Your":"The foe's"}
+  function who(id){return sideOf(id)===meSide?nameOf(id):"The foe's "+nameOf(id)}
+  const STAT={atk:"Attack",def:"Defense",spa:"Sp. Atk",spd:"Sp. Def",spe:"Speed",accuracy:"accuracy",evasion:"evasiveness"};
+  const STATUS={brn:"burned",par:"paralyzed",psn:"poisoned",tox:"badly poisoned",slp:"fell asleep",frz:"frozen solid"};
+  let i=0,ended=false,result="";
+
+  function step(){            // returns the pause (ms) after this line
+    const l=log[i++];if(l===undefined){finish();return 0}
+    const p=l.split("|");const k=p[1];
+    switch(k){
+      case "player":{if(/^RogueHero/.test(p[3]||""))meSide=p[2];break}
+      case "switch":case "drag":{
+        const side=sideOf(p[2]);if(side===undefined)break;
+        // learn which side is mine before the first switch is drawn
+        const v=view(side);const sp=p[3].split(",")[0];
+        const pk=v.team.find(t=>t.sp===sp&&!t.f&&!t.seen)||v.team.find(t=>t.sp===sp&&!t.f)||(v.team.push({sp:sp,f:false}),v.team[v.team.length-1]);pk.seen=true;
+        v.active={name:nameOf(p[2]),sp:sp,hp:100,status:""};
+        v.sp.textContent="";v.sp.appendChild(sprite(sp,v===sides.p2));
+        v.nm.firstChild?v.nm.firstChild.textContent=sp:v.nm.insertBefore(document.createTextNode(sp),v.nm.firstChild);
+        pips(v);setHp(side,pctOf(p[4]));setStatus(v,(p[4]||"").split(" ")[1]||"");
+        line(sideOf(p[2])===meSide?"Go! "+sp+"!":"The foe sends out "+sp+"!","m");return 900}
+      case "move":{line(who(p[2])+" used "+p[3]+"!","m");return 800}
+      case "-damage":{
+        const side=sideOf(p[2]);setHp(side,pctOf(p[3]));
+        const from=(p[4]||"").match(/\[from\] (?:item: |ability: )?(.+)/);
+        line((from?who(p[2])+" was hurt by "+from[1]+"!":who(p[2])+" lost HP!")+" ("+pctOf(p[3])+"% left)","d");return 600}
+      case "-heal":case "-sethp":{setHp(sideOf(p[2]),pctOf(p[3]));line(who(p[2])+" restored HP. ("+pctOf(p[3])+"%)","g");return 500}
+      case "faint":{
+        const v=view(sideOf(p[2]));const t=v.team.find(t=>t.seen&&!t.f&&v.active&&t.sp===v.active.sp);if(t)t.f=true;
+        setHp(sideOf(p[2]),0);pips(v);line(who(p[2])+" fainted!","b");return 1100}
+      case "-status":{setStatus(view(sideOf(p[2])),p[3]);line(who(p[2])+" was "+(STATUS[p[3]]||p[3])+"!","m");return 700}
+      case "-curestatus":{setStatus(view(sideOf(p[2])),"");line(who(p[2])+" was cured of "+p[3]+".","g");return 600}
+      case "-supereffective":line("It's super effective!","g");return 500;
+      case "-resisted":line("It's not very effective…","d");return 500;
+      case "-immune":line("It doesn't affect "+who(p[2])+"…","d");return 600;
+      case "-crit":line("A critical hit!","g");return 500;
+      case "-miss":line(who(p[2])+" avoided the attack!","d");return 600;
+      case "-fail":line("But it failed!","d");return 500;
+      case "cant":line(who(p[2])+" can't move!"+(p[3]?" ("+p[3]+")":""),"d");return 600;
+      case "-boost":line(who(p[2])+"'s "+(STAT[p[3]]||p[3])+" rose"+(+p[4]>1?" sharply":"")+"!","g");return 600;
+      case "-unboost":line(who(p[2])+"'s "+(STAT[p[3]]||p[3])+" fell"+(+p[4]>1?" harshly":"")+"!","b");return 600;
+      case "-weather":if(p[2]!=="none"&&!(p[3]||"").includes("[upkeep]"))line("The weather turned to "+p[2]+".","m");else if(p[2]==="none")line("The weather cleared.","d");return 600;
+      case "-sidestart":line(((sideOf(p[2])===meSide)?"Your":"The foe's")+" side: "+p[3].replace("move: ","")+" was set up.","m");return 600;
+      case "-sideend":line(((sideOf(p[2])===meSide)?"Your":"The foe's")+" "+p[3].replace("move: ","")+" ended.","d");return 500;
+      case "-item":line(who(p[2])+" has "+p[3]+"."+"","d");return 500;
+      case "-enditem":line(who(p[2])+"'s "+p[3]+" was used up.","d");return 500;
+      case "-ability":line(who(p[2])+"'s "+p[3]+"!","m");return 500;
+      case "-start":{const x=(p[3]||"").replace(/^(move|ability): /,"");
+        line(x==="confusion"?who(p[2])+" became confused!":x==="Substitute"?who(p[2])+" put in a substitute!":who(p[2])+" — "+x+"!","m");return 500}
+      case "-end":return 0;
+      case "-activate":line(who(p[2])+" — "+(p[3]||"").replace(/^(move|ability|item): /,"")+"!","d");return 500;
+      case "turn":{line("Turn "+p[2],"t");turn.textContent="Turn "+p[2];return 700}
+      case "win":{result=(p[2]||"");ended=true;return 600}
+      case "tie":{result="tie";ended=true;return 600}
+      default:return 0;
+    }
+    return 0;
+  }
+  function finish(){
+    ended=true;
+    const won=/^RogueHero/.test(result);
+    box.appendChild(done);done.textContent="";
+    if(result){done.appendChild(el("div","banner "+(result==="tie"?"":won?"win":"lose"),result==="tie"?"Draw":won?"Victory!":"Defeat"));}
+    const b=el("button","go","Continue");b.style.display="block";b.style.margin="8px auto";
+    b.addEventListener("click",async()=>{b.disabled=true;try{S=await api("ack",{})}catch(e){toast(e.message,true)}replayActive=false;document.getElementById("overlay").textContent="";render()});
+    done.appendChild(b);
+  }
+  function tick(){
+    if(paused||ended&&i>=log.length&&done.firstChild)return;
+    let wait=0;
+    do{wait=step();}while(wait===0&&!ended&&i<=log.length);
+    if(ended&&!done.firstChild){timer=setTimeout(finish,Math.max(400,wait/speed));return}
+    if(ended)return;
+    timer=setTimeout(()=>{if(!paused)tick()},wait/speed);
+  }
+  timer=setTimeout(tick,400);
+}
+
+document.getElementById("newrun").addEventListener("click",()=>{if(confirm("Start a new run? The current one is lost."))act("new")});
+api("state").then(s=>{S=s;render()}).catch(e=>toast(e.message,true));
+</script>
+</body>
+</html>

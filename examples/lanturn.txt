@@ -1,0 +1,9 @@
+Lanturn @ Leftovers
+Ability: Volt Absorb
+EVs: 40 HP / 252 SpA / 216 SpD
+Modest Nature
+IVs: 0 Atk
+- Thunderbolt
+- Surf
+- Rest
+- Sleep Talk

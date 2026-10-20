@@ -1,0 +1,56 @@
+Blastoise @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 148 Def / 68 SpA / 40 Spe
+Bold Nature
+- Surf
+- Ice Beam
+- Rapid Spin
+- Roar
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Sassy Nature
+- Spikes
+- Rapid Spin
+- Earthquake
+- Zap Cannon
+
+Shuckle @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Toxic
+- Encore
+- Wrap
+- Rest
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+- Calm Mind
+
+Donphan @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 248 Def / 8 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Rest
+- Rapid Spin
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Ice Punch
+- Hidden Power Grass
+- Hypnosis

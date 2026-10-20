@@ -1,0 +1,30 @@
+# BotSlop's rules, taken from the Slop guide (examples/slop_team.txt is the team it plays).
+# Same syntax as playbook.txt. These ADD to the shared playbook, only for BotSlop.
+# Edit freely; the arena reads this file when it starts.
+
+# --- Lead Dragon Dance Tyranitar: DD turn 1 "almost always" (not vs fighters / Metagross / Salamence),
+#     then just click attacks. "Vs cune? DD. Vs ttar? DD. Vs zap? DD."
+vs * with tyranitar: use dragondance while my atk below 1   # +0.60
+vs metagross, machamp, hariyama, heracross, salamence with tyranitar: avoid dragondance   # 0.70
+# Skarmory: "spam attacking moves into it" so it never gets a third layer of Spikes.
+vs skarmory with tyranitar, swampert, celebi, raikou, salamence: prefer attack   # +0.30
+
+# --- Salamence: Dragon Dance, then Brick Break is always on the set: it breaks Blissey and one-shots +1 Tyranitar.
+vs * with salamence: use dragondance while my atk below 1   # +0.30
+vs metagross, machamp, hariyama, heracross with salamence: avoid dragondance   # 0.50
+vs blissey, tyranitar with salamence: use brickbreak   # +0.35
+
+# --- Endeavor Swampert: Endeavor is the trade move; the engine now knows what it does.
+vs * with swampert: use endeavor   # +0.35
+
+# --- Lead Suicune / Milotic / Starmie: go to Registeel on turn 1 (it walls their special attacks).
+vs suicune, milotic, starmie with tyranitar: switch to registeel if turn is 1   # +1.0
+
+# --- Registeel: Thunder Wave the physical threats, Explosion to reverse momentum.
+vs salamence, snorlax, tyranitar, metagross, machamp, hariyama, heracross, aerodactyl, dugtrio with registeel: use thunderwave if foe does not know earthquake   # +0.30
+
+# --- Celebi / Raikou: Calm Mind into Blissey (the "sweet spot"), they are the Swampert and Zapdos answers.
+vs blissey with celebi, raikou: use calmmind while my spa below 2   # +0.40
+vs swampert: switch to celebi, raikou   # +0.30
+vs zapdos: switch to raikou, celebi, registeel   # +0.20
+vs gengar: switch to raikou, celebi   # +0.20

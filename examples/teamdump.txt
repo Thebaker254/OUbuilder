@@ -1,0 +1,10591 @@
+=== [gen3ou] [2022] ABR Superman by @ABR {src: ABR} ===
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Spikes
+- Drill Peck
+- Roar
+- Protect
+
+Flygon (M) @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 216 Def / 12 SpD / 32 Spe
+Impish Nature
+- Earthquake
+- Rock Slide
+- Toxic
+- Protect
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 SpD
+Modest Nature
+IVs: 0 Atk
+- Seismic Toss
+- Ice Beam
+- Aromatherapy
+- Soft-Boiled
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 224 HP / 252 SpD / 32 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Roar
+- Rest
+- Sleep Talk
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 244 SpA / 32 SpD / 232 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Will-O-Wisp
+- Rest
+
+Misdreavus (F) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+IVs: 0 Atk
+- Mean Look
+- Thunderbolt
+- Perish Song
+- Rest
+
+=== [gen3ou] [2022] Vir5in by @ABR {src: ABR} ===
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 Def / 252 SpA
+Modest Nature
+IVs: 0 Atk
+- Seismic Toss
+- Ice Beam
+- Aromatherapy
+- Soft-Boiled
+
+Milotic (F) @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Refresh
+- Recover
+
+Dusclops (M) @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 96 Def / 160 SpD
+Impish Nature
+- Imprison
+- Shadow Ball
+- Will-O-Wisp
+- Rest
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 116 Def / 140 SpD
+Sassy Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Rest
+
+Dugtrio (M) @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Screech
+
+Skarmory (M)
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+- Spikes
+- Thief
+- Roar
+- Protect
+
+=== [gen3ou] Spikeless Clops Dug Lead (SPL) {src: Johnald} ===
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 120 HP / 252 Atk / 28 Def / 108 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 216 HP / 252 Def / 40 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Atk / 96 Def / 20 SpA / 16 SpD
+Sassy Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 216 Def / 40 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 216 SpD / 40 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Substitute
+- Baton Pass
+- Rest
+
+Dusclops @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 132 Def / 124 SpD
+Bold Nature
+IVs: 0 Atk
+- Mean Look
+- Curse
+- Will-O-Wisp
+- Rest
+
+=== [gen3ou] V4 Gar Rachi (SPL) {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 40 SpD
+Brave Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 216 Def / 40 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Reflect
+- Fire Punch
+- Toxic
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 44 Def / 8 SpA / 112 SpD / 96 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Taunt
+- Thunderbolt
+- Ice Punch
+
+=== [gen3ou] EvilZap Jira (1905 elo) {src: Johnald} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 200 SpD / 56 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Substitute
+- Baton Pass
+- Rest
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 188 HP / 252 Def / 68 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Atk / 96 Def / 20 SpA / 16 SpD
+Sassy Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 224 Def / 32 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Calm Mind
+- Psychic
+- Fire Punch
+
+=== [gen3ou] CB Mence Double Spin {src: Johnald} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Thunder Wave
+- Seismic Toss
+- Wish
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 28 Def / 200 SpD / 28 Spe
+Timid Nature
+IVs: 0 Atk
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Hidden Power Bug
+- Knock Off
+- Swords Dance
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Protect
+- Roar
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Sassy Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Spikes
+- Rapid Spin
+- Counter
+- Hidden Power Fire
+
+=== [gen3ou] ChestoSkarm MetaMie (SPL) {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 224 Atk / 36 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Focus Punch
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 40 Def / 216 Spe
+Timid Nature
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naughty Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Brick Break
+- Fire Blast
+- Rock Slide
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 56 Atk / 192 Def / 8 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Protect
+- Explosion
+
+Skarmory @ Chesto Berry
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Rest
+- Thief
+
+=== [gen3ou] Jolt Spikes Edit {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Toxic
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Baton Pass
+- Roar
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 4 Def / 248 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Surf
+- Ice Beam
+- Hidden Power Grass
+- Rapid Spin
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 224 Atk / 36 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Focus Punch
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 184 HP / 216 Atk / 108 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Rock Slide
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 56 Def / 240 SpA / 212 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Fire Punch
+- Ice Punch
+- Hidden Power Grass
+- Taunt
+
+=== [gen3ou] Skarm Double Spin Clops {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 136 Def / 120 SpD
+Impish Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Protect
+- Counter
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 232 HP / 252 Def / 24 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Toxic
+- Soft-Boiled
+- Aromatherapy
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 28 Def / 200 SpD / 28 Spe
+Timid Nature
+IVs: 0 Atk
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 72 Def / 184 SpA
+Modest Nature
+IVs: 0 Atk
+- Ice Beam
+- Thunderbolt
+- Psych Up
+- Rest
+
+Donphan @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 220 Def / 32 SpD / 4 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Rest
+- Rapid Spin
+
+Dusclops @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 196 Def / 60 Spe
+Impish Nature
+- Will-O-Wisp
+- Shadow Ball
+- Imprison
+- Rest
+
+=== [gen3ou] Cloy Mag CB Mence {src: Johnald} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Wish
+
+Cloyster @ Leftovers
+Ability: Shell Armor
+EVs: 72 HP / 8 SpA / 244 SpD / 184 Spe
+Timid Nature
+- Spikes
+- Surf
+- Rapid Spin
+- Explosion
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 124 Def / 40 SpA / 60 SpD / 32 Spe
+Bold Nature
+IVs: 2 Atk / 30 SpA
+- Leech Seed
+- Recover
+- Perish Song
+- Hidden Power Grass
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 216 Def / 44 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Protect
+- Roar
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Protect
+- Rain Dance
+
+=== [gen3ou] Zap Skarm Mag Cele (SPL) {src: Johnald} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunder
+- Thunderbolt
+- Roar
+- Hidden Power Ice
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Wish
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 252 SpA / 64 SpD / 192 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Toxic
+- Protect
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 124 Def / 40 SpA / 60 SpD / 32 Spe
+Bold Nature
+IVs: 2 Atk / 30 SpA
+- Leech Seed
+- Recover
+- Perish Song
+- Hidden Power Grass
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+- Earthquake
+- Ice Beam
+- Protect
+- Roar
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Toxic
+
+=== [gen3ou] SDMaldo LeadCune {src: Johnald} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 228 Def / 28 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 252 Def / 64 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 248 HP / 8 Atk / 252 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Knock Off
+- Rock Blast
+- Hidden Power Bug
+- Swords Dance
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 248 HP / 56 Atk / 144 Def / 60 Spe
+Impish Nature
+- Meteor Mash
+- Earthquake
+- Protect
+- Explosion
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 248 HP / 8 Atk / 52 Def / 200 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Wish
+- Protect
+
+=== [gen3ou] CB Mence Kingler {src: Johnald} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 220 Def / 36 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 220 Def / 36 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Fire Punch
+- Toxic
+
+Kingler @ Leftovers
+Ability: Shell Armor
+EVs: 252 HP / 244 Def / 12 Spe
+Impish Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Knock Off
+- Harden
+- Rest
+- Hidden Power Fighting
+
+=== [gen3ou] Leer Mence {src: Johnald} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Leer
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Thunder Wave
+- Seismic Toss
+- Wish
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 28 Def / 200 SpD / 28 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Recover
+- Rapid Spin
+- Thunder Wave
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Hidden Power Bug
+- Knock Off
+- Swords Dance
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Protect
+- Roar
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Sassy Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Fire
+- Counter
+
+=== [gen3ou] CB Rest Superman {src: Johnald} ===
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Spikes
+- Drill Peck
+- Roar
+- Protect
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 252 Def / 64 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Aromatherapy
+- Soft-Boiled
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 224 HP / 252 SpD / 32 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Roar
+- Rest
+- Sleep Talk
+
+Flygon (M) @ Choice Band
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Rest
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 220 Def / 36 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Fire Punch
+- Toxic
+
+Misdreavus (F) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+IVs: 0 Atk
+- Mean Look
+- Thunderbolt
+- Perish Song
+- Rest
+
+=== [gen3ou] Skarm Cow Mence {src: Johnald} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naughty Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Brick Break
+- Dragon Dance
+- Fire Blast
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 248 SpA / 8 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Vaporeon @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Surf
+- Haze
+
+Miltank (F) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 216 Def / 40 SpD
+Impish Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Milk Drink
+- Heal Bell
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Toxic
+- Drill Peck
+
+=== [gen3ou] Recover Zam Fat {src: Johnald} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 252 SpD / 4 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Rest
+- Toxic
+- Roar
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 200 HP / 252 Def / 56 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Donphan @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 252 Def / 4 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Rest
+- Rapid Spin
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Alakazam @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 24 SpA / 232 Spe
+Modest Nature
+IVs: 0 Atk
+- Knock Off
+- Recover
+- Psychic
+- Fire Punch
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Explosion
+
+=== [gen3ou] Mix Rachi Aero (SPL) {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 224 Atk / 8 Def / 24 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Hidden Power Bug
+- Focus Punch
+- Substitute
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 32 Def / 112 SpA / 112 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 24 Atk / 76 Def / 108 SpA / 48 Spe
+Brave Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Psychic
+- Hidden Power Fighting
+- Body Slam
+- Fire Punch
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 216 SpA / 44 SpD
+Quiet Nature
+- Hydro Pump
+- Earthquake
+- Ice Beam
+- Curse
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 140 SpD / 116 Spe
+Calm Nature
+- Spikes
+- Roar
+- Taunt
+- Drill Peck
+
+=== [gen3ou] Kingler Spikes {src: Johnald} ===
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Rock Slide
+- Earthquake
+- Double-Edge
+- Sunny Day
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Aromatherapy
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 252 SpD / 4 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Rest
+- Roar
+- Toxic
+
+Kingler @ Leftovers
+Ability: Shell Armor
+EVs: 252 HP / 252 Def / 4 Spe
+Impish Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Knock Off
+- Harden
+- Rest
+- Hidden Power Fighting
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 184 Def / 56 SpD / 20 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Roar
+- Protect
+- Toxic
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Hidden Power Ghost
+- Rest
+- Spikes
+- Rapid Spin
+
+=== [gen3ou] PP Drainer Anti Missy {src: Johnald} ===
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 120 HP / 252 Atk / 28 Def / 108 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 216 HP / 252 Def / 40 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Atk / 96 Def / 20 SpA / 16 SpD
+Sassy Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Shadow Ball
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 216 Def / 40 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 216 SpD / 40 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Substitute
+- Baton Pass
+- Rest
+
+Dusclops @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 132 Def / 124 SpD
+Bold Nature
+IVs: 0 Atk
+- Mean Look
+- Curse
+- Will-O-Wisp
+- Rest
+
+=== [gen3ou] SteelLax MagDol CBMence {src: Johnald} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 160 HP / 116 Atk / 80 Def / 128 SpD / 24 Spe
+Adamant Nature
+IVs: 30 SpD
+- Curse
+- Rest
+- Body Slam
+- Hidden Power Steel
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Vaporeon @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Wish
+- Protect
+- Baton Pass
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 176 Atk / 80 Def
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Protect
+- Explosion
+
+Magneton @ Leftovers
+Ability: Magnet Pull
+EVs: 252 SpA / 60 SpD / 196 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Substitute
+- Rain Dance
+
+=== [gen3ou] Cloy Jolt Endpert (SPL) {src: Johnald} ===
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 184 HP / 216 SpA / 108 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Psychic
+- Hidden Power Fire
+- Meteor Mash
+- Explosion
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Baton Pass
+- Roar
+
+Cloyster @ Leftovers
+Ability: Shell Armor
+EVs: 248 HP / 8 SpA / 220 SpD / 32 Spe
+Timid Nature
+- Surf
+- Spikes
+- Explosion
+- Rapid Spin
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 248 HP / 80 Atk / 180 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Endeavor
+- Hydro Pump
+- Toxic
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 180 HP / 188 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Substitute
+- Dragon Dance
+
+=== [gen3ou] Camel Balance {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 84 Def / 32 SpD / 140 Spe
+Timid Nature
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naughty Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Brick Break
+- Fire Blast
+- Rock Slide
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 176 Atk / 80 Def
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Protect
+- Explosion
+
+Camerupt @ Leftovers
+Ability: Magma Armor
+EVs: 252 HP / 100 Def / 152 SpD / 4 Spe
+Sassy Nature
+- Flamethrower
+- Earthquake
+- Toxic
+- Explosion
+
+=== [gen3ou] Reflect Cuno Stall {src: Johnald} ===
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 224 Def / 32 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Fire Punch
+- Toxic
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Aromatherapy
+- Soft-Boiled
+- Thunder Wave
+
+Donphan @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 252 Def / 4 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Rest
+- Rapid Spin
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 28 Def / 200 SpD / 28 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Thunder Wave
+- Recover
+- Rapid Spin
+
+Articuno @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 76 Def / 152 SpD / 28 Spe
+Calm Nature
+IVs: 0 Atk
+- Ice Beam
+- Reflect
+- Haze
+- Rest
+
+Skarmory
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Drill Peck
+- Thief
+- Spikes
+- Roar
+
+=== [gen3ou] V4 Regice Phy Cow {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Drill Peck
+- Protect
+
+Miltank (F) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 84 Def / 172 SpD
+Impish Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Heal Bell
+- Milk Drink
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 SpA / 4 SpD
+Calm Nature
+IVs: 0 Atk
+- Ice Beam
+- Thunderbolt
+- Rest
+- Psych Up
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+=== [gen3ou] Starmie Loom Mixoff {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+- Pursuit
+- Crunch
+- Flamethrower
+- Earthquake
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 Def
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Curse
+- Hidden Power Rock
+- Earthquake
+- Superpower
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 152 Def / 104 SpD
+Relaxed Nature
+- Earthquake
+- Rapid Spin
+- Ice Beam
+- Explosion
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 Def / 252 SpA / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Surf
+- Ice Beam
+- Thunderbolt
+- Recover
+
+Breloom @ Leftovers
+Ability: Effect Spore
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Spore
+- Focus Punch
+- Brick Break
+- Mach Punch
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 4 Atk / 252 SpA / 252 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Flamethrower
+- Substitute
+- Focus Punch
+- Hidden Power Grass
+
+=== [gen3ou] Kingler Umbreon Spikes {src: Johnald} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 212 HP / 252 Def / 44 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Umbreon @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 100 Def / 96 SpA / 60 SpD
+Calm Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Pursuit
+- Toxic
+
+Kingler @ Leftovers
+Ability: Shell Armor
+EVs: 252 HP / 252 Def / 4 Spe
+Impish Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Knock Off
+- Harden
+- Rest
+- Hidden Power Fighting
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Protect
+- Roar
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Sunny Day
+
+=== [gen3ou] Forre Dol Sableye Leer Mence {src: Johnald} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Leer
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Sableye @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Psych Up
+- Recover
+- Knock Off
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Sassy Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Counter
+- Hidden Power Bug
+
+=== [gen3ou] Lapras Loom Mixoff {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+- Pursuit
+- Crunch
+- Flamethrower
+- Earthquake
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 Def
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Curse
+- Hidden Power Rock
+- Earthquake
+- Focus Punch
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 152 Def / 104 SpD
+Relaxed Nature
+- Earthquake
+- Rapid Spin
+- Ice Beam
+- Explosion
+
+Lapras @ Leftovers
+Ability: Water Absorb
+EVs: 252 SpA / 40 SpD / 216 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Heal Bell
+
+Breloom @ Leftovers
+Ability: Effect Spore
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Spore
+- Focus Punch
+- Brick Break
+- Mach Punch
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Overheat
+- Hidden Power Grass
+- Beat Up
+
+=== [gen3ou] ZamCow {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Protect
+
+Miltank (F) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Curse
+- Body Slam
+- Milk Drink
+- Heal Bell
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Ice Beam
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 Spe
+Careful Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Hidden Power Rock
+- Earthquake
+- Curse
+- Rest
+
+Alakazam @ Leftovers
+Ability: Synchronize
+EVs: 252 HP / 16 SpA / 240 Spe
+Modest Nature
+IVs: 0 Atk
+- Psychic
+- Fire Punch
+- Recover
+- Knock Off
+
+=== [gen3ou] Forre Offgon Zard {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 216 SpA / 40 Spe
+Quiet Nature
+- Pursuit
+- Crunch
+- Flamethrower
+- Brick Break
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 192 SpD / 60 Spe
+Careful Nature
+- Seismic Toss
+- Thunder Wave
+- Explosion
+- Counter
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Recover
+- Toxic
+- Refresh
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 252 SpA / 4 SpD / 252 Spe
+Hasty Nature
+IVs: 22 Def / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Beat Up
+- Roar
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Screech
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Earthquake
+
+=== [gen3ou] V5 Phy Cow {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Drill Peck
+- Protect
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Miltank (F) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 84 Def / 172 SpD
+Impish Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Heal Bell
+- Milk Drink
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+=== [gen3ou] Light Screen Zap Lead (SPL) {src: Johnald} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 32 Def / 88 SpA / 136 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+- Light Screen
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Flamethrower
+- Thunderbolt
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 184 Atk / 76 Spe
+Adamant Nature
+- Rock Slide
+- Earthquake
+- Dragon Dance
+- Focus Punch
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naughty Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Rock Slide
+- Fire Blast
+- Brick Break
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 216 Def / 44 SpD
+Relaxed Nature
+- Hydro Pump
+- Ice Beam
+- Protect
+- Earthquake
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Toxic
+- Drill Peck
+
+=== [gen3ou] WishMence Spikeless Balance {src: Johnald} ===
+
+Tyranitar @ Choice Band
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Recover
+- Toxic
+- Refresh
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 232 SpA / 24 Spe
+Quiet Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Psychic
+- Hidden Power Fire
+- Meteor Mash
+- Explosion
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+- Dragon Claw
+- Brick Break
+- Wish
+- Fire Blast
+
+=== [gen3ou] Gligar Spikeless Balance {src: Johnald} ===
+
+Tyranitar @ Choice Band
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Recover
+- Toxic
+- Refresh
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 232 SpA / 24 Spe
+Quiet Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Psychic
+- Hidden Power Fire
+- Meteor Mash
+- Explosion
+
+Gligar @ Leftovers
+Ability: Hyper Cutter
+EVs: 252 HP / 252 Def / 4 Spe
+Impish Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Toxic
+- Protect
+
+=== [gen3ou] Stantler Monolax CB Pert {src: Johnald} ===
+
+Stantler @ Leftovers
+Ability: Intimidate
+EVs: 144 HP / 140 Atk / 4 Def / 220 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Fighting
+- Double-Edge
+- Thunder Wave
+- Hypnosis
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 144 HP / 200 Def / 164 SpD
+Careful Nature
+- Curse
+- Rest
+- Return
+- Sleep Talk
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 112 HP / 252 Atk / 144 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Earthquake
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 Spe
+Quiet Nature
+- Pursuit
+- Crunch
+- Ice Beam
+- Earthquake
+
+Swampert @ Choice Band
+Ability: Torrent
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+- Double-Edge
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Toxic
+- Endure
+
+=== [gen3ou] RoarMence Spdef Donphan {src: Johnald} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Roar
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 200 HP / 252 Def / 56 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Toxic
+- Aromatherapy
+- Soft-Boiled
+
+Donphan @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 252 SpD / 4 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Rest
+- Rapid Spin
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 220 Def / 36 Spe
+Bold Nature
+- Surf
+- Ice Beam
+- Calm Mind
+- Rest
+
+Sableye @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Knock Off
+- Recover
+- Seismic Toss
+- Psych Up
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Spikes
+- Hidden Power Ghost
+- Explosion
+- Rapid Spin
+
+=== [gen3ou] Sleeper Agents {src: Johnald} ===
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Curse
+- Rest
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 252 Def / 64 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Thunder Wave
+- Seismic Toss
+- Aromatherapy
+
+Jumpluff @ Leftovers
+Ability: Chlorophyll
+EVs: 188 HP / 20 Def / 104 SpD / 196 Spe
+Jolly Nature
+IVs: 0 Atk
+- Encore
+- Leech Seed
+- Substitute
+- Sleep Powder
+
+Misdreavus @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 4 SpA / 252 SpD
+Calm Nature
+IVs: 0 Atk
+- Mean Look
+- Thunderbolt
+- Rest
+- Perish Song
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Rest
+- Roar
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Hidden Power Ghost
+- Rest
+- Spikes
+- Rapid Spin
+
+=== [gen3ou] Jump In The Line by Harry Belafonte MUST BE PLAYED WHILE USING THIS TEAM {src: Johnald} ===
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 224 Atk / 32 SpA / 252 Spe
+Naughty Nature
+IVs: 30 HP / 30 SpA
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Grass
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 60 Def / 136 SpD / 60 Spe
+Impish Nature
+- Seismic Toss
+- Thunder Wave
+- Explosion
+- Counter
+
+Gyarados @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpD
+- Dragon Dance
+- Hidden Power Ghost
+- Earthquake
+- Thunder Wave
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 HP / 216 Atk / 252 SpD / 36 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Brick Break
+- Refresh
+
+Pupitar @ Soft Sand
+Ability: Shed Skin
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Dragonite @ Leftovers
+Ability: Inner Focus
+EVs: 252 HP / 116 Atk / 60 Def / 48 SpD / 32 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Brick Break
+- Thunder Wave
+
+=== [gen3ou] Swellow Jolt {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 216 SpA / 40 Spe
+Quiet Nature
+- Crunch
+- Thunder
+- Substitute
+- Focus Punch
+
+Swellow @ Leftovers
+Ability: Guts
+EVs: 252 Atk / 4 SpA / 252 Spe
+Jolly Nature
+IVs: 30 SpD
+- Substitute
+- Endeavor
+- Double-Edge
+- Hidden Power Steel
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 30 HP / 30 SpA
+- Fire Punch
+- Ice Punch
+- Hidden Power Grass
+- Explosion
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+- Roar
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+- Surf
+- Toxic
+- Protect
+- Refresh
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Toxic
+- Drill Peck
+
+=== [gen3ou] Asta Maldo Edit (SPL) {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 184 Atk / 112 Def / 28 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Counter
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 252 Def / 64 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Soft-Boiled
+- Aromatherapy
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 148 Atk / 92 Def / 16 SpD
+Sassy Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Ice Beam
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+IVs: 0 Atk
+- Seismic Toss
+- Knock Off
+- Harden
+- Rest
+
+Quagsire @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 216 Def / 40 SpD
+Relaxed Nature
+- Rest
+- Curse
+- Earthquake
+- Ice Beam
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 236 SpD / 20 Spe
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Rest
+- Hidden Power Grass
+- Roar
+
+=== [gen3ou] Bearable {src: Johnald} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Pursuit
+- Crunch
+- Flamethrower
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 76 Def / 180 SpD
+Sassy Nature
+- Wish
+- Protect
+- Fire Punch
+- Body Slam
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 88 Atk / 132 Def / 36 SpD
+Relaxed Nature
+- Rapid Spin
+- Earthquake
+- Ice Beam
+- Explosion
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+- Surf
+- Recover
+- Toxic
+- Refresh
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 4 Atk / 252 SpA / 252 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Substitute
+- Focus Punch
+
+Ursaring @ Leftovers
+Ability: Guts
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+- Swords Dance
+- Return
+- Earthquake
+- Focus Punch
+
+=== [gen3ou] Spec Off Spin Maldo {src: Johnald} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 216 HP / 96 SpA / 196 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Substitute
+- Baton Pass
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 76 SpA / 180 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain
+- Hidden Power Fire
+- Baton Pass
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Psychic
+- Fire Punch
+- Hidden Power Grass
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 196 HP / 60 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Hidden Power Bug
+- Swords Dance
+- Rapid Spin
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 176 SpA / 80 Spe
+Quiet Nature
+- Hydro Pump
+- Ice Beam
+- Substitute
+- Focus Punch
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 140 Atk / 140 SpD / 228 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Beat Up
+- Aerial Ace
+- Hidden Power Bug
+
+=== [gen3ou] Evil Zap CM Bliss {src: Johnald} ===
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 120 HP / 248 Atk / 24 Def / 116 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Atk / 96 Def / 20 SpA / 16 SpD
+Sassy Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Miltank (F) @ Leftovers
+Ability: Thick Fat
+EVs: 252 HP / 136 Def / 100 SpD / 20 Spe
+Impish Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Milk Drink
+- Heal Bell
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 216 SpD / 40 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Rest
+- Substitute
+- Baton Pass
+
+=== [gen3ou] CB Gyara Cloy Mag {src: Johnald} ===
+
+Gyarados @ Choice Band
+Ability: Intimidate
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Double-Edge
+- Rest
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Aromatherapy
+
+Cloyster @ Leftovers
+Ability: Shell Armor
+EVs: 72 HP / 8 SpA / 244 SpD / 184 Spe
+Timid Nature
+- Spikes
+- Surf
+- Rapid Spin
+- Explosion
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 124 Def / 40 SpA / 60 SpD / 32 Spe
+Bold Nature
+IVs: 2 Atk / 30 SpA
+- Leech Seed
+- Recover
+- Perish Song
+- Hidden Power Grass
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 216 Def / 44 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Rest
+- Curse
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Protect
+- Rain Dance
+
+=== [gen3ou] Chansey {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Protect
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 20 SpD / 236 Spe
+Timid Nature
+IVs: 0 Atk
+- Flamethrower
+- Sunny Day
+- Will-O-Wisp
+- Rest
+
+Chansey (F) @ Lucky Punch
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Ice Beam
+- Thunderbolt
+- Soft-Boiled
+
+=== [gen3ou] WOMBO COMBO {src: Johnald} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 216 SpD / 40 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Substitute
+- Baton Pass
+- Rest
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 252 Def / 64 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Atk / 96 Def / 20 SpA / 16 SpD
+Sassy Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+Trapinch @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+- Quick Attack
+
+=== [gen3ou] Nightmare Fuel {src: Johnald} ===
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Spikes
+- Rapid Spin
+- Hidden Power Ghost
+- Counter
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 28 HP / 252 Def / 228 Spe
+Timid Nature
+IVs: 0 Atk
+- Seismic Toss
+- Toxic
+- Soft-Boiled
+- Wish
+
+Starmie @ Leftovers
+Ability: Natural Cure
+Level: 97
+EVs: 252 HP / 4 Def / 252 SpD
+Sassy Nature
+IVs: 0 Atk / 0 Spe
+- Surf
+- Nightmare
+- Rapid Spin
+- Recover
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 88 HP / 216 Atk / 204 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Brick Break
+- Refresh
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Protect
+- Roar
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 252 HP / 16 Atk / 240 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Knock Off
+- Hidden Power Bug
+- Rock Slide
+- Swords Dance
+
+=== [gen3ou] Rat {src: Johnald} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Toxic
+- Protect
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 30 Spe
+- Thunderbolt
+- Hidden Power Ice
+- Baton Pass
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 224 Atk / 36 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Focus Punch
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Fire Punch
+- Ice Punch
+- Hidden Power Grass
+- Explosion
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 216 Atk / 16 Def / 108 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+Rattata
+Ability: Guts
+Level: 99
+EVs: 4 SpA / 252 SpD / 252 Spe
+Timid Nature
+IVs: 0 HP / 0 Atk
+- Substitute
+- Endeavor
+- Thunder Wave
+- Thief
+
+=== [gen3ou] Holy Trinity {src: Johnald} ===
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 252 SpD / 4 Spe
+Calm Nature
+- Surf
+- Roar
+- Toxic
+- Counter
+
+Quagsire @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 176 Def / 80 SpD
+Relaxed Nature
+- Rest
+- Curse
+- Earthquake
+- Ice Beam
+
+Whiscash @ Leftovers
+Ability: Oblivious
+EVs: 252 HP / 252 Def / 4 SpD
+Relaxed Nature
+- Tickle
+- Earthquake
+- Rest
+- Spark
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Toxic
+
+Houndoom @ Leftovers
+Ability: Early Bird
+EVs: 56 HP / 252 SpA / 12 SpD / 188 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Pursuit
+- Fire Blast
+- Hidden Power Ice
+- Will-O-Wisp
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Counter
+
+=== [gen3ou] [2022] Zap Mie TSS by @M Dragon {src: MDragon} ===
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Counter
+- Hidden Power Bug
+- Explosion
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 156 Def / 44 SpD / 60 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Roar
+- Protect
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 40 Def / 8 SpA / 32 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunder Wave
+- Surf
+- Rapid Spin
+- Recover
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 168 SpA / 88 Spe
+Modest Nature
+- Crunch
+- Fire Blast
+- Counter
+- Focus Punch
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Seismic Toss
+- Ice Beam
+- Wish
+- Soft-Boiled
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 100 HP / 140 Atk / 80 SpA / 188 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Drill Peck
+- Agility
+
+=== [gen3ou] [2022] SkarmMag CBMence by @M Dragon {src: MDragon} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 236 Def / 32 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 44 Atk / 20 Def / 192 SpD
+Impish Nature
+- Spikes
+- Protect
+- Toxic
+- Drill Peck
+
+Salamence (M) @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 188 Atk / 68 Spe
+Jolly Nature
+- Earthquake
+- Rapid Spin
+- Psychic
+- Explosion
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 48 HP / 252 Def / 204 SpA / 4 SpD
+Bold Nature
+- Wish
+- Soft-Boiled
+- Seismic Toss
+- Ice Beam
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 76 HP / 252 SpA / 180 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Protect
+- Rain Dance
+
+=== [gen3ou] [2022] Gon PursTTar Lax by @M Dragon {src: MDragon} ===
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 248 HP / 212 Def / 48 Spe
+Bold Nature
+IVs: 0 Atk
+- Hypnosis
+- Surf
+- Ice Beam
+- Recover
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Toxic
+- Thunder Wave
+
+Tyranitar @ Black Glasses
+Ability: Sand Stream
+EVs: 248 HP / 8 Def / 252 SpA
+Modest Nature
+IVs: 0 Atk
+- Crunch
+- Pursuit
+- Ice Beam
+- Flamethrower
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 96 Def / 64 SpA / 96 SpD
+Calm Nature
+IVs: 2 Atk / 30 SpA / 27 Spe
+- Hidden Power Grass
+- Baton Pass
+- Leech Seed
+- Recover
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 208 HP / 16 Atk / 180 Def / 96 SpD / 8 Spe
+Careful Nature
+- Curse
+- Return
+- Earthquake
+- Rest
+
+Flygon @ Choice Band
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+- Toxic
+
+=== [gen3ou] [2022] Zap Aero Dug by @M Dragon {src: MDragon} ===
+
+Tyranitar (M) @ Lum Berry
+Ability: Sand Stream
+EVs: 224 HP / 72 SpA / 212 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA
+- Focus Punch
+- Hidden Power Grass
+- Fire Blast
+- Rock Slide
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 24 SpA / 168 SpD / 64 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Toxic
+- Baton Pass
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 84 SpA / 176 Spe
+Timid Nature
+- Thunderbolt
+- Ice Punch
+- Will-O-Wisp
+- Taunt
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 228 Def / 20 SpD / 8 Spe
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Toxic
+- Protect
+
+Dugtrio (M) @ Choice Band
+Ability: Arena Trap
+EVs: 228 Atk / 56 SpD / 224 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Aerial Ace
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+
+Aerodactyl (M) @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+
+=== [gen3ou] [2022] Zap CBMeta Aero by @M Dragon {src: MDragon} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 20 Def / 236 SpD
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Toxic
+- Rest
+
+Tyranitar @ Choice Band
+Ability: Sand Stream
+EVs: 168 HP / 212 Atk / 128 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Focus Punch
+- Hidden Power Bug
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 232 HP / 216 Atk / 60 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Explosion
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 8 HP / 248 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Aerial Ace
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 212 Def / 28 SpD / 16 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Refresh
+- Protect
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Double-Edge
+- Hidden Power Flying
+
+=== [gen3ou] [2022] StarmGGar CBMeta by @M Dragon {src: MDragon} ===
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 184 HP / 156 SpA / 168 Spe
+Quiet Nature
+IVs: 30 Def / 30 SpA
+- Rock Slide
+- Fire Blast
+- Focus Punch
+- Hidden Power Grass
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 228 Def / 28 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Toxic
+- Protect
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Wish
+- Thunder Wave
+- Soft-Boiled
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Thunderbolt
+- Ice Beam
+- Rapid Spin
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 68 HP / 252 SpA / 188 Spe
+Hasty Nature
+- Thunderbolt
+- Ice Punch
+- Explosion
+- Will-O-Wisp
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 232 HP / 216 Atk / 60 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Explosion
+
+=== [gen3ou] [2022] Cune Lax Zap MagDol by @M Dragon {src: MDragon} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 24 Def / 228 SpD / 4 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Roar
+- Toxic
+- Rest
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 160 Def / 96 SpA
+Bold Nature
+IVs: 2 Atk / 30 SpA
+- Hidden Power Grass
+- Heal Bell
+- Leech Seed
+- Recover
+
+Magneton @ Leftovers
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Rain Dance
+- Protect
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 252 Atk / 4 Spe
+Naughty Nature
+- Psychic
+- Earthquake
+- Explosion
+- Rapid Spin
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 160 HP / 76 Atk / 96 Def / 176 SpD
+Brave Nature
+- Curse
+- Return
+- Shadow Ball
+- Self-Destruct
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Rest
+- Roar
+- Surf
+
+=== [gen3ou] [2022] P2 Kou by @M Dragon {src: MDragon, miscAuthors} ===
+
+Raikou @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 212 Def / 12 SpA / 32 Spe
+Bold Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Thunderbolt
+- Hidden Power Grass
+- Rest
+
+Porygon2 @ Leftovers
+Ability: Trace
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Ice Beam
+- Recover
+- Thunderbolt
+- Rain Dance
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 96 Def / 44 SpA / 116 SpD
+Bold Nature
+IVs: 30 HP / 30 SpA
+- Heal Bell
+- Hidden Power Grass
+- Leech Seed
+- Recover
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 192 Def / 64 Spe
+Bold Nature
+- Calm Mind
+- Rest
+- Roar
+- Surf
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Toxic
+- Fire Punch
+- Wish
+- Protect
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 120 Atk / 136 Def
+Relaxed Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Refresh
+
+=== [gen3ou] [2022] CMBliss TauntToxic Tar by @M Dragon {src: MDragon} ===
+
+Tyranitar (M) @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 92 Atk / 168 Spe
+Adamant Nature
+- Toxic
+- Earthquake
+- Rock Slide
+- Taunt
+
+Milotic (F) @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Recover
+- Refresh
+
+Dugtrio (M) @ Choice Band
+Ability: Arena Trap
+EVs: 8 HP / 248 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Aerial Ace
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 236 SpD / 24 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Protect
+- Toxic
+- Roar
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Ice Beam
+- Thunderbolt
+- Soft-Boiled
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Refresh
+
+=== [gen3ou] [2022] Regice GGar by @M Dragon {src: MDragon} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 120 HP / 244 SpA / 144 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Thunder Wave
+- Hidden Power Grass
+- Baton Pass
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 236 HP / 252 Atk / 20 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Explosion
+
+Tyranitar (M) @ Leftovers
+Ability: Sand Stream
+EVs: 152 HP / 252 Atk / 104 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Focus Punch
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Dugtrio (M) @ Choice Band
+Ability: Arena Trap
+EVs: 164 HP / 216 Atk / 128 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Aerial Ace
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 232 HP / 252 SpA / 24 Spe
+Modest Nature
+- Ice Beam
+- Thunderbolt
+- Explosion
+- Thunder Wave
+
+Gengar (M) @ Leftovers
+Ability: Levitate
+EVs: 252 Atk / 72 SpA / 184 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Explosion
+- Fire Punch
+- Focus Punch
+- Hidden Power Grass
+
+=== [gen3ou] [2022] Weather Change Spikes Cune by @M Dragon {src: MDragon} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 28 Def / 212 SpD / 28 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Rain Dance
+- Toxic
+- Rest
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Aerial Ace
+- Hidden Power Bug
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 236 SpD / 20 Spe
+Careful Nature
+- Spikes
+- Drill Peck
+- Protect
+- Roar
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 252 Def / 8 Spe
+Bold Nature
+- Calm Mind
+- Rest
+- Roar
+- Surf
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 12 HP / 252 Def / 244 SpA
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Ice Beam
+- Aromatherapy
+- Soft-Boiled
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 144 Atk / 112 Def
+Careful Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+=== [gen3ou] [2022] MixMence Molt by @M Dragon {src: MDragon} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 148 SpA / 108 Spe
+Brave Nature
+- Pursuit
+- Crunch
+- Fire Blast
+- Brick Break
+
+Swampert (M) @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 228 Def / 32 SpD / 8 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Roar
+- Toxic
+- Protect
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Wish
+- Soft-Boiled
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Roar
+- Overheat
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Spikes
+- Protect
+- Toxic
+- Drill Peck
+
+Salamence (M) @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Dragon Claw
+- Brick Break
+
+=== [gen3ou] [2022] CMSeedBi Spikes by @M Dragon {src: MDragon} ===
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 200 Def / 60 SpD
+Relaxed Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Roar
+- Protect
+
+Dugtrio (F) @ Choice Band
+Ability: Arena Trap
+EVs: 8 HP / 248 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Aerial Ace
+- Rock Slide
+- Hidden Power Bug
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Protect
+- Spikes
+- Toxic
+- Drill Peck
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 16 Def / 24 SpD / 216 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Psychic
+- Rapid Spin
+- Recover
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 244 HP / 252 Def / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Flamethrower
+- Toxic
+- Soft-Boiled
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 240 HP / 92 Def / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Calm Mind
+- Psychic
+- Leech Seed
+- Recover
+
+=== [gen3ou] [2022] Dancing Like Dragons by @M Dragon {src: MDragon} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 44 HP / 96 Atk / 228 SpD / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 248 HP / 192 Def / 60 SpD / 8 Spe
+Impish Nature
+- Toxic
+- Meteor Mash
+- Explosion
+- Protect
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Drill Peck
+- Roar
+- Spikes
+- Protect
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Protect
+- Toxic
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 148 SpA / 108 Spe
+Brave Nature
+IVs: 30 Def / 30 SpA
+- Pursuit
+- Crunch
+- Hidden Power Grass
+- Brick Break
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 Def / 252 SpA
+Bold Nature
+IVs: 0 Atk
+- Thunder Wave
+- Seismic Toss
+- Ice Beam
+- Soft-Boiled
+
+=== [gen3ou] [2022] Forry MoltGar Bliss by @M Dragon {src: MDragon} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 84 Def / 144 SpA / 32 Spe
+Brave Nature
+- Crunch
+- Pursuit
+- Brick Break
+- Counter
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Spikes
+- Hidden Power Ghost
+- Explosion
+- Rapid Spin
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Soft-Boiled
+- Wish
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 220 Def / 40 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Focus Punch
+- Protect
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 84 SpD / 176 Spe
+Hasty Nature
+- Thunderbolt
+- Giga Drain
+- Will-O-Wisp
+- Explosion
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Roar
+- Overheat
+
+=== [gen3ou] [2022] CBGon Lead by @M Dragon {src: MDragon} ===
+
+Flygon @ Choice Band
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Gust
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Drill Peck
+- Spikes
+- Roar
+- Protect
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 12 Atk / 220 SpA / 28 Spe
+Quiet Nature
+- Crunch
+- Pursuit
+- Rock Slide
+- Earthquake
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 248 HP / 212 Def / 48 Spe
+Bold Nature
+- Surf
+- Toxic
+- Refresh
+- Recover
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 192 HP / 188 SpA / 128 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Metal Sound
+- Thunder Wave
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 96 Def / 128 SpD / 32 Spe
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Hidden Power Grass
+- Baton Pass
+- Leech Seed
+- Recover
+
+=== [gen3ou] EndPert {src: McMeghan} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 228 SpD / 32 Spe
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Hidden Power Grass
+- Thunderbolt
+- Baton Pass
+- Thunder Wave
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 188 Atk / 16 Def / 52 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Surf
+- Ice Beam
+- Endeavor
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 92 HP / 176 Atk / 240 Spe
+Adamant Nature
+- Explosion
+- Earthquake
+- Rapid Spin
+- Psychic
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 236 Atk / 12 Def / 92 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Agility
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 52 HP / 252 Atk / 68 Def / 136 SpD
+Adamant Nature
+- Curse
+- Earthquake
+- Shadow Ball
+- Self-Destruct
+
+=== [gen3ou] Ludicolo {src: McMeghan} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 176 SpA / 84 Spe
+Modest Nature
+IVs: 0 Atk
+- Pursuit
+- Flamethrower
+- Crunch
+- Counter
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 240 HP / 244 SpD / 24 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Protect
+- Toxic
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 236 Atk / 12 Def / 92 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Agility
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 236 HP / 176 Atk / 96 Spe
+Adamant Nature
+- Earthquake
+- Explosion
+- Rock Slide
+- Rapid Spin
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Thunder Wave
+
+Ludicolo @ Leftovers
+Ability: Swift Swim
+EVs: 164 HP / 252 SpA / 92 Spe
+Modest Nature
+IVs: 0 Atk
+- Rain Dance
+- Surf
+- Ice Beam
+- Leech Seed
+
+=== [gen3ou] Chapignon {src: McMeghan} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 232 HP / 108 Def / 92 SpD / 76 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Agility
+- Baton Pass
+- Hidden Power Grass
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 224 Def / 32 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Rest
+- Sleep Talk
+- Surf
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 168 HP / 216 Atk / 12 Def / 112 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Sleep Talk
+- Explosion
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 52 HP / 252 Atk / 68 Def / 136 SpD
+Adamant Nature
+- Curse
+- Earthquake
+- Shadow Ball
+- Self-Destruct
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 232 SpA / 28 Spe
+Modest Nature
+- Pursuit
+- Crunch
+- Flamethrower
+- Focus Punch
+
+Breloom @ Leftovers
+Ability: Effect Spore
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 1 HP
+- Substitute
+- Leech Seed
+- Focus Punch
+- Spore
+
+=== [gen3ou] Heracross {src: McMeghan} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 188 Atk / 16 Def / 52 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 8 Def / 40 SpA / 32 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Thunder Wave
+- Recover
+- Rapid Spin
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 168 HP / 252 SpA / 88 Spe
+Modest Nature
+- Surf
+- Ice Beam
+- Earthquake
+- Curse
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 228 SpD / 32 Spe
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Hidden Power Grass
+- Thunderbolt
+- Baton Pass
+- Thunder Wave
+
+Heracross @ Leftovers
+Ability: Guts
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Megahorn
+- Focus Punch
+- Rock Slide
+- Substitute
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 176 Def / 80 SpD
+Relaxed Nature
+- Wish
+- Protect
+- Body Slam
+- Fire Punch
+
+=== [gen3ou] Voltali {src: McMeghan} ===
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 236 Atk / 8 Def / 12 SpA / 252 Spe
+Lonely Nature
+IVs: 30 Def / 30 SpA
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Grass
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Roar
+- Baton Pass
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 120 HP / 252 SpD / 136 Spe
+Careful Nature
+- Roar
+- Drill Peck
+- Spikes
+- Taunt
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 136 Def / 48 SpA / 44 SpD / 32 Spe
+Bold Nature
+- Surf
+- Roar
+- Focus Punch
+- Protect
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Taunt
+- Will-O-Wisp
+- Ice Punch
+- Destiny Bond
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 8 HP / 168 Atk / 192 SpD / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+
+=== [gen3ou] Kingdra {src: McMeghan} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 208 SpA / 120 SpD / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Thunder Wave
+- Hidden Power Grass
+- Baton Pass
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 244 Atk / 156 SpD / 108 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Beat Up
+- Hidden Power Bug
+- Aerial Ace
+
+Kingdra @ Leftovers
+Ability: Swift Swim
+EVs: 184 HP / 252 SpA / 72 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Surf
+- Ice Beam
+- Rain Dance
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 248 HP / 176 Atk / 68 Def / 16 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Explosion
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 216 Atk / 16 Def / 28 SpD
+Relaxed Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 60 SpD / 200 Spe
+Timid Nature
+- Ice Punch
+- Explosion
+- Thunderbolt
+- Will-O-Wisp
+
+=== [gen3ou] Celebi {src: McMeghan} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 188 Atk / 16 Def / 52 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Ice Beam
+- Thunderbolt
+- Rapid Spin
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 240 HP / 240 SpD / 28 Spe
+Calm Nature
+- Taunt
+- Toxic
+- Drill Peck
+- Spikes
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 136 Def / 48 SpA / 44 SpD / 32 Spe
+Bold Nature
+- Surf
+- Ice Beam
+- Focus Punch
+- Protect
+
+Aerodactyl @ Liechi Berry
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Substitute
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 76 HP / 252 SpA / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Leech Seed
+- Hidden Power Fire
+- Psychic
+- Giga Drain
+
+=== [gen3ou] ToxDug {src: McMeghan} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 16 Def / 136 SpA / 104 Spe
+Modest Nature
+- Substitute
+- Focus Punch
+- Flamethrower
+- Toxic
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 44 Def / 112 SpD / 104 Spe
+Timid Nature
+- Will-O-Wisp
+- Explosion
+- Giga Drain
+- Ice Punch
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 Def / 252 SpA
+Modest Nature
+- Mimic
+- Seismic Toss
+- Soft-Boiled
+- Ice Beam
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 176 Def / 40 SpA / 40 SpD
+Bold Nature
+IVs: 0 Atk
+- Refresh
+- Surf
+- Toxic
+- Protect
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 24 SpD / 232 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Screech
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 16 Atk / 224 Def / 16 SpD
+Careful Nature
+- Rapid Spin
+- Explosion
+- Shadow Ball
+- Refresh
+
+=== [gen3ou] Feuforêve {src: McMeghan} ===
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Spikes
+- Drill Peck
+- Roar
+- Protect
+
+Flygon (M) @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 220 Def / 40 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Toxic
+- Protect
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 SpD
+Modest Nature
+IVs: 0 Atk
+- Seismic Toss
+- Ice Beam
+- Aromatherapy
+- Soft-Boiled
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 224 HP / 252 SpD / 32 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Roar
+- Rest
+- Sleep Talk
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 100 HP / 136 SpA / 56 SpD / 216 Spe
+Modest Nature
+IVs: 0 Atk
+- Flamethrower
+- Protect
+- Toxic
+- Rest
+
+Misdreavus (F) @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+IVs: 0 Atk
+- Toxic
+- Thunderbolt
+- Perish Song
+- Rest
+
+=== [gen3ou] Starmie TSS by UD edited by vapicuno {src: Samples} ===
+
+Skarmory (F) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 8 Def / 248 SpD
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Protect
+- Roar
+- Toxic
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Toxic
+- Fire Blast
+
+Tyranitar (F) @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 196 Atk / 12 Def / 52 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Focus Punch
+- Rock Slide
+- Hidden Power Bug
+- Earthquake
+
+Swampert (F) @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 136 Def / 40 SpA / 48 SpD / 44 Spe
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Hydro Pump
+- Protect
+
+Gengar (F) @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+- Will-O-Wisp
+- Thunderbolt
+- Ice Punch
+- Explosion
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Rapid Spin
+
+=== [gen3ou] Forretress Gengar Dug – by M Dragon {src: Samples} ===
+
+Tyranitar (M) @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 40 Def / 200 SpA / 84 Spe
+Modest Nature
+IVs: 0 Atk
+- Crunch
+- Flamethrower
+- Pursuit
+- Roar
+
+Forretress (M) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 12 Def / 244 SpD
+Sassy Nature
+- Earthquake
+- Explosion
+- Rapid Spin
+- Spikes
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 8 HP / 252 Atk / 20 SpD / 228 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Aerial Ace
+- Hidden Power Bug
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 52 Def / 112 SpD / 96 Spe
+Timid Nature
+- Thunderbolt
+- Ice Punch
+- Will-O-Wisp
+- Explosion
+
+Swampert (M) @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 128 Def / 84 SpA / 48 Spe
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Protect
+- Refresh
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 232 HP / 252 Def / 24 Spe
+Bold Nature
+IVs: 0 Atk / 30 SpA
+- Seismic Toss
+- Thunder Wave
+- Wish
+- Soft-Boiled
+
+=== [gen3ou] Gengar jirachi superman {src: Samples} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 244 SpA / 12 Spe
+Modest Nature
+IVs: 30 HP / 30 SpA
+- Pursuit
+- Crunch
+- Fire Blast
+- Hidden Power Grass
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Spikes
+- Drill Peck
+- Roar
+- Protect
+
+Flygon (M) @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 216 Def / 12 SpD / 32 Spe
+Impish Nature
+- Earthquake
+- Rock Slide
+- Toxic
+- Protect
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 224 HP / 252 SpD / 32 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Roar
+- Rest
+- Toxic
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Destiny Bond
+- Taunt
+- Will-O-Wisp
+- Thunderbolt
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 76 Def / 148 SpD / 32 Spe
+Calm Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Toxic
+- Fire Punch
+
+=== [gen3ou] Molt superman by Golden Sun {src: Samples} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 SpD
+Modest Nature
+- Crunch
+- Earthquake
+- Ice Beam
+- Pursuit
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Toxic
+- Protect
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Will-O-Wisp
+- Flamethrower
+- Hidden Power Grass
+- Protect
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 248 HP / 92 Def / 132 SpD / 36 Spe
+Calm Nature
+IVs: 0 Atk
+- Toxic
+- Fire Punch
+- Wish
+- Protect
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Hasty Nature
+IVs: 0 Atk
+- Destiny Bond
+- Taunt
+- Will-O-Wisp
+- Thunderbolt
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 224 Def / 32 Spe
+Impish Nature
+- Earthquake
+- Toxic
+- Protect
+- Rock Slide
+
+=== [gen3ou] Monoblissey skarmmag by ABR {src: Samples} ===
+
+Skarmory (M) @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Spikes
+- Drill Peck
+- Roar
+- Protect
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 48 HP / 252 SpA / 208 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Substitute
+- Thunderbolt
+- Hidden Power Fire
+- Toxic
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 208 HP / 252 Def / 48 Spe
+Bold Nature
+- Thunder Wave
+- Seismic Toss
+- Aromatherapy
+- Soft-Boiled
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 168 Def / 88 SpD
+Relaxed Nature
+- Curse
+- Rest
+- Earthquake
+- Ice Beam
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 192 Def / 64 SpD
+Bold Nature
+IVs: 30 Def / 30 SpA
+- Leech Seed
+- Hidden Power Grass
+- Perish Song
+- Recover
+
+Aerodactyl (M) @ Choice Band
+Ability: Rock Head
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+=== [gen3ou] Mixmence claydol spikes {src: Samples} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 116 Atk / 20 Def / 188 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 228 SpA / 28 Spe
+Modest Nature
+IVs: 0 Atk
+- Thunderbolt
+- Calm Mind
+- Ice Beam
+- Soft-Boiled
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 56 Atk / 140 Def / 60 Spe
+Adamant Nature
+- Explosion
+- Protect
+- Meteor Mash
+- Earthquake
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Mild Nature
+IVs: 30 HP / 30 SpA
+- Dragon Claw
+- Brick Break
+- Hidden Power Grass
+- Flamethrower
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 196 Atk / 60 Spe
+Adamant Nature
+- Earthquake
+- Psychic
+- Explosion
+- Rapid Spin
+
+=== [gen3ou] Forretress restzap mence inspired by BIHI {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 216 SpD / 40 Spe
+Calm Nature
+- Thunderbolt
+- Rest
+- Toxic
+- Roar
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Explosion
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 200 HP / 252 Def / 56 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Seismic Toss
+- Thunder Wave
+- Aromatherapy
+
+Swampert (F) @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 148 Def / 40 SpA / 44 SpD / 36 Spe
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Hydro Pump
+- Protect
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 236 HP / 228 SpA / 44 Spe
+Quiet Nature
+- Pursuit
+- Crunch
+- Fire Blast
+- Brick Break
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+- Dragon Claw
+- Brick Break
+- Wish
+- Fire Blast
+
+=== [gen3ou] El clásico (concept by Hclat) {src: Samples} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 80 Atk / 176 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Bug
+- Earthquake
+- Rock Slide
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 244 SpD / 16 Spe
+Careful Nature
+- Spikes
+- Drill Peck
+- Protect
+- Roar
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 168 Def / 88 SpD
+Bold Nature
+IVs: 0 Atk
+- Protect
+- Surf
+- Toxic
+- Refresh
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 80 HP / 16 SpA / 236 SpD / 176 Spe
+Modest Nature
+IVs: 0 Atk
+- Taunt
+- Will-O-Wisp
+- Giga Drain
+- Thunderbolt
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 60 SpA / 196 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Protect
+- Hidden Power Ice
+- Toxic
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 224 Atk / 32 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Double-Edge
+- Hidden Power Bug
+
+=== [gen3ou] JoltStar Spike Stack by Kerts {src: Samples} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Toxic
+- Protect
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Thunder Wave
+- Hidden Power Grass
+- Baton Pass
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 Atk / 4 Def
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+- Rock Slide
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 40 HP / 252 SpA / 216 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Ice Punch
+- Fire Punch
+- Hidden Power Grass
+- Explosion
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 68 HP / 252 Atk / 188 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Explosion
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Thunderbolt
+- Ice Beam
+- Psychic
+
+=== [gen3ou] Aerobi zapdos by Fruhdazi {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 216 HP / 92 SpA / 200 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunder Wave
+- Toxic
+- Thunderbolt
+- Hidden Power Ice
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 112 Atk / 32 Def / 180 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 184 SpD / 72 Spe
+Careful Nature
+- Spikes
+- Roar
+- Taunt
+- Drill Peck
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 88 Def / 164 SpA / 16 Spe
+Quiet Nature
+- Hydro Pump
+- Earthquake
+- Ice Beam
+- Curse
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 8 Def / 128 SpA / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Leech Seed
+- Psychic
+- Giga Drain
+- Hidden Power Fire
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+=== [gen3ou] refresh mixmence + offmie + agimeta {src: Samples} ===
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Toxic
+- Roar
+- Drill Peck
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 8 Def / 224 SpA / 84 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Leech Seed
+- Psychic
+- Giga Drain
+- Hidden Power Fire
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Rapid Spin
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 24 HP / 24 Atk / 252 SpA / 208 Spe
+Mild Nature
+- Refresh
+- Dragon Claw
+- Fire Blast
+- Brick Break
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 196 Atk / 16 Def / 128 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Rock Slide
+
+=== [gen3ou] Regice Spikes Offense by Jirachee {src: Samples} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Drill Peck
+- Spikes
+- Protect
+- Roar
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 240 HP / 16 Atk / 252 SpA
+Quiet Nature
+- Ice Beam
+- Thunderbolt
+- Thunder Wave
+- Explosion
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 68 HP / 252 SpA / 188 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Ice Punch
+- Hidden Power Grass
+- Fire Punch
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 SpA / 16 Spe
+Modest Nature
+IVs: 0 Atk
+- Surf
+- Calm Mind
+- Rest
+- Sleep Talk
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 24 HP / 252 Atk / 232 Spe
+Adamant Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 252 Atk / 88 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Agility
+
+=== [gen3ou] Charizard flygon spikes by Fruhdazi {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 216 HP / 112 SpA / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Thunder Wave
+- Toxic
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 180 SpD / 76 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Taunt
+- Toxic
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 112 Atk / 32 Def / 180 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 216 Def / 8 SpA / 36 Spe
+Lax Nature
+- Toxic
+- Earthquake
+- Rock Slide
+- Fire Blast
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 236 HP / 52 Def / 180 SpA / 40 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Psychic
+- Fire Punch
+- Hidden Power Grass
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Dragon Claw
+- Beat Up
+- Flamethrower
+- Hidden Power Grass
+
+=== [gen3ou] MiloDol TSS by Zokuru {src: Samples} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 196 Atk / 120 Def / 8 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Roar
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 248 HP / 212 Def / 48 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Recover
+- Refresh
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Bold Nature
+- Seismic Toss
+- Ice Beam
+- Thunder Wave
+- Soft-Boiled
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 236 SpD / 24 Spe
+Careful Nature
+- Drill Peck
+- Toxic
+- Spikes
+- Roar
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 224 HP / 228 Atk / 36 SpA / 20 Spe
+Adamant Nature
+- Earthquake
+- Psychic
+- Refresh
+- Rapid Spin
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Aerial Ace
+- Hidden Power Bug
+- Screech
+
+=== [gen3ou] ada dug v5 zap {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 200 HP / 252 SpD / 56 Spe
+Calm Nature
+IVs: 0 Atk
+- Rest
+- Roar
+- Thunderbolt
+- Toxic
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Atk / 96 Def / 20 SpA / 16 SpD
+Sassy Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 248 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Sunny Day
+- Hidden Power Bug
+- Aerial Ace
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Aromatherapy
+- Soft-Boiled
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 228 Def / 28 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+=== [gen3ou] Mence mie bliss spikes {src: Samples} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA
+- Dragon Claw
+- Brick Break
+- Hidden Power Grass
+- Fire Blast
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Wish
+
+Skarmory
+Ability: Keen Eye
+EVs: 252 HP / 240 SpD / 16 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Thief
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 56 Atk / 140 Def / 60 Spe
+Adamant Nature
+- Explosion
+- Protect
+- Meteor Mash
+- Earthquake
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 40 SpA / 216 Spe
+Timid Nature
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 124 Def / 40 SpA / 60 SpD / 32 Spe
+Bold Nature
+IVs: 2 Atk / 30 SpA
+- Leech Seed
+- Recover
+- Perish Song
+- Hidden Power Grass
+
+=== [gen3ou] Vir5in by Kerts {src: Samples} ===
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 Def / 252 SpA
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Ice Beam
+- Aromatherapy
+- Soft-Boiled
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 248 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Drill Peck
+- Roar
+- Protect
+
+Milotic (M) @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Refresh
+- Recover
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 116 Def / 44 SpA / 96 SpD
+Sassy Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Rest
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 240 Def / 16 Spe
+Bold Nature
+IVs: 0 Atk
+- Roar
+- Surf
+- Calm Mind
+- Rest
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Screech
+
+=== [gen3ou] Curse Restlax + Forredol by ABR {src: Samples} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 252 Def / 8 SpD
+Bold Nature
+- Calm Mind
+- Surf
+- Roar
+- Rest
+
+Dugtrio (M) @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Screech
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Thunder Wave
+- Seismic Toss
+- Aromatherapy
+- Soft-Boiled
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 188 Atk / 72 Def
+Sassy Nature
+- Sunny Day
+- Psychic
+- Rapid Spin
+- Explosion
+
+Snorlax (M) @ Leftovers
+Ability: Thick Fat
+EVs: 204 HP / 72 Atk / 132 Def / 100 SpD
+Careful Nature
+- Curse
+- Return
+- Shadow Ball
+- Rest
+
+Forretress (M) @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 Def / 30 SpD
+- Spikes
+- Hidden Power Ghost
+- Rapid Spin
+- Rest
+
+=== [gen3ou] Smeargle endpert mixmeta spikes {src: Samples} ===
+
+Smeargle @ Salac Berry
+Ability: Own Tempo
+EVs: 60 HP / 196 SpD / 252 Spe
+Timid Nature
+- Explosion
+- Spikes
+- Spore
+- Will-O-Wisp
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 72 Atk / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Endeavor
+- Hydro Pump
+- Roar
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 16 Def / 252 SpA / 72 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Psychic
+- Hidden Power Fire
+- Meteor Mash
+- Explosion
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 164 HP / 168 SpD / 176 Spe
+Timid Nature
+IVs: 30 HP / 30 SpA
+- Fire Punch
+- Hidden Power Grass
+- Will-O-Wisp
+- Explosion
+
+Aerodactyl @ Liechi Berry
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Double-Edge
+- Earthquake
+- Substitute
+- Rock Slide
+
+=== [gen3ou] Blue offense by Noitu {src: Samples} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 100 HP / 252 SpA / 156 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Calm Mind
+- Ice Beam
+- Roar
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 16 HP / 244 Atk / 116 Def / 116 SpD / 16 Spe
+Adamant Nature
+- Body Slam
+- Earthquake
+- Shadow Ball
+- Self-Destruct
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 68 HP / 252 SpA / 188 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Rain Dance
+- Thunder Wave
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA
+- Dragon Claw
+- Fire Blast
+- Hidden Power Grass
+- Brick Break
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 68 HP / 252 Atk / 188 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Explosion
+
+Heracross @ Salac Berry
+Ability: Swarm
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 HP
+- Substitute
+- Swords Dance
+- Megahorn
+- Rock Slide
+
+=== [gen3ou] Medicham manacune by Mana {src: Samples} ===
+
+Medicham @ Lum Berry
+Ability: Pure Power
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Focus Punch
+- Brick Break
+- Rock Slide
+- Shadow Ball
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 116 HP / 252 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Earthquake
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 216 HP / 252 SpA / 40 Spe
+Calm Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Ice Beam
+- Rest
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 12 HP / 216 Atk / 104 Def / 176 SpD
+Adamant Nature
+- Body Slam
+- Earthquake
+- Self-Destruct
+- Shadow Ball
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Thunder Wave
+- Rain Dance
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 232 Atk / 16 Def / 92 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+=== [gen3ou] Aero sdpass by Z0mog {src: Samples} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 16 Def / 240 SpA
+Quiet Nature
+- Crunch
+- Pursuit
+- Ice Beam
+- Brick Break
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 76 Def / 144 SpD / 36 Spe
+Bold Nature
+IVs: 0 Atk
+- Leech Seed
+- Recover
+- Swords Dance
+- Baton Pass
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 252 SpA / 40 SpD / 216 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+- Substitute
+
+Swampert (F) @ Leftovers
+Ability: Torrent
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+- Hydro Pump
+- Ice Beam
+- Earthquake
+- Focus Punch
+
+Metagross @ Lum Berry
+Ability: Clear Body
+EVs: 72 HP / 252 Atk / 184 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Agility
+
+Aerodactyl @ Liechi Berry
+Ability: Rock Head
+EVs: 12 HP / 244 Atk / 252 Spe
+Jolly Nature
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Substitute
+
+=== [gen3ou] Zapdug dol superbi {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 216 HP / 112 SpA / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Thunder Wave
+- Baton Pass
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 40 HP / 144 Atk / 100 SpD / 224 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Aerial Ace
+- Earthquake
+- Hidden Power Bug
+- Beat Up
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 56 HP / 220 SpA / 232 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Hydro Pump
+- Ice Beam
+- Hidden Power Grass
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 196 HP / 16 Def / 228 SpA / 68 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Psychic
+- Meteor Mash
+- Hidden Power Fire
+- Explosion
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 76 HP / 252 SpA / 180 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain
+- Hidden Power Fire
+- Psychic
+
+=== [gen3ou] Jynx dug special offense by Hclat {src: Samples} ===
+
+Jynx (F) @ Leftovers
+Ability: Oblivious
+EVs: 36 HP / 252 SpA / 220 Spe
+Timid Nature
+IVs: 0 Atk
+- Ice Beam
+- Calm Mind
+- Substitute
+- Lovely Kiss
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 56 HP / 220 SpA / 232 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Hydro Pump
+- Ice Beam
+- Hidden Power Grass
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 40 HP / 144 Atk / 100 SpD / 224 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Beat Up
+- Hidden Power Bug
+- Aerial Ace
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 244 HP / 204 Atk / 32 SpA / 20 SpD / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Explosion
+- Hidden Power Grass
+- Thunderbolt
+- Will-O-Wisp
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 4 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Calm Mind
+- Ice Punch
+- Thunderbolt
+- Substitute
+
+=== [gen3ou] 4 bands by Mdragon {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 20 Def / 236 SpD
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Toxic
+- Rest
+
+Tyranitar @ Choice Band
+Ability: Sand Stream
+EVs: 168 HP / 212 Atk / 128 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 216 Def / 28 SpD / 12 Spe
+Bold Nature
+- Surf
+- Toxic
+- Protect
+- Refresh
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Rock Slide
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 196 HP / 252 Atk / 60 Spe
+Adamant Nature
+- Meteor Mash
+- Explosion
+- Earthquake
+- Rock Slide
+
+=== [gen3ou] CBmence magdol by BKC {src: Samples} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Brick Break
+- Hidden Power Flying
+- Earthquake
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 216 Atk / 16 Def / 24 Spe
+Adamant Nature
+- Earthquake
+- Explosion
+- Meteor Mash
+- Rock Slide
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 236 Def / 20 Spe
+Bold Nature
+IVs: 0 Atk
+- Roar
+- Calm Mind
+- Rest
+- Surf
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 60 Atk / 180 Def / 16 SpA
+Impish Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Wish
+
+Magneton @ Leftovers
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Sunny Day
+- Thunder Wave
+- Hidden Power Fire
+
+=== [gen3ou] Zard houdini cmpass by SEA {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 220 SpA / 48 SpD / 240 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Baton Pass
+- Roar
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 128 HP / 252 Atk / 128 Spe
+Adamant Nature
+- Meteor Mash
+- Explosion
+- Earthquake
+- Rock Slide
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 208 HP / 84 Def / 36 SpA / 180 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Calm Mind
+- Giga Drain
+- Hidden Power Ice
+- Baton Pass
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 176 HP / 108 Atk / 56 SpD / 168 Spe
+Naughty Nature
+IVs: 30 Def / 30 SpA
+- Rock Slide
+- Earthquake
+- Hidden Power Grass
+- Dragon Dance
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 136 SpA / 120 Spe
+Rash Nature
+- Surf
+- Substitute
+- Focus Punch
+- Ice Beam
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 4 Atk / 252 SpA / 252 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Substitute
+- Hidden Power Grass
+- Fire Blast
+- Focus Punch
+
+=== [gen3ou] Bandmeta crocune skarm beatdown {src: Samples} ===
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 252 Atk / 12 Def / 244 Spe
+Jolly Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Double-Edge
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 24 HP / 176 Atk / 108 Def / 184 SpD / 16 Spe
+Adamant Nature
+- Body Slam
+- Focus Punch
+- Earthquake
+- Self-Destruct
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 228 HP / 212 SpA / 68 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Sleep Talk
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 112 HP / 240 Atk / 8 Def / 148 Spe
+Adamant Nature
+- Earthquake
+- Explosion
+- Rapid Spin
+- Rock Slide
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 244 SpA / 80 Spe
+Quiet Nature
+- Crunch
+- Pursuit
+- Fire Blast
+- Brick Break
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 116 HP / 252 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Earthquake
+
+=== [gen3ou] Mixzap houdini ddtar mixoff {src: Samples} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 120 Atk / 148 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Drill Peck
+- Hidden Power Grass
+- Baton Pass
+- Thunderbolt
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Meteor Mash
+- Double-Edge
+- Earthquake
+- Explosion
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 112 Atk / 24 Def / 188 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 44 Def / 180 SpA / 44 Spe
+Quiet Nature
+- Earthquake
+- Focus Punch
+- Ice Beam
+- Hydro Pump
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 236 HP / 52 Def / 180 SpA / 40 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Psychic
+- Fire Punch
+- Hidden Power Grass
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 116 HP / 252 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Earthquake
+
+=== [gen3ou] Lax wish jirachi claydol based on Astamatitos {src: Samples} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA
+- Dragon Claw
+- Brick Break
+- Hidden Power Grass
+- Fire Blast
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 24 HP / 136 Atk / 176 Def / 160 SpD / 12 Spe
+Adamant Nature
+- Curse
+- Self-Destruct
+- Body Slam
+- Focus Punch
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 SpA / 16 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Sleep Talk
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 76 Def / 180 SpD
+Sassy Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Wish
+- Hidden Power Fighting
+- Fire Punch
+- Body Slam
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 204 HP / 224 SpA / 80 Spe
+Quiet Nature
+- Crunch
+- Pursuit
+- Flamethrower
+- Brick Break
+
+=== [gen3ou] raikou slop {src: Samples} ===
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 56 Def / 112 SpD / 88 Spe
+Careful Nature
+- Thunder Wave
+- Toxic
+- Explosion
+- Seismic Toss
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Endeavor
+- Toxic
+- Hydro Pump
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 140 Def / 180 SpA / 188 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Calm Mind
+- Psychic
+- Giga Drain
+- Hidden Power Fire
+
+Raikou @ Leftovers
+Ability: Pressure
+EVs: 8 Def / 248 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Thunderbolt
+- Crunch
+- Hidden Power Grass
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 168 Atk / 200 SpD / 140 Spe
+Adamant Nature
+- Dragon Dance
+- Earthquake
+- Brick Break
+- Rock Slide
+
+=== [gen3ou] Mence yama bliss wishjira {src: Samples} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Hariyama @ Leftovers
+Ability: Guts
+EVs: 4 HP / 96 Atk / 240 Def / 160 SpD / 8 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Knock Off
+- Rock Slide
+- Brick Break
+- Hidden Power Bug
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 140 HP / 252 Atk / 116 Spe
+Adamant Nature
+- Earthquake
+- Shadow Ball
+- Rapid Spin
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 184 Def / 76 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 248 HP / 224 Def / 36 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Toxic
+- Fire Punch
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Thunderbolt
+- Ice Beam
+- Soft-Boiled
+- Aromatherapy
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Klird (W) by @Spreek {src: Spreek} ===
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 216 SpA / 40 Spe
+Quiet Nature
+- Surf
+- Substitute
+- Ice Beam
+- Focus Punch
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 80 Def / 80 SpA / 96 Spe
+Timid Nature
+IVs: 3 Atk / 30 SpA
+- Calm Mind
+- Substitute
+- Hidden Power Electric
+- Baton Pass
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Substitute
+- Thunderbolt
+- Hidden Power Grass
+- Baton Pass
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 144 Atk / 180 Spe
+Adamant Nature
+IVs: 30 SpA
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Focus Punch
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Dragon Claw
+- Beat Up
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 224 Atk / 16 Def / 100 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Agility
+- Explosion
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @KR by @Spreek {src: Spreek} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 176 Atk / 144 SpA / 188 Spe
+Hasty Nature
+- Thunderbolt
+- Ice Punch
+- Hypnosis
+- Focus Punch
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 156 Atk / 212 SpD / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Earthquake
+- Hidden Power Flying
+- Rock Slide
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 240 HP / 136 Atk / 96 Def / 8 SpA / 12 SpD / 16 Spe
+Relaxed Nature
+- Meteor Mash
+- Earthquake
+- Thunder Punch
+- Explosion
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 4 Def / 252 SpA
+Quiet Nature
+- Ice Beam
+- Thunderbolt
+- Thunder Wave
+- Explosion
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Muk Fan (W) by @Spreek {src: Spreek} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 72 Atk / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Taunt
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 136 SpD / 124 Spe
+Careful Nature
+- Spikes
+- Taunt
+- Drill Peck
+- Roar
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 216 SpA / 44 Spe
+Quiet Nature
+- Hydro Pump
+- Earthquake
+- Refresh
+- Ice Beam
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 8 Def / 108 SpA / 200 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Psychic
+- Giga Drain
+- Hidden Power Fire
+- Leech Seed
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Will-O-Wisp
+- Overheat
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 76 SpA / 180 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunderbolt
+- Ice Punch
+- Calm Mind
+- Substitute
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Muk Fan (W) by @Spreek {src: Spreek} ===
+
+Starmie @ Mystic Water
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Surf
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Explosion
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Ice Punch
+- Hidden Power Grass
+- Explosion
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 168 HP / 144 Atk / 196 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Focus Punch
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Roar
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+
+Metagross @ Salac Berry
+Ability: Clear Body
+EVs: 168 HP / 128 Atk / 8 Def / 204 Spe
+Jolly Nature
+- Meteor Mash
+- Earthquake
+- Endure
+- Explosion
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Klird (W) by @Spreek {src: Spreek} ===
+
+Jynx (F) @ Never-Melt Ice
+Ability: Oblivious
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Ice Beam
+- Hidden Power Fire
+- Psychic
+- Lovely Kiss
+
+Dugtrio @ Salac Berry
+Ability: Arena Trap
+EVs: 144 HP / 252 Atk / 112 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Flying
+- Endure
+- Sunny Day
+
+Charizard @ Petaya Berry
+Ability: Blaze
+EVs: 12 HP / 244 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Substitute
+- Hidden Power Grass
+- Fire Blast
+- Sunny Day
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 104 SpA / 152 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Surf
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 80 SpA / 136 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Thunderbolt
+- Ice Punch
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 52 HP / 216 Atk / 104 Def / 116 SpD / 20 Spe
+Adamant Nature
+- Curse
+- Body Slam
+- Shadow Ball
+- Earthquake
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @KR (W) by @Spreek {src: Spreek} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 176 Atk / 144 SpA / 188 Spe
+Hasty Nature
+- Thunderbolt
+- Ice Punch
+- Hypnosis
+- Focus Punch
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 Def / 16 Spe
+Bold Nature
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 156 Atk / 212 SpD / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Earthquake
+- Hidden Power Flying
+- Rock Slide
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 16 Atk / 128 Def / 112 Spe
+Impish Nature
+- Meteor Mash
+- Earthquake
+- Psych Up
+- Explosion
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 236 SpA / 20 Spe
+Modest Nature
+IVs: 0 Atk
+- Ice Beam
+- Thunderbolt
+- Thunder Wave
+- Psych Up
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @KR by @Spreek {src: Spreek} ===
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 120 HP / 252 Atk / 28 Def / 108 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Sunny Day
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 200 HP / 252 SpD / 56 Spe
+Calm Nature
+IVs: 0 Atk
+- Thunderbolt
+- Baton Pass
+- Rest
+- Substitute
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 124 Atk / 96 Def / 20 SpA / 16 SpD
+Sassy Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 220 HP / 252 Def / 36 Spe
+Bold Nature
+IVs: 0 Atk
+- Thunder Wave
+- Seismic Toss
+- Aromatherapy
+- Soft-Boiled
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 228 Def / 28 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Armaldo @ Leftovers
+Ability: Battle Armor
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Knock Off
+- Hidden Power Bug
+- Rest
+- Rock Slide
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Incognition (W) by @Spreek {src: Spreek} ===
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 204 HP / 252 SpA / 52 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Hypnosis
+- Recover
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 156 Atk / 212 SpD / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Brick Break
+- Rock Slide
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 SpA / 76 SpD / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Leech Seed
+- Giga Drain
+- Hidden Power Fire
+- Psychic
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 4 Atk / 252 SpA / 252 Spe
+Mild Nature
+IVs: 30 HP / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Focus Punch
+- Rock Slide
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 48 Def / 56 SpA / 152 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Thunder
+- Ice Punch
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Aerial Ace
+- Hidden Power Bug
+- Rock Slide
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Tonka (W) by @Spreek {src: Spreek} ===
+
+Smeargle @ Leftovers
+Ability: Own Tempo
+EVs: 252 HP / 92 Def / 100 SpD / 64 Spe
+Jolly Nature
+IVs: 0 Atk
+- Spore
+- Spikes
+- Encore
+- Agility
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA
+- Dragon Claw
+- Brick Break
+- Hidden Power Grass
+- Fire Blast
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Roar
+- Thunderbolt
+- Hidden Power Grass
+- Baton Pass
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 4 Atk / 252 SpA / 252 Spe
+Mild Nature
+IVs: 30 HP / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Focus Punch
+- Crunch
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 224 Atk / 16 Def / 100 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Agility
+- Rock Slide
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 28 HP / 252 SpA / 228 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Hydro Pump
+- Ice Beam
+- Roar
+
+=== [gen3ou] [2026] Mugulis Cup G3 vs @Zinc (W) by @Spreek {src: Spreek} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 28 HP / 252 SpA / 228 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Hydro Pump
+- Ice Beam
+- Hidden Power Grass
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Endeavor
+- Hydro Pump
+- Toxic
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 32 HP / 176 Atk / 108 Def / 172 SpD / 20 Spe
+Adamant Nature
+- Body Slam
+- Shadow Ball
+- Earthquake
+- Self-Destruct
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 116 HP / 252 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Earthquake
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+- Reflect
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Zinc (L) by @Spreek {src: Spreek} ===
+
+Tyranitar @ Black Belt
+Ability: Sand Stream
+EVs: 216 Atk / 112 SpA / 180 Spe
+Hasty Nature
+IVs: 30 HP / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Rock Slide
+- Brick Break
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Earthquake
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Dragon Claw
+- Beat Up
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 80 SpA / 136 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Thunder
+- Ice Punch
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Refresh
+- Protect
+- Roar
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Flying
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Incognition (L) by @Spreek {src: Spreek} ===
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Rock Slide
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 240 HP / 216 SpD / 52 Spe
+Careful Nature
+- Thunder Wave
+- Toxic
+- Explosion
+- Seismic Toss
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 84 SpA / 176 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Substitute
+- Baton Pass
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Endeavor
+- Hydro Pump
+- Toxic
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Zinc (W) by @Spreek {src: Spreek} ===
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 176 Def / 4 SpA / 76 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Recover
+- Rapid Spin
+- Thunder Wave
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 204 HP / 176 Atk / 120 SpD / 8 Spe
+Adamant Nature
+- Double-Edge
+- Curse
+- Shadow Ball
+- Earthquake
+
+Aerodactyl @ Leftovers
+Ability: Pressure
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Rock Slide
+- Earthquake
+- Substitute
+- Taunt
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 236 HP / 252 Def / 20 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Wish
+- Soft-Boiled
+- Thunder Wave
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 240 HP / 136 Atk / 96 Def / 8 SpA / 12 SpD / 16 Spe
+Relaxed Nature
+- Meteor Mash
+- Earthquake
+- Thunder Punch
+- Explosion
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 244 HP / 124 Def / 140 Spe
+Impish Nature
+- Swords Dance
+- Baton Pass
+- Leech Seed
+- Recover
+
+=== [gen3ou] [2026] Mugulis Cup G3 vs @Incognition (W) by @Spreek {src: Spreek} ===
+
+Tyranitar (F) @ Leftovers
+Ability: Sand Stream
+EVs: 224 HP / 32 Atk / 176 SpA / 76 Spe
+Quiet Nature
+- Brick Break
+- Crunch
+- Flamethrower
+- Pursuit
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Will-O-Wisp
+- Roar
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Wish
+- Soft-Boiled
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 196 Def / 28 SpD / 32 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Protect
+- Earthquake
+- Hidden Power Rock
+- Toxic
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 36 SpA / 180 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Thunderbolt
+- Ice Punch
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Tonka (W) by @Spreek {src: Spreek} ===
+
+Tyranitar (F) @ Leftovers
+Ability: Sand Stream
+EVs: 224 HP / 32 Atk / 176 SpA / 76 Spe
+Quiet Nature
+- Brick Break
+- Crunch
+- Fire Blast
+- Pursuit
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Counter
+- Protect
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Will-O-Wisp
+- Flamethrower
+- Hidden Power Grass
+- Protect
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Hasty Nature
+IVs: 0 Atk
+- Giga Drain
+- Ice Punch
+- Taunt
+- Will-O-Wisp
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Def / 40 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Toxic
+- Protect
+- Hidden Power Rock
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 96 SpA / 24 SpD / 136 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Toxic
+- Protect
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Dazi 1 (W) by @Spreek {src: Spreek} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Lonely Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Hidden Power Flying
+- Brick Break
+- Fire Blast
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 244 HP / 172 SpA / 80 SpD / 12 Spe
+Calm Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Ice Beam
+- Rest
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 224 Def / 32 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Fire Punch
+- Toxic
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 204 HP / 216 Atk / 64 Def / 4 SpD / 20 Spe
+Adamant Nature
+- Body Slam
+- Shadow Ball
+- Self-Destruct
+- Curse
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Rock Slide
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Figull (W) by @Spreek {src: Spreek} ===
+
+Aerodactyl @ Leftovers
+Ability: Pressure
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Rock Slide
+- Substitute
+- Protect
+- Earthquake
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 176 Def / 80 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Roar
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Aromatherapy
+- Soft-Boiled
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 100 Atk / 112 Def / 32 SpA / 12 SpD
+Careful Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Rest
+
+Skarmory
+Ability: Keen Eye
+EVs: 252 HP / 248 SpD / 8 Spe
+Careful Nature
+- Spikes
+- Thief
+- Roar
+- Drill Peck
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 216 Def / 8 SpA / 32 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Calm Mind
+- Thunderbolt
+- Ice Punch
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Dazi 2 (W) by @Spreek {src: Spreek} ===
+
+Vaporeon @ Leftovers
+Ability: Water Absorb
+EVs: 192 HP / 16 SpA / 116 SpD / 184 Spe
+Modest Nature
+IVs: 0 Atk
+- Acid Armor
+- Roar
+- Surf
+- Baton Pass
+
+Tyranitar (M) @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 88 Atk / 4 SpD / 168 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Taunt
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 160 SpA / 56 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Thunder
+- Ice Punch
+
+Heracross @ Leftovers
+Ability: Guts
+EVs: 252 HP / 16 Atk / 172 SpD / 68 Spe
+Adamant Nature
+- Megahorn
+- Swords Dance
+- Brick Break
+- Rock Slide
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 116 HP / 236 Atk / 156 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Earthquake
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 184 HP / 252 Def / 72 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Counter
+- Thunder Wave
+- Seismic Toss
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Dazi 1 (L) by @Spreek {src: Spreek} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 144 Atk / 180 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Focus Punch
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Toxic
+- Drill Peck
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Flying
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 204 Def / 44 SpD / 12 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Toxic
+- Protect
+- Roar
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Aromatherapy
+- Soft-Boiled
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Overheat
+- Beat Up
+
+=== [gen3ou] [2026] Mugulis Cup G3 vs @Dazi 1 (L) by @Spreek {src: Spreek} ===
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 184 Atk / 16 SpD / 56 Spe
+Careful Nature
+- Superpower
+- Thunder Wave
+- Explosion
+- Seismic Toss
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 144 Atk / 180 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Flying
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Rock Slide
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Endeavor
+- Hydro Pump
+- Toxic
+
+Raikou @ Leftovers
+Ability: Pressure
+EVs: 76 HP / 252 SpA / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Calm Mind
+- Rest
+- Hidden Power Ice
+
+=== [gen3ou] [2026] Mugulis Cup G3 vs @Figull — Genexys (W) by @Spreek {src: Spreek} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 240 SpD / 20 Spe
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Rest
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 220 SpA / 36 Spe
+Quiet Nature
+IVs: 30 SpD / 30 Spe
+- Pursuit
+- Crunch
+- Brick Break
+- Flamethrower
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 244 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Drill Peck
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Destiny Bond
+- Taunt
+- Thunderbolt
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Def / 40 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Protect
+- Hidden Power Rock
+- Toxic
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 76 Def / 164 SpD / 16 Spe
+Calm Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Fire Punch
+- Toxic
+
+=== [gen3ou] [2026] Mugulis Cup G1 vs @Figull — Umbr-Inspired (L) by @Spreek {src: Spreek} ===
+
+Machamp @ Leftovers
+Ability: Guts
+EVs: 248 HP / 176 Atk / 20 Def / 44 SpD / 20 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Low Kick
+- Hidden Power Ghost
+- Rock Slide
+
+Cloyster @ Leftovers
+Ability: Shell Armor
+EVs: 252 HP / 64 SpA / 192 Spe
+Timid Nature
+- Ice Beam
+- Rapid Spin
+- Spikes
+- Explosion
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 180 SpA / 36 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Thunder
+- Ice Punch
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 156 Atk / 212 SpD / 140 Spe
+Lonely Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Brick Break
+- Fire Blast
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 184 HP / 144 Atk / 180 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Thunder Wave
+- Counter
+- Soft-Boiled
+
+=== [gen3ou] [2026] Mugulis Cup G2 vs @Dazi 3 (W) by @Spreek {src: Spreek} ===
+
+Glalie @ Leftovers
+Ability: Inner Focus
+EVs: 252 HP / 124 Atk / 24 SpD / 108 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Fighting
+- Explosion
+- Taunt
+- Spikes
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Rock Slide
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 216 Def / 8 SpA / 32 Spe
+Bold Nature
+IVs: 0 Atk
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Flying
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 248 HP / 144 Def / 56 SpD / 60 Spe
+Impish Nature
+- Thunder Wave
+- Explosion
+- Seismic Toss
+- Mimic
+
+=== [gen3ou] [2025] Yolopherim V2 by @Spreek {src: Spreek} ===
+
+Starmie @ Mystic Water
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Rapid Spin
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Sing
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Endeavor
+- Hydro Pump
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 144 Atk / 180 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Spikes
+- Drill Peck
+- Hidden Power Ground
+- Roar
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+=== [gen3ou] CJGSSC {src: made0fmoss} ===
+
+Cloyster @ Leftovers
+Ability: Shell Armor
+EVs: 72 HP / 8 SpA / 240 SpD / 188 Spe
+Timid Nature
+- Spikes
+- Surf
+- Rapid Spin
+- Explosion
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 76 HP / 180 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Baton Pass
+- Substitute
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Hasty Nature
+- Will-O-Wisp
+- Explosion
+- Giga Drain
+- Thunderbolt
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Body Slam
+- Shadow Ball
+- Brick Break
+- Earthquake
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Surf
+- Ice Beam
+- Thunderbolt
+- Rapid Spin
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 SpA / 68 SpD / 188 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Leech Seed
+- Giga Drain
+- Hidden Power Fire
+- Psychic
+
+=== [gen3ou] 👑Kingdroof🐉 {src: made0fmoss} ===
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 252 Atk / 88 Spe
+Adamant Nature
+- Earthquake
+- Explosion
+- Meteor Mash
+- Agility
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 8 HP / 196 Def / 120 SpA / 184 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Ice Punch
+- Hidden Power Grass
+- Explosion
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 200 HP / 172 SpA / 136 Spe
+Modest Nature
+IVs: 30 HP / 3 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Baton Pass
+- Thunder Wave
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 216 Def / 44 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Protect
+- Surf
+
+Kingdra (M) @ Leftovers
+Ability: Swift Swim
+EVs: 176 HP / 252 SpA / 80 Spe
+Modest Nature
+IVs: 3 Atk / 30 SpA
+- Rain Dance
+- Surf
+- Ice Beam
+- Hidden Power Electric
+
+Hariyama @ Leftovers
+Ability: Guts
+EVs: 252 Atk / 16 Def / 128 SpD / 112 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Cross Chop
+- Focus Punch
+- Hidden Power Ghost
+- Rock Slide
+
+=== [gen3ou] Spreek's Poliwrath Present {src: made0fmoss} ===
+
+Gengar @ Choice Band
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Will-O-Wisp
+- Shadow Ball
+- Brick Break
+- Explosion
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Rock Slide
+
+Skarmory
+Ability: Keen Eye
+EVs: 252 HP / 24 Def / 216 SpD / 16 Spe
+Careful Nature
+- Spikes
+- Thief
+- Roar
+- Drill Peck
+
+Poliwrath @ Leftovers
+Ability: Water Absorb
+EVs: 252 HP / 216 Def / 40 Spe
+Relaxed Nature
+- Brick Break
+- Ice Beam
+- Bulk Up
+- Rest
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 36 SpA / 216 SpD / 4 Spe
+Sassy Nature
+- Rapid Spin
+- Rain Dance
+- Psychic
+- Explosion
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+=== [gen3ou] This is it {src: made0fmoss} ===
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 128 HP / 252 Atk / 128 Spe
+Adamant Nature
+- Meteor Mash
+- Explosion
+- Earthquake
+- Rock Slide
+
+Zapdos @ Choice Band
+Ability: Pressure
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Double-Edge
+- Drill Peck
+- Baton Pass
+- Hidden Power Fighting
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Substitute
+
+Charizard @ Petaya Berry
+Ability: Blaze
+EVs: 12 HP / 244 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Substitute
+- Hidden Power Grass
+- Fire Blast
+- Sunny Day
+
+Heracross @ Salac Berry
+Ability: Swarm
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 HP
+- Swords Dance
+- Megahorn
+- Endure
+- Reversal
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 204 HP / 52 Atk / 252 SpA
+Quiet Nature
+- Ice Beam
+- Thunderbolt
+- Explosion
+- Thunder Wave
+
+=== [gen3ou] boltbeamsurf Lanturn {src: made0fmoss} ===
+
+Lanturn @ Leftovers
+Ability: Volt Absorb
+EVs: 8 HP / 88 Def / 208 SpA / 84 SpD / 120 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Thunderbolt
+- Ice Beam
+- Protect
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Taunt
+- Thunderbolt
+- Ice Punch
+
+Gyarados @ Leftovers
+Ability: Intimidate
+EVs: 68 HP / 252 Atk / 188 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Earthquake
+- Double-Edge
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Seismic Toss
+- Aromatherapy
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 224 Def / 32 Spe
+Impish Nature
+- Protect
+- Earthquake
+- Rock Slide
+- Toxic
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 240 HP / 244 SpD / 24 Spe
+Careful Nature
+- Protect
+- Drill Peck
+- Roar
+- Spikes
+
+=== [gen3ou] me mie2 {src: made0fmoss} ===
+
+Skarmory
+Ability: Keen Eye
+EVs: 212 HP / 252 SpD / 44 Spe
+Careful Nature
+- Spikes
+- Roar
+- Thief
+- Drill Peck
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Surf
+- Ice Beam
+- Recover
+- Rapid Spin
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 124 Def / 76 SpA / 36 SpD / 20 Spe
+Bold Nature
+IVs: 2 Atk / 30 SpA
+- Hidden Power Grass
+- Leech Seed
+- Psychic
+- Recover
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Focus Punch
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 236 Atk / 16 Def / 88 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Agility
+- Explosion
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+=== [gen3ou] team 2l {src: made0fmoss} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 212 HP / 252 SpD / 44 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Taunt
+- Toxic
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Flying
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Hasty Nature
+- Will-O-Wisp
+- Explosion
+- Giga Drain
+- Fire Punch
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 144 HP / 96 Atk / 132 Def / 136 SpD
+Careful Nature
+- Curse
+- Rest
+- Return
+- Shadow Ball
+
+Starmie @ Mystic Water
+Ability: Natural Cure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Thunderbolt
+- Ice Beam
+- Surf
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 SpA / 68 SpD / 188 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Leech Seed
+- Giga Drain
+- Hidden Power Fire
+- Psychic
+
+=== [gen3ou] big4rro {src: made0fmoss} ===
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Rapid Spin
+- Hidden Power Bug
+- Explosion
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Double-Edge
+- Hidden Power Bug
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Ice Beam
+- Toxic
+- Seismic Toss
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+IVs: 30 Atk / 30 Def / 30 SpD
+- Pursuit
+- Crunch
+- Fire Blast
+- Roar
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 136 Def / 88 SpA / 44 Spe
+Relaxed Nature
+- Protect
+- Earthquake
+- Surf
+- Roar
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Taunt
+- Thunderbolt
+- Ice Punch
+
+=== [gen3ou] lead spinless mie + registeel +dol over gon {src: made0fmoss} ===
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 240 HP / 116 SpA / 152 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Ice Beam
+- Thunderbolt
+- Recover
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 220 HP / 176 SpD / 112 Spe
+Careful Nature
+- Spikes
+- Taunt
+- Drill Peck
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 176 HP / 236 SpA / 96 Spe
+Modest Nature
+- Crunch
+- Pursuit
+- Flamethrower
+- Focus Punch
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 16 Def / 176 SpD / 64 Spe
+Careful Nature
+- Thunder Wave
+- Toxic
+- Seismic Toss
+- Explosion
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 56 Atk / 108 Def / 96 SpD
+Relaxed Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 60 SpA / 196 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Toxic
+- Protect
+
+=== [gen3ou] bazooberman {src: made0fmoss} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 28 Def / 208 SpD / 32 Spe
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+- Baton Pass
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Double-Edge
+- Hidden Power Bug
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Taunt
+- Thunderbolt
+- Ice Punch
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 224 Def / 32 Spe
+Impish Nature
+- Protect
+- Earthquake
+- Rock Slide
+- Toxic
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 124 Def / 92 SpA / 44 SpD
+Relaxed Nature
+- Earthquake
+- Hydro Pump
+- Roar
+- Protect
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 124 SpD / 136 Spe
+Careful Nature
+- Spikes
+- Taunt
+- Drill Peck
+- Roar
+
+=== [gen3ou] joltmence {src: made0fmoss} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 220 HP / 176 SpD / 112 Spe
+Careful Nature
+- Spikes
+- Taunt
+- Drill Peck
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 232 Atk / 4 SpD / 24 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Hidden Power Bug
+- Earthquake
+- Focus Punch
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Ice Punch
+- Explosion
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 148 HP / 252 Atk / 108 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Agility
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Roar
+- Thunder Wave
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Rash Nature
+IVs: 30 HP / 30 SpA
+- Dragon Claw
+- Flamethrower
+- Hidden Power Grass
+- Brick Break
+
+=== [gen3ou] 3status3sweep {src: made0fmoss} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 216 HP / 156 SpA / 136 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Baton Pass
+- Toxic
+
+Breloom @ Leftovers
+Ability: Effect Spore
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Spore
+- Substitute
+- Focus Punch
+- Mach Punch
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 208 SpD / 48 Spe
+Serious Nature
+- Seismic Toss
+- Thunder Wave
+- Counter
+- Explosion
+
+Metagross @ Lum Berry
+Ability: Clear Body
+EVs: 168 HP / 236 Atk / 16 Def / 88 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Ice Beam
+- Calm Mind
+- Substitute
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 48 HP / 176 Atk / 96 Def / 80 SpA / 108 SpD
+Brave Nature
+- Body Slam
+- Brick Break
+- Fire Blast
+- Self-Destruct
+
+=== [gen3ou] [2025] Soft Sand DDTar DDM JoltSpikes by @mayo {src: mayo} ===
+
+Tyranitar @ Soft Sand
+Ability: Sand Stream
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Thunder Wave
+- Roar
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 168 HP / 164 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Taunt
+- Ice Punch
+- Thunderbolt
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Toxic
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 36 Def / 136 SpA / 44 SpD / 44 Spe
+Quiet Nature
+- Hydro Pump
+- Ice Beam
+- Earthquake
+- Focus Punch
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 148 HP / 216 Atk / 144 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Earthquake
+
+=== [gen3ou] [2025] VILTar Zard DefMie Balance by @mayo {src: mayo} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 228 Atk / 12 Def / 16 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Substitute
+- Rock Slide
+- Focus Punch
+- Hidden Power Bug
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 248 HP / 96 Atk / 152 Def / 12 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Protect
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 248 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Toxic
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Ice Beam
+- Thunderbolt
+- Soft-Boiled
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 248 HP / 80 Def / 40 SpA / 140 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Thunder Wave
+- Recover
+- Rapid Spin
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 4 Atk / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Overheat
+- Beat Up
+
+=== [gen3ou] [2025] CroCune SuperKou CBMeta Dol by @mayo {src: mayo} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 76 Def / 176 SpA / 16 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Sleep Talk
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 252 Atk / 112 Def / 144 SpD
+Adamant Nature
+- Curse
+- Double-Edge
+- Earthquake
+- Shadow Ball
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 128 HP / 252 Atk / 128 Spe
+Adamant Nature
+- Meteor Mash
+- Explosion
+- Earthquake
+- Rock Slide
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Lonely Nature
+- Dragon Claw
+- Rock Slide
+- Brick Break
+- Fire Blast
+
+Raikou @ Leftovers
+Ability: Pressure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Thunderbolt
+- Hidden Power Grass
+- Crunch
+
+=== [gen3ou] [2025] Lead Bliss Forre Molt Milo Fat by @mayo {src: mayo} ===
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Zap Cannon
+- Spikes
+- Rapid Spin
+- Explosion
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 248 HP / 96 Atk / 152 Def / 12 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Protect
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 32 SpA / 8 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Recover
+- Toxic
+- Refresh
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Will-O-Wisp
+- Roar
+
+=== [gen3ou] [2025] OffMie DDTar DDM SDPass by @mayo {src: mayo} ===
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 136 HP / 252 Atk / 120 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 184 HP / 64 Atk / 252 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Rapid Spin
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 136 Def / 88 SpD / 32 Spe
+Impish Nature
+- Swords Dance
+- Recover
+- Baton Pass
+- Shadow Ball
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Thunder Wave
+- Substitute
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 144 HP / 216 Atk / 4 Def / 144 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+
+=== [gen3ou] [2025] Team 6 by @mayo {src: mayo} ===
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Roar
+- Thunder Wave
+
+Tyranitar @ Choice Band
+Ability: Sand Stream
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Earthquake
+- Hidden Power Bug
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 8 Def / 224 SpA / 84 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Leech Seed
+- Psychic
+- Giga Drain
+
+Skarmory
+Ability: Sturdy
+EVs: 248 HP / 248 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Thief
+- Roar
+- Drill Peck
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 152 HP / 252 Atk / 104 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Agility
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 248 HP / 40 SpA / 140 SpD / 80 Spe
+Calm Nature
+IVs: 0 Atk
+- Surf
+- Recover
+- Thunder Wave
+- Rapid Spin
+
+=== [gen3ou] [2025] CBMeta OffGon DDTar Spikes by @mayo {src: mayo} ===
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 128 HP / 244 Atk / 136 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Double-Edge
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Soft-Boiled
+- Ice Beam
+- Thunderbolt
+
+Skarmory
+Ability: Keen Eye
+EVs: 248 HP / 248 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Thief
+- Roar
+- Drill Peck
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 80 Atk / 180 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 160 Def / 40 SpA / 56 Spe
+Timid Nature
+IVs: 0 Atk
+- Rapid Spin
+- Recover
+- Surf
+- Thunder Wave
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Naive Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Fire Blast
+
+=== [gen3ou] [2025] SPL XVI W1 vs @Arctic (W) by @mielke {src: mielke} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 96 SpA / 160 Spe
+Modest Nature
+IVs: 0 Atk
+- Surf
+- Calm Mind
+- Substitute
+- Roar
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Thunder Wave
+- Sunny Day
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 16 Def / 100 SpA / 200 Spe
+Modest Nature
+IVs: 0 Atk
+- Leech Seed
+- Calm Mind
+- Giga Drain
+- Psychic
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 172 HP / 204 Atk / 16 Def / 116 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Agility
+- Explosion
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 24 Atk / 232 SpA / 252 Spe
+Naive Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Dragon Claw
+- Hidden Power Grass
+- Focus Punch
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 252 Atk / 120 Def / 136 SpD
+Adamant Nature
+- Double-Edge
+- Earthquake
+- Shadow Ball
+- Curse
+
+=== [gen3ou] [2025] SPL XVI W2 vs @Sadlysius (W) by @mielke {src: mielke} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 184 HP / 112 Atk / 32 Def / 180 Spe
+Adamant Nature
+- Rock Slide
+- Earthquake
+- Focus Punch
+- Dragon Dance
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 252 SpD / 8 Spe
+Careful Nature
+- Drill Peck
+- Spikes
+- Roar
+- Counter
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Recover
+- Rapid Spin
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 80 Atk / 252 SpA / 176 Spe
+Rash Nature
+IVs: 30 Def / 30 SpA
+- Body Slam
+- Fire Punch
+- Hidden Power Grass
+- Dynamic Punch
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 16 Atk / 188 Def / 16 SpA / 40 Spe
+Lax Nature
+- Earthquake
+- Rock Slide
+- Fire Blast
+- Toxic
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 252 SpA / 4 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Soft-Boiled
+- Calm Mind
+
+=== [gen3ou] [2025] SPL XVI W3 vs @Fruhdazi (W) by @mielke {src: mielke} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Crunch
+- Pursuit
+- Fire Blast
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 248 HP / 224 Def / 36 Spe
+Bold Nature
+IVs: 0 Atk
+- Fire Punch
+- Toxic
+- Wish
+- Protect
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 4 HP / 252 Atk / 252 Spe
+Naive Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Fire Blast
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 204 HP / 252 Def / 4 SpD / 48 Spe
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Soft-Boiled
+- Thunder Wave
+- Toxic
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 192 HP / 16 Def / 108 SpA / 192 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Psychic
+- Giga Drain
+- Hidden Power Fire
+- Leech Seed
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 SpA / 252 SpD
+Calm Nature
+IVs: 0 Atk
+- Zap Cannon
+- Spikes
+- Rapid Spin
+- Counter
+
+=== [gen3ou] [2025] SPL XVI W4 vs @Baddummy (L) by @mielke {src: mielke} ===
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 112 HP / 208 Atk / 188 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Double-Edge
+- Explosion
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 252 Atk / 112 Def / 144 SpD
+Adamant Nature
+- Body Slam
+- Shadow Ball
+- Focus Punch
+- Self-Destruct
+
+Regice @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 4 Atk / 252 SpA
+Quiet Nature
+- Ice Beam
+- Thunderbolt
+- Explosion
+- Thunder Wave
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 SpA / 16 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Ice Beam
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 Atk / 32 SpA / 76 SpD / 148 Spe
+Adamant Nature
+- Rapid Spin
+- Earthquake
+- Psychic
+- Explosion
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 116 HP / 252 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+
+=== [gen3ou] [2025] SPL XVI W5 vs @River (L) by @mielke {src: mielke} ===
+
+Suicune @ Salac Berry
+Ability: Pressure
+EVs: 4 Def / 252 SpA / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Calm Mind
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 220 HP / 160 SpA / 124 SpD / 4 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Crunch
+- Pursuit
+- Fire Blast
+- Hidden Power Grass
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 4 SpA / 252 Spe
+Lonely Nature
+IVs: 30 Def / 30 SpA
+- Brick Break
+- Rock Slide
+- Fire Blast
+- Hidden Power Grass
+
+Breloom @ Leftovers
+Ability: Effect Spore
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Focus Punch
+- Sky Uppercut
+- Mach Punch
+- Spore
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 28 SpA / 188 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunderbolt
+- Ice Punch
+- Substitute
+- Calm Mind
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 252 Atk / 88 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Rock Slide
+- Agility
+
+=== [gen3ou] [2025] SPL XVI W6 vs @Endill (L) by @mielke {src: mielke} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Hidden Power Bug
+- Focus Punch
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Spikes
+- Roar
+- Protect
+- Toxic
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 116 SpA / 140 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Fire Blast
+- Seismic Toss
+- Toxic
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 164 HP / 168 SpD / 176 Spe
+Timid Nature
+IVs: 0 Atk
+- Taunt
+- Will-O-Wisp
+- Thunderbolt
+- Ice Punch
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Toxic
+- Protect
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 156 Def / 60 SpA / 44 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Protect
+- Hydro Pump
+
+=== [gen3ou] [2025] SPL XVI W7 vs @McMeghan (L) by @mielke {src: mielke} ===
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+- Substitute
+- Endeavor
+- Hydro Pump
+- Roar
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 88 HP / 100 SpA / 140 SpD / 180 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Protect
+- Baton Pass
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 76 SpA / 180 Spe
+Timid Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain
+- Hidden Power Fire
+- Baton Pass
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Beat Up
+- Hidden Power Grass
+- Fire Blast
+- Dragon Claw
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 240 HP / 252 SpA / 16 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Rest
+- Ice Beam
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 168 HP / 252 Atk / 88 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+=== [gen3ou] [2025] SPL XVI W8 vs @Mako (W) by @mielke {src: mielke} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Substitute
+- Focus Punch
+- Rock Slide
+- Hidden Power Bug
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 240 HP / 148 SpD / 120 Spe
+Careful Nature
+- Spikes
+- Taunt
+- Roar
+- Drill Peck
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 248 HP / 224 SpA / 36 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Hidden Power Fire
+- Giga Drain
+- Recover
+- Leech Seed
+
+Moltres @ Leftovers
+Ability: Pressure
+EVs: 184 SpA / 84 SpD / 240 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Flamethrower
+- Hidden Power Grass
+- Overheat
+- Will-O-Wisp
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 76 Def / 164 SpA / 20 Spe
+Quiet Nature
+- Hydro Pump
+- Ice Beam
+- Earthquake
+- Refresh
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Double-Edge
+- Earthquake
+- Hidden Power Bug
+
+=== [gen3ou] [2025] SPL XVI W9 vs @48 (W) by @mielke {src: mielke} ===
+
+Tyranitar @ Black Belt
+Ability: Sand Stream
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Rock Slide
+- Focus Punch
+- Brick Break
+- Hidden Power Bug
+
+Skarmory
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Roar
+- Protect
+- Thief
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 112 Def / 136 SpD / 8 Spe
+Sassy Nature
+IVs: 30 Def / 30 SpA / 30 Spe
+- Rapid Spin
+- Hidden Power Fire
+- Psychic
+- Explosion
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 248 HP / 252 Def / 8 Spe
+Bold Nature
+IVs: 0 Atk
+- Recover
+- Refresh
+- Toxic
+- Surf
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 248 SpA / 8 Spe
+Modest Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Calm Mind
+- Ice Beam
+- Thunderbolt
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Screech
+
+=== [gen3ou] Hog cranker 9000 by @nal {src: miscAuthors} ===
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+EVs: 68 Def / 252 SpA / 188 Spe
+Modest Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Hypnosis
+- Recover
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 4 Atk / 252 SpA / 252 Spe
+Mild Nature
+IVs: 30 HP / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Focus Punch
+- Rock Slide
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 76 HP / 252 SpA / 180 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain
+- Hidden Power Fire
+- Psychic
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 52 HP / 252 Atk / 204 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Rock Slide
+- Brick Break
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 40 Def / 80 SpA / 136 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Calm Mind
+- Thunderbolt
+- Ice Punch
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Aerial Ace
+- Hidden Power Bug
+- Rock Slide
+
+=== [gen3ou] Linoone by @Vapicuno {src: miscAuthors} ===
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 252 HP / 104 Atk / 120 Def / 32 SpD
+Adamant Nature
+- Counter
+- Focus Punch
+- Shadow Ball
+- Self-Destruct
+
+Linoone @ Leftovers
+Ability: Pickup
+EVs: 112 HP / 252 Atk / 144 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD
+- Belly Drum
+- Extreme Speed
+- Hidden Power Ground
+- Shadow Ball
+
+Gardevoir @ Leftovers
+Ability: Trace
+EVs: 252 HP / 4 Def / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Memento
+- Thunder Wave
+- Reflect
+- Safeguard
+
+Heracross @ Leftovers
+Ability: Guts
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpD
+- Megahorn
+- Hidden Power Ghost
+- Brick Break
+- Rock Slide
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 72 HP / 252 SpA / 184 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Reflect
+- Thunder Wave
+
+Metagross @ Salac Berry
+Ability: Clear Body
+EVs: 184 HP / 72 Atk / 36 SpA / 216 Spe
+Naive Nature
+IVs: 30 Def / 30 SpA
+- Meteor Mash
+- Earthquake
+- Hidden Power Grass
+- Explosion
+
+=== [gen3ou] skarmjoltzard by @DarthTyros {src: miscAuthors} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 224 SpD / 32 Spe
+Careful Nature
+- Spikes
+- Drill Peck
+- Toxic
+- Roar
+
+Tyranitar @ Lum Berry
+Ability: Sand Stream
+EVs: 252 Atk / 4 SpA / 252 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Hidden Power Grass
+
+Jolteon @ Leftovers
+Ability: Volt Absorb
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Thunder Wave
+- Thunderbolt
+- Hidden Power Grass
+- Baton Pass
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 168 Atk / 88 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Rock Slide
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 44 Def / 36 SpA / 180 Spe
+Timid Nature
+- Will-O-Wisp
+- Thunderbolt
+- Ice Punch
+- Explosion
+
+Charizard @ Leftovers
+Ability: Blaze
+EVs: 4 Atk / 252 SpA / 252 Spe
+Hasty Nature
+IVs: 30 Def / 30 SpA
+- Fire Blast
+- Hidden Power Grass
+- Dragon Claw
+- Focus Punch
+
+=== [gen3ou] SpecOff by @DawnDreams {src: miscAuthors} ===
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 252 Atk / 4 Def / 252 Spe
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Bug
+- Aerial Ace
+- Rock Slide
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 244 SpD / 16 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Toxic
+
+Gengar @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 52 Def / 12 SpA / 196 Spe
+Timid Nature
+- Hypnosis
+- Thunderbolt
+- Ice Punch
+- Explosion
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Calm Mind
+- Psychic
+- Ice Punch
+- Thunderbolt
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 56 HP / 220 SpA / 232 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Surf
+- Ice Beam
+- Hidden Power Grass
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 216 HP / 140 SpA / 152 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Roar
+- Toxic
+
+=== [gen3ou] Doja clat {src: miscAuthors} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 252 HP / 188 Atk / 68 SpD
+Adamant Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Rock Slide
+- Hidden Power Bug
+- Focus Punch
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 252 HP / 216 SpD / 40 Spe
+Careful Nature
+IVs: 0 Atk
+- Spikes
+- Toxic
+- Protect
+- Roar
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 136 SpA / 120 Spe
+Modest Nature
+IVs: 0 Atk
+- Thunderbolt
+- Ice Punch
+- Calm Mind
+- Substitute
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Rapid Spin
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 56 Atk / 88 SpA / 112 Spe
+Naughty Nature
+- Fire Blast
+- Rock Slide
+- Toxic
+- Earthquake
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 60 SpA / 40 SpD / 156 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Thunderbolt
+- Thunder Wave
+- Hidden Power Grass
+- Protect
+
+=== [gen3ou] [2026] SkarMagUmby by @zinc {src: zinc} ===
+
+Salamence @ Choice Band
+Ability: Intimidate
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+- Brick Break
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 248 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Protect
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 252 SpA / 64 SpD / 192 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Thunder Wave
+- Rain Dance
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 240 HP / 88 Atk / 176 Def / 4 SpD
+Relaxed Nature
+- Earthquake
+- Ice Beam
+- Curse
+- Rest
+
+Blissey @ Leftovers
+Ability: Natural Cure
+EVs: 200 HP / 252 Def / 56 Spe
+Bold Nature
+IVs: 0 Atk
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+- Soft-Boiled
+
+Umbreon @ Leftovers
+Ability: Synchronize
+EVs: 248 HP / 196 SpA / 56 SpD / 8 Spe
+Calm Nature
+IVs: 0 Atk
+- Wish
+- Protect
+- Pursuit
+- Toxic
+
+=== [gen3ou] [2026] Lead Spinless Mie + Registeel by @zinc {src: zinc} ===
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 240 HP / 116 SpA / 152 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Ice Beam
+- Thunderbolt
+- Recover
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 220 HP / 176 SpD / 112 Spe
+Careful Nature
+- Spikes
+- Taunt
+- Drill Peck
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 176 HP / 236 SpA / 96 Spe
+Modest Nature
+- Crunch
+- Pursuit
+- Flamethrower
+- Focus Punch
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 16 Def / 176 SpD / 64 Spe
+Careful Nature
+- Thunder Wave
+- Toxic
+- Seismic Toss
+- Explosion
+
+Flygon @ Leftovers
+Ability: Levitate
+EVs: 248 HP / 220 Def / 40 Spe
+Impish Nature
+IVs: 30 Def / 30 SpD / 30 Spe
+- Earthquake
+- Hidden Power Rock
+- Toxic
+- Protect
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 60 SpA / 196 Spe
+Modest Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Toxic
+- Protect
+
+=== [gen3ou] [2026] Slop but FightZap + Aero by @zinc {src: zinc} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 160 HP / 144 Atk / 12 Def / 192 Spe
+Adamant Nature
+- Dragon Dance
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 Atk / 52 SpA / 204 Spe
+Naughty Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Toxic
+- Thunderbolt
+- Drill Peck
+- Hidden Power Fighting
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 52 Def / 252 SpA / 204 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain
+- Hidden Power Fire
+- Psychic
+
+Swampert @ Salac Berry
+Ability: Torrent
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Substitute
+- Endeavor
+- Toxic
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 64 Def / 176 SpD / 16 Spe
+Careful Nature
+- Thunder Wave
+- Seismic Toss
+- Counter
+- Explosion
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Double-Edge
+- Hidden Power Flying
+
+=== [gen3ou] [2026] SPL XVII W2 by @zinc {src: zinc} ===
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 248 HP / 48 Def / 164 SpA / 24 SpD / 24 Spe
+Modest Nature
+- Crunch
+- Pursuit
+- Fire Blast
+- Brick Break
+
+Forretress @ Leftovers
+Ability: Sturdy
+EVs: 252 HP / 4 Atk / 252 SpD
+Sassy Nature
+IVs: 30 SpD / 30 Spe
+- Spikes
+- Hidden Power Bug
+- Zap Cannon
+- Explosion
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 248 HP / 148 Def / 68 SpD / 44 Spe
+Bold Nature
+IVs: 0 Atk
+- Thunderbolt
+- Toxic
+- Rest
+- Sleep Talk
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 232 Atk / 16 SpD / 8 Spe
+Careful Nature
+- Earthquake
+- Rock Slide
+- Rapid Spin
+- Explosion
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 248 HP / 176 Def / 40 SpD / 44 Spe
+Bold Nature
+IVs: 0 Atk
+- Fire Punch
+- Toxic
+- Wish
+- Protect
+
+Aerodactyl @ Choice Band
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 72 SpD / 180 Spe
+Jolly Nature
+IVs: 30 Def / 30 SpA / 30 SpD / 30 Spe
+- Rock Slide
+- Earthquake
+- Double-Edge
+- Hidden Power Fighting
+
+=== [gen3ou] [2026] SPL XVII W3 by @zinc {src: zinc} ===
+
+Marowak @ Thick Club
+Ability: Rock Head
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Earthquake
+- Rock Slide
+- Focus Punch
+- Double-Edge
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 84 SpA / 96 SpD / 76 Spe
+Calm Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Ice Beam
+- Rest
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 28 SpA / 12 Spe
+Adamant Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 176 HP / 204 SpA / 16 SpD / 112 Spe
+Calm Nature
+IVs: 30 Def / 30 SpA
+- Seismic Toss
+- Thunder
+- Hidden Power Grass
+- Explosion
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 208 HP / 136 Atk / 156 Def / 4 SpD / 4 Spe
+Adamant Nature
+- Curse
+- Body Slam
+- Shadow Ball
+- Earthquake
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 252 Atk / 100 SpD / 156 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Earthquake
+- Rock Slide
+
+=== [gen3ou] [2026] SPL XVII W4 by @zinc {src: zinc} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 Atk / 60 SpA / 196 Spe
+Mild Nature
+IVs: 30 Def / 30 SpA
+- Thunderbolt
+- Hidden Power Grass
+- Drill Peck
+- Thunder Wave
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 72 HP / 252 SpA / 184 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Surf
+- Ice Beam
+- Toxic
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 56 HP / 60 Def / 252 SpA / 140 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Calm Mind
+- Giga Drain
+- Hidden Power Fire
+- Psychic
+
+Jirachi @ Salac Berry
+Ability: Serene Grace
+EVs: 84 Def / 244 SpA / 180 Spe
+Timid Nature
+IVs: 0 Atk
+- Calm Mind
+- Psychic
+- Thunderbolt
+- Ice Punch
+
+Dugtrio @ Choice Band
+Ability: Arena Trap
+EVs: 88 HP / 128 Atk / 176 SpD / 116 Spe
+Jolly Nature
+IVs: 30 SpD / 30 Spe
+- Earthquake
+- Aerial Ace
+- Hidden Power Bug
+- Beat Up
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 204 HP / 216 Atk / 88 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+=== [gen3ou] [2026] Wish SubPass MixOff by @zinc {src: zinc} ===
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 236 SpD / 20 Spe
+Calm Nature
+IVs: 0 Atk
+- Substitute
+- Baton Pass
+- Thunderbolt
+- Rest
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 252 HP / 216 Def / 40 SpD
+Relaxed Nature
+- Wish
+- Protect
+- Body Slam
+- Fire Punch
+
+Machamp @ Leftovers
+Ability: Guts
+EVs: 124 HP / 216 Atk / 168 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Low Kick
+- Hidden Power Ghost
+- Rock Slide
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 40 Def
+Adamant Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 208 HP / 96 Atk / 108 Def / 96 SpD
+Adamant Nature
+- Curse
+- Double-Edge
+- Earthquake
+- Shadow Ball
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 96 SpA / 160 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Substitute
+- Surf
+- Roar
+
+=== [gen3ou] [2026] WishMence Champ MixOff by @zinc {src: zinc} ===
+
+Suicune @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 96 SpA / 160 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Substitute
+- Surf
+- Roar
+
+Metagross @ Choice Band
+Ability: Clear Body
+EVs: 168 HP / 216 Atk / 16 Def / 108 Spe
+Adamant Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Rock Slide
+
+Machamp @ Leftovers
+Ability: Guts
+EVs: 124 HP / 216 Atk / 168 Spe
+Adamant Nature
+IVs: 30 Def / 30 SpD
+- Bulk Up
+- Low Kick
+- Hidden Power Ghost
+- Rock Slide
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 36 Def / 4 Spe
+Brave Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 208 HP / 136 Atk / 156 Def / 4 SpD / 4 Spe
+Adamant Nature
+- Curse
+- Body Slam
+- Shadow Ball
+- Earthquake
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Naive Nature
+- Dragon Claw
+- Flamethrower
+- Brick Break
+- Wish
+
+=== [gen3ou] [2026] BoldZap + CbRock by @zinc {src: zinc} ===
+
+Regirock @ Choice Band
+Ability: Clear Body
+EVs: 112 HP / 216 Atk / 180 Spe
+Adamant Nature
+- Rock Slide
+- Earthquake
+- Superpower
+- Explosion
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 248 HP / 248 SpD / 12 Spe
+Careful Nature
+- Spikes
+- Roar
+- Drill Peck
+- Toxic
+
+Claydol @ Leftovers
+Ability: Levitate
+EVs: 252 HP / 216 Atk / 40 Def
+Brave Nature
+- Earthquake
+- Psychic
+- Rapid Spin
+- Explosion
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 176 HP / 252 Def / 80 Spe
+Bold Nature
+IVs: 0 Atk
+- Soft-Boiled
+- Aromatherapy
+- Seismic Toss
+- Thunder Wave
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 252 HP / 152 Def / 68 SpD / 36 Spe
+Bold Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Rest
+- Sleep Talk
+
+Vaporeon @ Leftovers
+Ability: Water Absorb
+EVs: 128 HP / 252 Def / 124 SpD / 4 Spe
+Bold Nature
+IVs: 0 Atk
+- Wish
+- Surf
+- Protect
+- Haze
+
+=== [gen3ou] [2026] Lead Pert + Gyara MagOff by @zinc {src: zinc} ===
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 252 HP / 136 Def / 24 SpA / 92 SpD / 4 Spe
+Relaxed Nature
+- Curse
+- Earthquake
+- Ice Beam
+- Protect
+
+Gyarados @ Leftovers
+Ability: Intimidate
+EVs: 64 HP / 252 Atk / 192 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Earthquake
+- Double-Edge
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 252 SpA / 68 SpD / 188 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Toxic
+- Thunder Wave
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 204 HP / 216 Atk / 88 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Explosion
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 20 Def / 100 SpA / 136 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Recover
+- Psychic
+- Hidden Power Grass
+
+Snorlax @ Leftovers
+Ability: Immunity
+EVs: 40 HP / 208 Atk / 148 Def / 96 SpD / 16 Spe
+Careful Nature
+- Curse
+- Body Slam
+- Shadow Ball
+- Earthquake
+
+=== [gen3ou] [2026] Vape SDPass by @zinc {src: zinc} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 152 HP / 216 Atk / 140 Spe
+Adamant Nature
+IVs: 30 SpA / 30 SpD / 30 Spe
+- Dragon Dance
+- Hidden Power Flying
+- Brick Break
+- Rock Slide
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 204 HP / 216 Atk / 88 Spe
+Adamant Nature
+- Agility
+- Meteor Mash
+- Earthquake
+- Rock Slide
+
+Magneton @ Magnet
+Ability: Magnet Pull
+EVs: 252 SpA / 64 SpD / 192 Spe
+Modest Nature
+IVs: 2 Atk / 30 SpA / 30 Spe
+- Thunderbolt
+- Hidden Power Fire
+- Toxic
+- Thunder Wave
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 104 SpD / 152 Spe
+Jolly Nature
+- Leech Seed
+- Shadow Ball
+- Swords Dance
+- Baton Pass
+
+Aerodactyl @ Liechi Berry
+Ability: Rock Head
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Substitute
+- Rock Slide
+- Earthquake
+- Double-Edge
+
+Vaporeon @ Leftovers
+Ability: Water Absorb
+EVs: 128 HP / 252 Def / 28 SpD / 100 Spe
+Bold Nature
+IVs: 0 Atk
+- Surf
+- Wish
+- Roar
+- Baton Pass
+
+=== [gen3ou] [2026] Triple Steel TSS by @zinc {src: zinc} ===
+
+Skarmory @ Leftovers
+Ability: Keen Eye
+EVs: 216 HP / 180 SpD / 112 Spe
+Careful Nature
+IVs: 30 SpD
+- Spikes
+- Taunt
+- Hidden Power Steel
+- Roar
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+EVs: 240 HP / 244 SpA / 24 Spe
+Modest Nature
+- Crunch
+- Pursuit
+- Flamethrower
+- Brick Break
+
+Swampert @ Leftovers
+Ability: Torrent
+EVs: 248 HP / 80 Def / 176 SpA / 4 Spe
+Quiet Nature
+- Surf
+- Earthquake
+- Ice Beam
+- Focus Punch
+
+Registeel @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 144 SpD / 112 Spe
+Careful Nature
+- Seismic Toss
+- Thunder Wave
+- Counter
+- Explosion
+
+Zapdos @ Leftovers
+Ability: Pressure
+EVs: 244 HP / 60 SpA / 204 Spe
+Modest Nature
+IVs: 2 Atk / 30 Def
+- Thunderbolt
+- Hidden Power Ice
+- Toxic
+- Protect
+
+Jirachi @ Leftovers
+Ability: Serene Grace
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 2 Atk / 30 SpA
+- Calm Mind
+- Psychic
+- Fire Punch
+- Hidden Power Grass
+
+=== [gen3ou] [2026] Zinc's Unemployed Six by @zinc {src: zinc} ===
+
+Salamence @ Leftovers
+Ability: Intimidate
+EVs: 4 Atk / 252 SpA / 252 Spe
+Hasty Nature
+- Substitute
+- Dragon Claw
+- Flamethrower
+- Brick Break
+
+Skarmory
+Ability: Keen Eye
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+IVs: 30 SpD
+- Spikes
+- Thief
+- Hidden Power Steel
+- Roar
+
+Starmie @ Leftovers
+Ability: Natural Cure
+EVs: 248 HP / 80 Def / 28 SpA / 152 Spe
+Timid Nature
+IVs: 0 Atk
+- Surf
+- Thunder Wave
+- Rapid Spin
+- Recover
+
+Metagross @ Leftovers
+Ability: Clear Body
+EVs: 252 HP / 64 Atk / 176 Def / 16 Spe
+Impish Nature
+- Meteor Mash
+- Earthquake
+- Explosion
+- Protect
+
+Blissey (F) @ Leftovers
+Ability: Natural Cure
+EVs: 252 Def / 228 SpA / 28 Spe
+Modest Nature
+IVs: 0 Atk
+- Calm Mind
+- Thunderbolt
+- Ice Beam
+- Soft-Boiled
+
+Celebi @ Leftovers
+Ability: Natural Cure
+EVs: 252 HP / 76 Def / 44 SpA / 100 SpD / 36 Spe
+Calm Nature
+IVs: 2 Atk / 30 SpA
+- Leech Seed
+- Recover
+- Hidden Power Grass
+- Perish Song
+
