@@ -1,0 +1,17 @@
+Aggron @ Salac Berry
+Ability: Rock Head
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Substitute
+- Endeavor
+- Taunt
+- Rock Slide
+
+Regirock @ Choice Band
+Ability: Clear Body
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Rock Slide
+- Superpower
+- Explosion
+- Earthquake

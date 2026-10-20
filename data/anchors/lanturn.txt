@@ -1,0 +1,9 @@
+Lanturn @ Leftovers  
+Ability: Volt Absorb  
+EVs: 8 HP / 88 Def / 208 SpA / 84 SpD / 120 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Hydro Pump  
+- Thunderbolt  
+- Ice Beam  
+- Protect
