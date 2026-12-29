@@ -1,4 +1,4 @@
-# Graphics card learning, bigger network, Foul Play programs (Dec 29, 2026). NOT on the PC yet.
+# Graphics card learning, bigger network, Foul Play programs (Dec 29, 2026). INSTALLED on the PC Dec 29, 10:55 local (Baker said go). Originals are in before/ (project files).
 Baker approved building it (Dec 29). Install only after Baker says training is stopped and START_UI is closed. It replaces small-fixes/ (those three fixes are inside).
 1. Get write access to the app folder, stage the PC's current files again: rival.py, webui.py, foulplay.py, botserver.py, web/index.html, web/rival_rates.js, web/rival_board.html, node/rival/rate.js, tests/test_rival.py, data/rival_settings.json, runs/rival/status.json.
 2. `apply_gpu_build.py <folder> --check`, then without --check (needs gpu_build.json beside it). It writes nothing if any expected text is missing or a run is on. Run test_rival.py, test_rival_gpu.py, test_rivalrate.py, then commit the files.
